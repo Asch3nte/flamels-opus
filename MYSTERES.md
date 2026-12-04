@@ -87,16 +87,21 @@ signe, et que cache-t-elle ?
 ### M08 — Éléments non annotés
 L'utilisateur a signalé qu'il reste des symboles ou éléments à découvrir.
 Ce qu'on connaît sans l'avoir étudié :
-- les anneaux R1–R3 ;
+- les anneaux [R1](glyphes/R1.md)–[R3](glyphes/R3.md) ;
 - le disque D ;
 - la bande de texte intérieure ;
 - les détails des médaillons.
 
 **À faire** : inventaire complet de ce qui n'a pas d'étiquette.
 
-### M09 — Textes latins
-Les anneaux R1–R3, les médaillons et la bande intérieure ne sont pas encore
-transcrits. Ils peuvent donner la clé de lecture.
+### M09 — Textes latins : transcrits, sens à confirmer
+Tous les textes ont été transcrits le 2026-12-05 :
+
+- anneaux des médaillons [A](glyphes/A.md), [B](glyphes/B.md), [C](glyphes/C.md) ;
+- grands cercles [R1](glyphes/R1.md), [R2](glyphes/R2.md), [R3](glyphes/R3.md) ;
+- bandes du disque [T1](glyphes/T1.md) et [T2](glyphes/T2.md).
+
+Ce qui reste ouvert : la validation, et les questions M16 à M20.
 
 ### M10 — Satellites après la frame 33
 Le suivi se perd quand les médaillons convergent (vers la frame 36). Leur
@@ -124,3 +129,45 @@ rayon 2 h, à côté des sublimés ([g2](glyphes/g2.md)) ? On n'a encore aucune 
 ### M15 — Rôle de la contre-rotation
 Les nœuds P croisent leurs jumeaux volants ([P1](glyphes/P1.md)/g4, [P2](glyphes/P2.md)/g3, [P3](glyphes/P3.md)/g2) en tournant
 en sens inverse. Faut-il lire ces croisements comme des réactions ?
+
+## Textes
+
+### M16 — Ce latin est-il généré ?
+Il n'est pas grammatical et contient des mots modernes (*technologiae*,
+*islamicorum*, *AD*, *Europa*, *Eric*). Des mots sont collés à la jonction des
+fragments (*sempersunt*, *creareest*, *tenentlucrari*, *esthistoricos*,
+*doctrinaematerias*, *CreatioFinis*), et les mêmes fragments se répètent d'un
+anneau à l'autre dans un autre ordre.
+- **Hypothèse** : texte assemblé ou généré automatiquement à partir d'une
+  notice sur l'alchimie et de formules sur Flamel.
+- **Conséquence** : il porterait des **thèmes**, pas un message chiffré mot à mot.
+- **Ce qui reste à faire** : chercher la source des fragments (notice
+  d'encyclopédie ? générateur de « lorem ipsum » latin ?). Si on la trouve,
+  on saura ce qui a été voulu.
+
+### M17 — « 2 *termini* detegenda » ([T1](glyphes/T1.md))
+Un « 2 » en chiffre, suivi de *termini* en **italique** : c'est la seule mise en
+forme particulière de tous les textes. « Deux termes à dévoiler » : est-ce une
+consigne (deux mots-clés, deux signes) ou un artefact de génération ?
+
+### M18 — « Eric » ([T2](glyphes/T2.md))
+Le nom propre *Eric* est lu avec certitude (point du i visible). Pourquoi ce
+nom ? Il pourrait renvoyer à Eric John Holmyard, historien de l'alchimie, mais
+**rien ne l'atteste**.
+
+### M19 — Accords entre textes et signes
+- Le médaillon [B](glyphes/B.md), mercure, porte *mutationem* (le changement).
+- [C](glyphes/C.md), le régule, porte *perfectas materias* (les matières
+  parfaites).
+- [A](glyphes/A.md), l'argent, porte *doctrina* et *saecula* (la doctrine, les
+  siècles).
+- [R1](glyphes/R1.md), au sommet, est le seul cercle qui nomme Flamel avec
+  *Creatio* ; [R3](glyphes/R3.md) porte *Finis*.
+
+Ces accords sont-ils voulus, ou est-ce une coïncidence ?
+
+### M20 — Où commence chaque texte, et à quelle vitesse tourne-t-il ?
+Les textes forment des boucles sans marque de début. Un petit signe ▾ précède
+*cum* sur l'anneau de [A](glyphes/A.md) en frame 00 : est-ce une marque de
+début ? Le texte des grands cercles et celui des médaillons tournent sur
+eux-mêmes ; leur vitesse n'est pas mesurée.

@@ -1,0 +1,9 @@
+{
+  "id": "etude-panneau-voisin",
+  "name": "Étude : ouvrir dans le panneau voisin",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Ctrl+clic sur un lien : l'ouvre dans le panneau d'à côté, en remplaçant son contenu (le crée au premier usage).",
+  "author": "étude gnostifr",
+  "isDesktopOnly": false
+}

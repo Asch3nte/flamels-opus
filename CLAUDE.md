@@ -6,6 +6,9 @@ Ce fichier est relu à chaque session : il porte la méthode et l'état présent
 
 ## Où est quoi
 
+(Textes : `outils/deroule.py` déroule un anneau en bande droite pour le lire.)
+
+
 | Chemin | Contenu |
 |---|---|
 | `images/` → `~/Images/GNOSTICS/` | le GIF source, le PDF Unicode alchimie |
@@ -42,8 +45,9 @@ Ce fichier est relu à chaque session : il porte la méthode et l'état présent
 
 ## Conventions (fixées avec l'utilisateur)
 
-- **Étiquettes** : A B C médaillons ; A1 B1 C1 (B2) satellites ; R1–R3 anneaux
-  intermédiaires ; N1–N6 nœuds du disque (sens horaire depuis le haut) ;
+- **Étiquettes** : A B C médaillons ; A1 B1 C1 (B2) satellites ; R1–R3 grands
+  cercles de texte centrés sur P1–P3 ; T1 bande de texte extérieure (fixe), T2
+  bande intérieure (horaire) ; N1–N6 nœuds du disque (sens horaire depuis le haut) ;
   P1–P3 nœuds gris ; Z centre ; D disque ; g1–g6 glyphes volants ;
   h1–h12 pendentifs à moitié cachés.
 - **Orientation** : le « haut » d'un glyphe = vers le centre de l'image.
@@ -62,6 +66,10 @@ Ce fichier est relu à chaque session : il porte la méthode et l'état présent
   statuts passés de `proposé` à `validé`.
 - Au début d'une séance : `git status` et `git diff` pour voir ce qu'il a
   modifié, puis `grep -rn "\[!question\]\|\[!note\]"` pour trouver ses retours.
+- **Obsidian peut écraser une modification externe** si la note est ouverte en
+  édition (il réenregistre son tampon, et reformate les tableaux au passage).
+  Après chaque écriture, revérifier le fichier (`git diff`) ; éviter
+  d'écrire dans la note que l'utilisateur est en train d'éditer.
 - Liens en Markdown standard (`[N1](glyphes/N1.md)`), pas en `[[wikilinks]]`,
   pour qu'ils s'affichent aussi sur GitHub.
 - Dépôt git, remote privé GitHub `Asch3nte/etude-gnostifr` : committer en fin

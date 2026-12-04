@@ -57,14 +57,14 @@ Unicode d'origine la cite comme l'une de ses sources.
 - **Pendentifs** : on ne voit que la moitié de chacun. Les candidats ci-dessous
   dépendent de ce qui est caché et restent incertains.
 
-| Id | Partie visible | Candidat |
-|---|---|---|
-| [h1](../glyphes/h1.md) | cercle à rayons | 1F73B Realgar si une croix est cachée |
-| [h2](../glyphes/h2.md) | deux crochets | bas de 1F749 Gum (S+S) |
-| [h3](../glyphes/h3.md) | petit cercle sur tige | ♁ |
-| [h4](../glyphes/h4.md), [h7](../glyphes/h7.md) | ◡ | 1F75F Precipitate (à 180° : 1F75E Sublimation, règle p. 44) |
-| [h5](../glyphes/h5.md), [h6](../glyphes/h6.md) | croix sur longue tige | ♀ au cercle caché, plutôt que + vinaigre |
-| [h8](../glyphes/h8.md) | ♀ | cuivre / ♁ |
-| [h9](../glyphes/h9.md) | demi-cercle barré | ⦶ nitre, ⊕, ou vitriol 1F716–17 |
-| [h10](../glyphes/h10.md) | V | ▽ eau, si le trait du cercle le ferme |
-| [h11](../glyphes/h11.md), [h12](../glyphes/h12.md) | bas de cercle à trois petits cercles | 1F71B Silver (ou 1F763 Purify) |
+| Id                                                 | Partie visible                       | Candidat                                                    |
+| -------------------------------------------------- | ------------------------------------ | ----------------------------------------------------------- |
+| [h1](../glyphes/h1.md)                             | cercle à rayons                      | 1F73B Realgar si une croix est cachée                       |
+| [h2](../glyphes/h2.md)                             | deux crochets                        | bas de 1F749 Gum (S+S)                                      |
+| [h3](../glyphes/h3.md)                             | petit cercle sur tige                | ♁                                                           |
+| [h4](../glyphes/h4.md), [h7](../glyphes/h7.md)     | ◡                                    | 1F75F Precipitate (à 180° : 1F75E Sublimation, règle p. 44) |
+| [h5](../glyphes/h5.md), [h6](../glyphes/h6.md)     | croix sur longue tige                | ♀ au cercle caché, plutôt que + vinaigre                    |
+| [h8](../glyphes/h8.md)                             | ♀                                    | cuivre / ♁                                                  |
+| [h9](../glyphes/h9.md)                             | demi-cercle barré                    | ⦶ nitre, ⊕, ou vitriol 1F716–17                             |
+| [h10](../glyphes/h10.md)                           | V                                    | ▽ eau, si le trait du cercle le ferme                       |
+| [h11](../glyphes/h11.md), [h12](../glyphes/h12.md) | bas de cercle à trois petits cercles | 1F71B Silver (ou 1F763 Purify)                              |

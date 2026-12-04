@@ -14,6 +14,11 @@ Les questions sans réponse (identité, sens, interprétation) sont dans
       (`notes/frame00_lecture.md`) : sens de chaque glyphe, rayons alignés,
       comparaison avec le second chercheur.
 
+- [ ] Textes latins transcrits et traduits (fiches [A](glyphes/A.md),
+      [B](glyphes/B.md), [C](glyphes/C.md), [R1](glyphes/R1.md)–[R3](glyphes/R3.md),
+      [T1](glyphes/T1.md), [T2](glyphes/T2.md)) : à valider.
+- [ ] Module Obsidian « ouvrir dans le panneau voisin » : à tester par l'utilisateur.
+
 ## À faire
 
 - [ ] Même exercice (lecture en configuration exacte) pour les autres frames,
@@ -29,7 +34,6 @@ Les questions sans réponse (identité, sens, interprétation) sont dans
 - [ ] Pendentifs : candidats posés (voir la note de vérification), mais seule
       leur moitié est visible. Chercher une frame où la bande de texte en
       découvre davantage ; sinon les laisser incertains.
-- [ ] Transcrire les textes latins (anneaux R1–R3, médaillons, bande intérieure).
 - [ ] Confronter les pistes de « formules » aux textes de Flamel sur Source
       Library (Livre des figures hiéroglyphiques id 69b418f02b0edf3eaa2de597 ;
       Testament id 69d6661ebf5afe33937f8e89 ; Chymische Werke 1751).

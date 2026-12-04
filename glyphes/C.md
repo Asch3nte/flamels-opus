@@ -25,6 +25,19 @@
 - **Rotation à l'écran** : 0° → =0°
 - **Lecture dans cette configuration** : Régule de cuivre.
 
+## Texte de l'anneau du médaillon
+
+![](img/C_texte.png)
+
+> *CreatioFinis creare mundi perfectas base compositae materias*
+
+**Mot à mot** : Creatio Finis (*CreatioFinis*, collé : création – fin) · creare (créer) · mundi (du monde) · perfectas (parfaites) · base (sur une base ; forme non classique) · compositae (composées) · materias (les matières)
+
+**Sens le plus probable** : « **De la création à la fin : créer les matières parfaites du monde, composées sur une base.** » Thème : la **perfection de la matière**. Cela s'accorde avec le régule de cuivre, un métal purifié.
+
+Lu sur les frames 00, 08, 16 et 24 (recoupées). Pour la nature de ce latin
+(assemblé, mots collés), voir [R1](R1.md) et [M16](../MYSTERES.md).
+
 ## Second chercheur
 
 Pas encore de note.

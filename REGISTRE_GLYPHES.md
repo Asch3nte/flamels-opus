@@ -22,6 +22,20 @@ Mouvement : **F** fixe · **CCW** couche antihoraire (N, P) · **CW** couche hor
 | [B2](glyphes/B2.md) | 190,634 | ? | ♁ | 1F703 / 1F72B | (♀ cuivre) | p. 48 Stibium | proposé |
 | [Z](glyphes/Z.md) | 512,505 | F | W + tige | 1F743 Borax-2 | — | Pl. 110 / 73 Borax | proposé |
 
+## Anneaux, bandes de texte, disque
+
+Chaque fiche donne la transcription, la traduction mot à mot et le sens le
+plus probable. Les textes des médaillons sont dans les fiches A, B et C.
+
+| Id | Où | Mvt | Début du texte | Thème probable | Statut |
+|---|---|---|---|---|---|
+| [R1](glyphes/R1.md) | grand cercle de [P1](glyphes/P1.md), 12 h | CCW (+ texte qui tourne sur lui-même) | *Creatio artis sempersunt…* | l'Art voilé ; l'œuvre de Flamel | proposé |
+| [R2](glyphes/R2.md) | grand cercle de [P2](glyphes/P2.md), 8 h | CCW (+ idem) | *creare materias idem Potestatem Flamel…* | créer la matière ; le gain | proposé |
+| [R3](glyphes/R3.md) | grand cercle de [P3](glyphes/P3.md), 4 h | CCW (+ idem) | *Finis tenent obscurant…* | la Fin ; l'essentiel caché | proposé |
+| [T1](glyphes/T1.md) | bande extérieure du disque | F | *primum metallorum…* | histoire de la tradition ; cryptique / exotérique | proposé |
+| [T2](glyphes/T2.md) | bande intérieure du disque | CW | *chemiae philosophiae…* | alchimie médicale ; transmission arabe et médiévale | proposé |
+| [D](glyphes/D.md) | disque central | F | (pas de texte) | pentagramme / hexagramme | à étudier |
+
 ## Nœuds du disque (CCW, radiaux)
 
 | Id | Pos. | Forme | Lecture 0° | Lecture 180° | Livre | Statut |
