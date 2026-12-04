@@ -16,6 +16,7 @@ Ce fichier est relu à chaque session : il porte la méthode et l'état présent
 | `REGISTRE_GLYPHES.md` | **index du décodage** : résumé + lien vers chaque fiche |
 | `glyphes/<id>.md` | **une fiche par glyphe**, qui fait foi : vignettes (frame 00, 0°, 180°), lectures, frames, retours |
 | `glyphes/img/` | vignettes (`outils/images_fiches.py`) |
+| `MYSTERES.md` | **tout ce qui n'est pas résolu** (M01…), à tenir à jour : chaque nouveau doute y entre, chaque résolution validée part dans `MYSTERES.archive.md` |
 | `RESTE_A_FAIRE.md` | chantiers ouverts (archivés dans `RESTE_A_FAIRE.archive.md`) |
 | `notes/` | réflexions d'interprétation (lecture globale, formules) |
 | `outils/` | scripts Python (numpy + PIL ; lancer sans `-I`) |

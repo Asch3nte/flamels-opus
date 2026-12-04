@@ -6,6 +6,8 @@
 
 - **[Registre des glyphes](REGISTRE_GLYPHES.md)** : le décodage, avec un lien vers chaque fiche.
 - **[Lecture de la frame 00](notes/frame00_lecture.md)** : chaque glyphe dans son orientation exacte, les rayons alignés, la comparaison avec le second chercheur.
+- **[Mystères](MYSTERES.md)** : tout ce qui n'est pas résolu (C1, signes retournés, pendentifs…).
+- **[Double vérification du 2026-12-05](notes/verification_2026-12-05.md)** : à relire et valider.
 - **[Reste à faire](RESTE_A_FAIRE.md)** : ce qui est ouvert ou en attente de validation.
 - **[Pistes de lecture globale](notes/lecture-globale.md)** : les hypothèses de « formules ».
 - **[Notes du second chercheur](sources/second-chercheur_frame1.md)**

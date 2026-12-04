@@ -3,6 +3,9 @@
 Mis à jour le 2026-12-05. Ne porte que l'ouvert ; le validé part dans
 `RESTE_A_FAIRE.archive.md`.
 
+Les questions sans réponse (identité, sens, interprétation) sont dans
+`MYSTERES.md` ; ce fichier-ci porte les tâches.
+
 ## En attente de validation
 
 - [ ] Frame 00 v2 (`annotations/annot_frame_00_EN.png`) : lectures 0°/180°,
