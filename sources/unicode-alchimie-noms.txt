@@ -1,0 +1,203 @@
+1F700                                                Alchemical Symbols                                                  1F72F
+
+
+Symbols for Aristotelian elements                                     Symbols for iron, iron ore and derivatives
+1F700     ALCHEMICAL SYMBOL FOR QUINTESSENCE                          1F71C     ALCHEMICAL SYMBOL FOR IRON ORE
+1F701     ALCHEMICAL SYMBOL FOR AIR                                             → 2642 ♂ male sign
+1F702     ALCHEMICAL SYMBOL FOR FIRE                                  1F71D     ALCHEMICAL SYMBOL FOR IRON ORE-2
+          → 25B3 △ white up-pointing triangle                         1F71E     ALCHEMICAL SYMBOL FOR CROCUS OF IRON
+1F703     ALCHEMICAL SYMBOL FOR EARTH                                           = crocus martis, red or yellow calcined powder of
+          → 2641 ♁ earth                                                           iron
+1F704     ALCHEMICAL SYMBOL FOR WATER                                           → 26A6 ⚦ male with stroke sign
+          → 25BD ▽ white down-pointing triangle                       1F71F     ALCHEMICAL SYMBOL FOR REGULUS OF IRON
+                                                                                = regulus martis, scoria from refining
+Symbols for important solvents                                                     stibnite/antimony with iron
+1F705     ALCHEMICAL SYMBOL FOR AQUAFORTIS                            Symbols for copper, copper ore and derivatives
+1F706     ALCHEMICAL SYMBOL FOR AQUA REGIA
+                                                                      1F720     ALCHEMICAL SYMBOL FOR COPPER ORE
+1F707     ALCHEMICAL SYMBOL FOR AQUA REGIA-2
+          = balneum arenae (sand bath), lapis armenus                           → 2640 ♀ female sign
+             (Armenian stone)                                         1F721     ALCHEMICAL SYMBOL FOR IRON-COPPER ORE
+1F708     ALCHEMICAL SYMBOL FOR AQUA VITAE                                      → 26A5 ⚥ male and female sign
+          = spiritus vini                                             1F722     ALCHEMICAL SYMBOL FOR SUBLIMATE OF
+1F709     ALCHEMICAL SYMBOL FOR AQUA VITAE-2                                    COPPER
+1F70A     ALCHEMICAL SYMBOL FOR VINEGAR                                         → 1F739        alchemical symbol for sal-
+          = crucible; acid; distill; atrament; vitriol; red sulfur;                ammoniac
+             borax; wine; alkali salt; mercurius vivus, quick         1F723     ALCHEMICAL SYMBOL FOR CROCUS OF
+             silver                                                             COPPER
+          → 2629 ☩ cross of jerusalem                                           = crocus veneris, aes ustum
+1F70B     ALCHEMICAL SYMBOL FOR VINEGAR-2                             1F724     ALCHEMICAL SYMBOL FOR CROCUS OF
+          = distilled vinegar                                                   COPPER-2
+1F70C 🜌 ALCHEMICAL SYMBOL FOR VINEGAR-3                               1F725     ALCHEMICAL SYMBOL FOR COPPER
+                                                                                ANTIMONIATE
+Symbols for sulfur and mercury                                                  = crocus of copper, crocus veneris, lapis
+1F70D     ALCHEMICAL SYMBOL FOR SULFUR                                             haematites
+          = brimstone                                                           → 2641 ♁ earth
+1F70E     ALCHEMICAL SYMBOL FOR PHILOSOPHERS                          1F726     ALCHEMICAL SYMBOL FOR SALT OF COPPER
+          SULFUR                                                                ANTIMONIATE
+1F70F     ALCHEMICAL SYMBOL FOR BLACK SULFUR                                    → 1F714        alchemical symbol for salt
+          = sulfur nigra, dye                                         1F727     ALCHEMICAL SYMBOL FOR SUBLIMATE OF
+1F710     ALCHEMICAL SYMBOL FOR MERCURY                                         SALT OF COPPER
+          SUBLIMATE                                                             → 1F739        alchemical symbol for sal-
+          → 263F ☿ mercury                                                         ammoniac
+          → 1F75E       alchemical symbol for sublimation             1F728     ALCHEMICAL SYMBOL FOR VERDIGRIS
+1F711     ALCHEMICAL SYMBOL FOR MERCURY                                         = aes viride, copper subacetate
+          SUBLIMATE-2                                                           = astronomical symbol for earth
+1F712     ALCHEMICAL SYMBOL FOR MERCURY                                         → 2295 ⊕ circled plus
+          SUBLIMATE-3                                                           → 2641 ♁ earth
+1F713     ALCHEMICAL SYMBOL FOR CINNABAR                              Symbols for tin and lead ore
+Symbols for salt, vitriol, and nitre                                  1F729     ALCHEMICAL SYMBOL FOR TIN ORE
+1F714     ALCHEMICAL SYMBOL FOR SALT                                            → 2643 ♃ jupiter
+          → 25A1 □ white square                                       1F72A     ALCHEMICAL SYMBOL FOR LEAD ORE
+          → 2296 ⊖ circled minus                                                → 2644 ♄ saturn
+1F715     ALCHEMICAL SYMBOL FOR NITRE                                 Symbols for antimony, antimony ore and derivatives
+          → 29B6 ⦶ circled vertical bar                               1F72B     ALCHEMICAL SYMBOL FOR ANTIMONY ORE
+1F716     ALCHEMICAL SYMBOL FOR VITRIOL                                         = stibnite
+1F717     ALCHEMICAL SYMBOL FOR VITRIOL-2                                       → 2641 ♁ earth
+1F718     ALCHEMICAL SYMBOL FOR ROCK SALT                             1F72C     ALCHEMICAL SYMBOL FOR SUBLIMATE OF
+          = sal gemmae                                                          ANTIMONY
+1F719     ALCHEMICAL SYMBOL FOR ROCK SALT-2                                     → 1F739     alchemical symbol for sal-
+Symbols for gold and silver                                                        ammoniac
+                                                                      1F72D     ALCHEMICAL SYMBOL FOR SALT OF
+1F71A     ALCHEMICAL SYMBOL FOR GOLD                                            ANTIMONY
+          → 2609 ☉ sun                                                          = cinnabar
+1F71B     ALCHEMICAL SYMBOL FOR SILVER                                          → 1F714     alchemical symbol for salt
+          → 263D ☽ first quarter moon                                 1F72E     ALCHEMICAL SYMBOL FOR SUBLIMATE OF
+          → 263E ☾ last quarter moon                                            SALT OF ANTIMONY
+                                                                      1F72F     ALCHEMICAL SYMBOL FOR VINEGAR OF
+                                                                                ANTIMONY
+
+
+The Unicode Standard, Version 18.0, Copyright © 1991-2026 Unicode, Inc. All rights reserved.                                1873
+1F730                                            Alchemical Symbols                                          1F76D
+
+
+1F730       ALCHEMICAL SYMBOL FOR REGULUS OF                    1F750      ALCHEMICAL SYMBOL FOR CADUCEUS
+            ANTIMONY                                                       → 2624 ĩ caduceus
+            = antimony metal                                    1F751      ALCHEMICAL SYMBOL FOR TRIDENT
+1F731       ALCHEMICAL SYMBOL FOR REGULUS OF                    1F752      ALCHEMICAL SYMBOL FOR STARRED TRIDENT
+            ANTIMONY-2                                          1F753      ALCHEMICAL SYMBOL FOR LODESTONE
+1F732       ALCHEMICAL SYMBOL FOR REGULUS                                  = magnes
+1F733       ALCHEMICAL SYMBOL FOR REGULUS-2                     1F754      ALCHEMICAL SYMBOL FOR SOAP
+1F734       ALCHEMICAL SYMBOL FOR REGULUS-3                                → 25CA ◊ lozenge
+1F735       ALCHEMICAL SYMBOL FOR REGULUS-4                                → 2B26 ⬦ white medium diamond
+Symbols for other substances                                    1F755      ALCHEMICAL SYMBOL FOR URINE
+1F736     ALCHEMICAL SYMBOL FOR ALKALI                                     → 22A1 ⊡ squared dot operator
+          = sal alkali                                          1F756      ALCHEMICAL SYMBOL FOR HORSE DUNG
+1F737     ALCHEMICAL SYMBOL FOR ALKALI-2                                   = fimus equinus
+1F738     ALCHEMICAL SYMBOL FOR MARCASITE                       1F757      ALCHEMICAL SYMBOL FOR ASHES
+          = iron pyrite, iron sulfide                                      = cineres
+1F739     ALCHEMICAL SYMBOL FOR SAL-AMMONIAC                    1F758      ALCHEMICAL SYMBOL FOR POT ASHES
+          = ammonium chloride                                              = cineres clavellati, alumen
+          → 002A * asterisk                                     1F759      ALCHEMICAL SYMBOL FOR BRICK
+          → 26B9 ⚹ sextile                                      1F75A      ALCHEMICAL SYMBOL FOR POWDERED BRICK
+          → 2733 ✳ eight spoked asterisk                                   = later cibratus, farina laterum
+1F73A     ALCHEMICAL SYMBOL FOR ARSENIC                         Composition
+          → 29DF ⧟ double-ended multimap                        1F75B    ALCHEMICAL SYMBOL FOR AMALGAM
+1F73B     ALCHEMICAL SYMBOL FOR REALGAR                         1F75C    ALCHEMICAL SYMBOL FOR STRATUM SUPER
+          = arsenic sulfide                                              STRATUM
+1F73C     ALCHEMICAL SYMBOL FOR REALGAR-2                       1F75D    ALCHEMICAL SYMBOL FOR STRATUM SUPER
+          = arsenic sulfide                                              STRATUM-2
+1F73D     ALCHEMICAL SYMBOL FOR AURIPIGMENT
+                                                                Processes
+          = orpiment
+          = arsenic trisulfide                                  1F75E     ALCHEMICAL SYMBOL FOR SUBLIMATION
+1F73E     ALCHEMICAL SYMBOL FOR BISMUTH ORE                               → 260A ☊ ascending node
+          = tinglass                                                      → 264E ♎ libra
+          → 2646 ♆ neptune                                      1F75F     ALCHEMICAL SYMBOL FOR PRECIPITATE
+1F73F     ALCHEMICAL SYMBOL FOR TARTAR                          1F760     ALCHEMICAL SYMBOL FOR DISTILL
+          = impure potassium tartrate                                     = sublimate
+          → 1CED4        alchemical symbol for salt of tartar   1F761     ALCHEMICAL SYMBOL FOR DISSOLVE
+1F740     ALCHEMICAL SYMBOL FOR TARTAR-2                                  → 0192 ƒ latin small letter f with hook
+          = impure potassium tartrate                                     → 2A0D ⨍ finite part integral
+1F741     ALCHEMICAL SYMBOL FOR QUICK LIME                      1F762     ALCHEMICAL SYMBOL FOR DISSOLVE-2
+          = calx viva                                                     = water, aqua
+          = calcium oxide                                       1F763     ALCHEMICAL SYMBOL FOR PURIFY
+1F742     ALCHEMICAL SYMBOL FOR BORAX                                     → 260B ☋ descending node
+1F743     ALCHEMICAL SYMBOL FOR BORAX-2                         1F764     ALCHEMICAL SYMBOL FOR PUTREFACTION
+1F744     ALCHEMICAL SYMBOL FOR BORAX-3                         Apparatus
+1F745     ALCHEMICAL SYMBOL FOR ALUM
+                                                                1F765     ALCHEMICAL SYMBOL FOR CRUCIBLE
+1F746     ALCHEMICAL SYMBOL FOR OIL                                       = tigillum
+          → 0F1C { tibetan sign rdel dkar gsum                            → 1F70A     alchemical symbol for vinegar
+          → 1CED2        alchemical symbol for oil inverted     1F766     ALCHEMICAL SYMBOL FOR CRUCIBLE-2
+1F747     ALCHEMICAL SYMBOL FOR SPIRIT                          1F767     ALCHEMICAL SYMBOL FOR CRUCIBLE-3
+1F748     ALCHEMICAL SYMBOL FOR TINCTURE                        1F768     ALCHEMICAL SYMBOL FOR CRUCIBLE-4
+1F749     ALCHEMICAL SYMBOL FOR GUM                                       → 0166 Ŧ latin capital letter t with stroke
+1F74A     ALCHEMICAL SYMBOL FOR WAX                             1F769     ALCHEMICAL SYMBOL FOR CRUCIBLE-5
+          = cera
+                                                                1F76A     ALCHEMICAL SYMBOL FOR ALEMBIC
+1F74B     ALCHEMICAL SYMBOL FOR POWDER
+                                                                1F76B     ALCHEMICAL SYMBOL FOR BATH OF MARY
+          = pulvis
+                                                                          = balneum mariae
+1F74C     ALCHEMICAL SYMBOL FOR CALX
+                                                                1F76C     ALCHEMICAL SYMBOL FOR BATH OF VAPOURS
+          = calcinare
+                                                                          = balneum vaporis
+          = oxide residue, calcium oxide
+                                                                1F76D     ALCHEMICAL SYMBOL FOR RETORT
+1F74D     ALCHEMICAL SYMBOL FOR TUTTY
+          = tutia, crude zinc oxide sublimate                             → 2697 ⚗ alembic
+          = aes viride
+1F74E     ALCHEMICAL SYMBOL FOR CAPUT MORTUUM
+          = worthless residue of sublimation or distillation
+1F74F     ALCHEMICAL SYMBOL FOR SCEPTER OF JOVE
+
+
+The Unicode Standard, Version 18.0, Copyright © 1991-2026 Unicode, Inc. All rights reserved.                     1874
+1F76E                                           Alchemical Symbols                             1F77F
+
+
+Time
+1F76E       ALCHEMICAL SYMBOL FOR HOUR
+            • simple form is 29D6 ⧖
+            → 231B ⌛ hourglass
+            → 29D6 ⧖ white hourglass
+1F76F       ALCHEMICAL SYMBOL FOR NIGHT
+1F770       ALCHEMICAL SYMBOL FOR DAY-NIGHT
+1F771       ALCHEMICAL SYMBOL FOR MONTH
+            = mensis
+            → 22A0 ⊠ squared times
+Measures
+1F772    ALCHEMICAL SYMBOL FOR HALF DRAM
+         = drachma semis
+         • handwritten ligature of 0292 ʒ + 00DF ß ,
+           typically spelled out as ʒss
+         → 0292 ʒ latin small letter ezh
+1F773    ALCHEMICAL SYMBOL FOR HALF OUNCE
+         = uncia semis
+         • handwritten ligature of 2125 ℥ + 00DF ß ,
+           typically spelled out as 2125 ℥ ss
+         → 2125 ℥ ounce sign
+Other symbol
+1F774 🝴 LOT OF FORTUNE
+         = pars fortunae
+         → 2297 ⊗ circled times
+Eclipse symbols
+1F775 🝵 OCCULTATION
+           → 260C ☌ conjunction
+1F776 🝶 LUNAR ECLIPSE
+           → 260D ☍ opposition
+Historical symbols for asteroids
+1F777 🝷 VESTA FORM TWO
+            → 26B6 ⚶ vesta
+1F778 🝸 ASTRAEA FORM TWO
+            → 2BD9 ⯙ astraea
+1F779 🝹 HYGIEA FORM TWO
+            → 2BDA ⯚ hygiea
+1F77A 🝺 PARTHENOPE FORM TWO
+            = Lyra
+            → 1CEC4 𜻄 parthenope
+Symbols for dwarf planets
+1F77B 🝻 HAUMEA
+1F77C 🝼 MAKEMAKE
+1F77D 🝽 GONGGONG
+1F77E 🝾 QUAOAR
+1F77F 🝿 ORCUS
+
+
+
+
+The Unicode Standard, Version 18.0, Copyright © 1991-2026 Unicode, Inc. All rights reserved.     1875
+

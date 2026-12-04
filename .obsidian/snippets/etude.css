@@ -1,0 +1,8 @@
+/* Glyphes alchimiques : police Symbola en secours */
+body {
+  --font-text-theme: "Inter", "Noto Sans", "Symbola";
+  --font-monospace-theme: "JetBrains Mono", "Noto Sans Mono", "Symbola";
+}
+/* Vignettes des fiches : taille fixe, centrées dans les tableaux */
+.markdown-rendered table img, .markdown-source-view table img { width: 160px; max-width: 160px; }
+.markdown-rendered td, .markdown-rendered th { vertical-align: middle; }

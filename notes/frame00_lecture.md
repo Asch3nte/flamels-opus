@@ -1,0 +1,107 @@
+# Frame 00 : chaque glyphe dans sa configuration exacte
+
+Statut : **proposé**, à valider par l'utilisateur.
+L'identité de chaque glyphe et ses deux sens sont dans `REGISTRE_GLYPHES.md`.
+
+## Méthode
+
+- **Identité** : établie sur toute l'animation. Les couches tournent toutes deux
+  à 4,8°/frame (360° par boucle de 75 frames) : N + P en sens antihoraire, g + h
+  en sens horaire.
+  - Mesure : `outils/rate.py`, et `outils/derotation.py` qui superpose les frames.
+  - Le suivi des couches ne s'appuie pas sur les satellites, qui se perdent après
+    la frame 33.
+- **Rotation à l'écran** : dans une couche rigide, un glyphe placé à l'angle
+  polaire φ est tourné de **φ + 90°** par rapport à sa forme 0° (sa forme en
+  position N4).
+- **Satellites** : rotation mesurée par corrélation (`outils/suivi_medaillons.py`).
+- **Notation** : **=0°** et **=180°** désignent un sens exact. Toute autre valeur
+  est un sens **intermédiaire** : on donne alors les deux lectures et le sens le
+  plus proche.
+
+## Tableau
+
+| Id | Heure | Rotation | Sens | Lecture dans cette configuration |
+|---|---|---|---|---|
+| A | 12 h | 0° (fixe) | =0° | Argent (1F71B) |
+| A1 | au-dessus de A | 0° | =0° | Acetum, vinaigre (Pl. 15) ; à 180° ce serait Powder |
+| B | 8 h | 0° (fixe) | =0° | Mercure sublimé (1F711/12), arc vers le haut = sublimé |
+| B1 | au-dessus de B | 190° | ≈180° | « AR » retourné : aucune lecture à 180° ; à 0° = eau régale (1F707) |
+| B2 | sur B | 0° | =0° | ♁ antimoine / Terre |
+| C | 4 h | 0° (fixe) | =0° | Régule de cuivre (1F735) |
+| C1 | au-dessus de C | 185° | ≈180° | trident étoilé retourné : aucune lecture à 180° ; à 0° = 1F752 |
+| Z | centre | fixe | =0° | Borax-2 (1F743) |
+| N1 | 12 h | 180° | =180° | ♀ + petit cercle ≈ minerai de cuivre (1F720) ; à 0° = minerai d'antimoine (1F72B) |
+| N2 | 2 h | 120° | intermédiaire | symétrique : Stratum super stratum (1F75C) dans tous les sens |
+| N3 | 4 h | 60° | intermédiaire | vu presque couché : Acid. arsenici (Pl. 24) ; à 0° et 180° = Crocus de cuivre (1F723) |
+| N4 | 6 h | 0° | =0° | Régule d'antimoine (1F730) |
+| N5 | 8 h | 300° (−60°) | intermédiaire, plus proche de 0° | 0° : régule de cuivre (1F735) / 180° : régule d'antimoine (≈ Pl. 8) |
+| N6 | 10 h | 240° (−120°) | intermédiaire, plus proche de 180° | 0° : régule de cuivre / 180° : régule d'antimoine |
+| P1 | 12 h | 180° | =180° | symétrique : antimoniate de cuivre (1F725) |
+| P2 | 8 h | ≈300° (−61°) | intermédiaire, plus proche de 0° | 0° : Calx (1F74C) / 180° : aucune lecture |
+| P3 | 4 h | 60° | intermédiaire, plus proche de 0° | 0° : sublimé d'antimoine (1F72C) / 180° : sublimé de cuivre (1F722) |
+| g1 | 12 h | 180° | =180° | symétrique : Sel (1F714) ; l'aspect ⊕ (vert-de-gris) vient du rayon de P1 qui le traverse |
+| g2 | 2 h | 120° | intermédiaire, plus proche de 180° | 0° : sublimé d'antimoine (1F72C) / 180° : sublimé de cuivre (1F722) |
+| g3 | 4 h | 60° | intermédiaire, plus proche de 0° | 0° : Calx (1F74C) / 180° : aucune lecture |
+| g4 | 6 h | 0° | =0° | Antimoniate de cuivre (1F725) |
+| g5 | 8 h | 300° (−60°) | intermédiaire, plus proche de 0° | 0° : Crocus de cuivre-2 (1F724) / 180° : aucune lecture |
+| g6 | 10 h | 240° (−120°) | intermédiaire, plus proche de 180° | 0° : sel gemme (1F719) / 180° : aucune lecture |
+| h1 | 12 h | 180° | =180° | non identifié |
+| h2 | 1 h | 150° | intermédiaire | non identifié |
+| h3 | 2 h | 120° | intermédiaire | 0° : ♁ antimoine (si une croix est cachée) / 180° : ♀ cuivre |
+| h4 | 3 h | 90° | de côté | non identifié |
+| h5 | 4 h | 60° | intermédiaire | + vinaigre (1F70A), symétrique |
+| h6 | 5 h | 30° | intermédiaire | + vinaigre (1F70A) |
+| h7 | 6 h | 0° | =0° | non identifié |
+| h8 | 7 h | 330° (−30°) | intermédiaire, plus proche de 0° | 0° : ♀ cuivre / 180° : ♁ antimoine |
+| h9 | 8 h | 300° (−60°) | intermédiaire | Nitre (⦶) ou vert-de-gris (⊕), incertain |
+| h10 | 9 h | 270° | de côté | 0° : ▽ eau / 180° : △ feu, incertain ; ici couché, ni l'un ni l'autre |
+| h11 | 10 h | 240° | intermédiaire | Argent (1F71B), incertain |
+| h12 | 11 h | 210° | intermédiaire, plus proche de 180° | Argent (1F71B), incertain |
+
+## Ce qui est propre à la frame 00 : six rayons alignés
+
+En frame 00, toutes les couches sont alignées sur les mêmes six rayons (12, 2, 4,
+6, 8 et 10 h). Les trois médaillons occupent les rayons pairs des nœuds P.
+C'est la configuration de départ, où chaque rayon se lit de l'extérieur vers le
+centre. Les colonnes suivent le rayon de l'extérieur vers le centre ; « — »
+indique qu'aucun élément n'occupe cette place.
+
+| Rayon | Médaillon (+ satellite) | Nœud N | Pendentif h | Nœud P | Glyphe g |
+|---|---|---|---|---|---|
+| 12 h | A Argent (+ A1 vinaigre) | N1 cuivre (antimoine à 0°) | h1 ? | P1 antimoniate de cuivre | g1 Sel |
+| 2 h | — | N2 stratum super stratum | h3 ♁ ? | — | g2 sublimé (cuivre/antimoine) |
+| 4 h | C régule de cuivre (+ C1) | N3 crocus de cuivre / arsenic | h5 vinaigre | P3 sublimé d'antimoine | g3 Calx |
+| 6 h | — | N4 régule d'antimoine | h7 ? | — | g4 antimoniate de cuivre |
+| 8 h | B mercure sublimé (+ B1, B2 ♁) | N5 régule de cuivre/antimoine | h9 nitre ? | P2 Calx | g5 crocus de cuivre |
+| 10 h | — | N6 régule de cuivre/antimoine | h11 argent ? | — | g6 sel gemme |
+
+Pistes de « formules », à vérifier plus tard dans les textes de Flamel :
+
+- **4 h** : cuivre (régule, crocus) + vinaigre → sublimation par l'antimoine →
+  calcination. Cela ressemble à une recette de préparation du cuivre.
+- **8 h** : mercure sublimé + eau régale + antimoine → régule → calx → crocus de
+  cuivre.
+- **12 h** : argent + vinaigre → antimoine / cuivre → sel. C'est l'axe vertical,
+  qui passe par le centre Z (borax, un fondant).
+- **Triade des médaillons** : Lune (argent), Mercure, Vénus (cuivre). Chez
+  Flamel, la première projection se fait sur le mercure et donne de l'argent ;
+  ce lien reste à vérifier dans les sources.
+
+## Comparaison avec le second chercheur
+
+Voir `sources/second-chercheur_frame1.md`. Ses identifications des 9 glyphes
+gris (P1–P3, g1–g6) concordent toutes avec les nôtres, y compris :
+
+- le sens de rotation des deux couches ;
+- l'illusion ⊕ / ⊖ de g1.
+
+Ses notes ajoutent deux précisions :
+
+- Il lit P3 et g2 sous leur seule forme 1F72C (sublimé d'antimoine). Nous
+  précisons qu'en frame 00 :
+  - P3 est à 60°, plus proche de 0°, ce qui donne bien 1F72C ;
+  - g2 est à 120°, plus proche de 180°, ce qui tire vers 1F722 (sublimé de
+    cuivre).
+- Il ne mentionne pas les nœuds N, les pendentifs h, les médaillons ni les
+  satellites.

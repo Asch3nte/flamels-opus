@@ -1,0 +1,32 @@
+# Étude du cercle alchimique `gnostifr.gif`
+
+![](images/gnostifr.gif)
+
+## Où aller
+
+- **[Registre des glyphes](REGISTRE_GLYPHES.md)** : le décodage, avec un lien vers chaque fiche.
+- **[Lecture de la frame 00](notes/frame00_lecture.md)** : chaque glyphe dans son orientation exacte, les rayons alignés, la comparaison avec le second chercheur.
+- **[Reste à faire](RESTE_A_FAIRE.md)** : ce qui est ouvert ou en attente de validation.
+- **[Pistes de lecture globale](notes/lecture-globale.md)** : les hypothèses de « formules ».
+- **[Notes du second chercheur](sources/second-chercheur_frame1.md)**
+
+## Images
+
+- [Frame 00 annotée](images/gnostifr_frames/annotations/annot_frame_00_EN.png)
+- [Couche horaire superposée](images/gnostifr_frames/annotations/couche_horaire_superposition.png) (g, h, texte intérieur)
+- [Couche antihoraire superposée](images/gnostifr_frames/annotations/couche_antihoraire_superposition.png) (N, P)
+
+## Comment me faire un retour
+
+Écris directement dans une fiche ou dans le registre, puis dis à Claude « j'ai annoté ».
+
+- Pour valider une lecture : remplace `proposé` par `validé`.
+- Pour poser une question ou corriger, ajoute un encadré sous la ligne concernée :
+
+```
+> [!question] g2 : pourquoi le sens 180° ?
+> [!note] N3 : à comparer avec la planche 27
+```
+
+Claude cherche tous les encadrés `[!question]` et `[!note]`, y répond, met les
+fichiers à jour et enregistre la séance dans git.

@@ -1,0 +1,8 @@
+# Scans du livre : retéléchargeables depuis Source Library (voir CLAUDE.md)
+sources/lydy-tenger-scans/
+# État d'interface Obsidian, propre à chaque poste
+.obsidian/workspace*.json
+.obsidian/cache
+.trash/
+__pycache__/
+*.py[cod]
