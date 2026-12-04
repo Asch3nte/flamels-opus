@@ -31,6 +31,13 @@ Ce fichier est relu à chaque session : il porte la méthode et l'état présent
     `https://images.sourcelibrary.org/pages/69c866786c6f3cc53c85640c/00NN.jpg`
     (copies locales dans `sources/lydy-tenger-scans/`).
   - Index des formes : scan 0032. Règles d'orientation : p. 44 (scan 48).
+- **Police** : les glyphes du GIF sont des caractères Unicode dessinés en
+  **Symbola**. Comparer à Symbola (`outils/compare_symbola.py`), pas seulement
+  aux dessins du tableau Unicode, qui diffèrent parfois.
+- Unicode ne donne pas toujours de sens : la proposition L2/09-037R2 (2009)
+  liste certains noms sans annotation (ex. 1F751/1F752 TRIDENT).
+- Table de Worlidge (1671), dans le *Testament* de Basile Valentin, Source
+  Library book `7fad466b-fc3a-4869-8b8d-8b121fd2def6`, p. 28.
 
 ## Conventions (fixées avec l'utilisateur)
 
@@ -59,8 +66,9 @@ Ce fichier est relu à chaque session : il porte la méthode et l'état présent
 - Dépôt git, remote privé GitHub `Asch3nte/etude-gnostifr` : committer en fin
   de séance (message en français).
 
-## État présent (mis à jour le 2026-12-04)
+## État présent (mis à jour le 2026-12-05)
 
+- Double vérification des glyphes faite le 2026-12-05 (`notes/verification_2026-12-05.md`), en attente de validation.
 - Frame 00 annotée (v2, lecture 0°/180°, g et h) et lue dans sa configuration
   exacte (`notes/frame00_lecture.md`) : **en attente de validation**.
 - Un second chercheur travaille avec l'utilisateur : ses notes vont dans

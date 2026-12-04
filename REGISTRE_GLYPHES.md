@@ -18,7 +18,7 @@ Mouvement : **F** fixe · **CCW** couche antihoraire (N, P) · **CW** couche hor
 | [C](glyphes/C.md) | 836,700 | F | ♀ couronné | 1F735 Regulus-4 (régule de cuivre) | — | Pl. 75 couronne = Regulus ; cf. Pl. 8 | proposé |
 | [A1](glyphes/A1.md) | 512,16 | S | ♀ à trois barres | (pas de code) | 1F74B Powder | 0° Pl. 15 Acetum | proposé |
 | [B1](glyphes/B1.md) | 190,574 | S | « AR » | 1F707 Aqua regia-2 | — | Pl. 102 Aqua Regis | proposé |
-| [C1](glyphes/C1.md) | 834,574 | S | ∈ barré + ✳ | 1F752 Starred trident | — | ✳ Sal ammoniacum (Pl. 49) | proposé |
+| [C1](glyphes/C1.md) | 834,574 | S | ∈ barré + ✳ | 1F752 Starred trident (sans sens Unicode) | — | absent d'un seul tenant ; Є barré = Crocus martis (Pl. 32) + ✳ Sal ammoniacum (Pl. 49) → hypothèse | proposé |
 | [B2](glyphes/B2.md) | 190,634 | ? | ♁ | 1F703 / 1F72B | (♀ cuivre) | p. 48 Stibium | proposé |
 | [Z](glyphes/Z.md) | 512,505 | F | W + tige | 1F743 Borax-2 | — | Pl. 110 / 73 Borax | proposé |
 
@@ -27,9 +27,9 @@ Mouvement : **F** fixe · **CCW** couche antihoraire (N, P) · **CW** couche hor
 | Id | Pos. | Forme | Lecture 0° | Lecture 180° | Livre | Statut |
 |---|---|---|---|---|---|---|
 | [N1](glyphes/N1.md) | 512,254 | ♁ + petit cercle | 1F72B Antimony ore | ≈ 1F720 Copper ore | Pl. 8 Antimonium | 0° validé, 180° proposé |
-| [N2](glyphes/N2.md) | 736,382 | deux S entrelacés | 1F75C Stratum super stratum | identique | Pl. 104 | proposé |
-| [N3](glyphes/N3.md) | 736,640 | o+o (tick central) | 1F723 Crocus of copper | identique | Pl. 27 Crocus Veneris ; de côté : Pl. 24 Acid. arsenici | proposé |
-| [N4](glyphes/N4.md) | 512,772 | coupe + couronne | 1F730 Regulus of antimony | dôme à 3 lobes, non trouvé | Pl. 75 | proposé |
+| [N2](glyphes/N2.md) | 736,382 | S + petite croix + S | **1F749 Gum** (corrige « Stratum ») | identique | Pl. 105 « S+S Gummi arabicum » | proposé |
+| [N3](glyphes/N3.md) | 736,640 | o+o (tick central) | 1F723 Crocus of copper | identique | Pl. 26 Crocus Veneris (exact) ; de côté : Pl. 24 Acid. arsenici | proposé |
+| [N4](glyphes/N4.md) | 512,772 | coupe + couronne | 1F730 Regulus of antimony | dôme à 3 lobes : aucune entrée (vérifié) | Pl. 75 | proposé |
 | [N5](glyphes/N5.md) | 288,640 | ♀ couronné | 1F735 Regulus-4 | couronne sous ♁ ≈ Pl. 8 Antimonii regulus | comme C | proposé |
 | [N6](glyphes/N6.md) | 288,382 | idem N5 | idem | idem | idem | proposé |
 
@@ -37,11 +37,15 @@ Mouvement : **F** fixe · **CCW** couche antihoraire (N, P) · **CW** couche hor
 
 | Id | Pos. | Forme | Lecture 0° | Lecture 180° | Livre | Statut |
 |---|---|---|---|---|---|---|
-| [P1](glyphes/P1.md) | 512,326 | croix–cercle–croix | 1F725 Copper antimoniate | identique | famille Crocus Veneris (Pl. 15/27) | proposé (corrige « ☿ ») |
+| [P1](glyphes/P1.md) | 512,326 | croix–cercle–croix | 1F725 Copper antimoniate | identique | Pl. 20 Crocus Veneris, Lapis haematites (exact) | proposé (corrige « ☿ ») |
 | [P2](glyphes/P2.md) | 350,604 | C fléché | 1F74C Calx | Ɔ, sans sens | Pl. 30–32 ; flèche = fer (p. 44) | validé (Calx) |
 | [P3](glyphes/P3.md) | 674,606 | ✳ + ○ | 1F72C Sublimate of antimony | 1F722 Sublimate of copper | ✳ Sal ammoniacum | proposé |
 
 ## Glyphes volants (CW, à 60° d'intervalle, r ≈ 160)
+
+Double vérification du 2026-12-05 : les glyphes sont des caractères Unicode
+dessinés dans la police **Symbola** ; c'est contre elle (pas contre les dessins
+de référence du tableau Unicode) qu'il faut comparer. Voir `notes/verification_2026-12-05.md`.
 
 Concordance totale avec le second chercheur pour P1–P3 et g1–g6
 (`sources/second-chercheur_frame1.md`).
@@ -54,20 +58,20 @@ g2, g3, g4 sont les jumeaux de P3, P2, P1 et tournent en sens inverse.
 | [g2](glyphes/g2.md) | 650,433 | ✳ + ○ | 1F72C | 1F722 | = P3 | proposé |
 | [g3](glyphes/g3.md) | 650,593 | C fléché | 1F74C Calx | — | = P2 | proposé |
 | [g4](glyphes/g4.md) | 512,673 | croix–cercle–croix | 1F725 | identique | = P1 | proposé |
-| [g5](glyphes/g5.md) | 373,593 | ΦЄ | 1F724 Crocus of copper-2 | — | Crocus Veneris | proposé |
+| [g5](glyphes/g5.md) | 373,593 | ΦЄ | 1F724 Crocus of copper-2 | — | Pl. 32 Crocus Veneris « ΦЄ » (exact) | proposé |
 | [g6](glyphes/g6.md) | 373,433 | ◇ + tige | 1F719 Rock salt-2 | — | Pl. 71 Sal gemmae | proposé |
 
 ## Pendentifs (CW, r ≈ 228, à moitié cachés sous la bande de texte)
 
 | Id | Pos. f00 | Partie visible | Lecture | Statut |
 |---|---|---|---|---|
-| [h1](glyphes/h1.md) | 512,285 | cercle à rayons / disque | ? | incertain |
-| [h2](glyphes/h2.md) | 626,315 | deux crochets ꝏ | ? | incertain |
+| [h1](glyphes/h1.md) | 512,285 | cercle à rayons / disque | ? 1F73B Realgar si croix cachée | incertain |
+| [h2](glyphes/h2.md) | 626,315 | deux crochets ꝏ | ? bas de 1F749 Gum (S+S) | incertain |
 | [h3](glyphes/h3.md) | 709,399 | petit cercle sur tige | ♁ si croix cachée | incertain |
-| [h4](glyphes/h4.md) | 740,513 | demi-cercle | ? | incertain |
-| [h5](glyphes/h5.md) | 709,627 | + | 1F70A Vinegar | proposé |
-| [h6](glyphes/h6.md) | 626,710 | + | 1F70A Vinegar | proposé |
-| [h7](glyphes/h7.md) | 512,741 | demi-cercle | ? | incertain |
+| [h4](glyphes/h4.md) | 740,513 | demi-cercle ◡ | ? 1F75F Precipitate (180° : 1F75E Sublimation) | incertain |
+| [h5](glyphes/h5.md) | 709,627 | croix sur longue tige | 1F70A Vinegar, ou ♀ au cercle caché | incertain |
+| [h6](glyphes/h6.md) | 626,710 | croix sur longue tige | 1F70A Vinegar, ou ♀ au cercle caché | incertain |
+| [h7](glyphes/h7.md) | 512,741 | demi-cercle ◡ | ? 1F75F Precipitate (180° : 1F75E Sublimation) | incertain |
 | [h8](glyphes/h8.md) | 398,710 | ♀ | cuivre (0°) / ♁ (180°) | proposé |
 | [h9](glyphes/h9.md) | 314,627 | demi-cercle barré | ⦶ Nitre ou ⊕ Verdigris | incertain |
 | [h10](glyphes/h10.md) | 284,513 | V | ▽ eau (0°) / △ feu (180°) si fermé | incertain |

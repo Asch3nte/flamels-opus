@@ -1,6 +1,6 @@
 # Reste à faire — étude gnostifr
 
-Mis à jour le 2026-12-04. Ne porte que l'ouvert ; le validé part dans
+Mis à jour le 2026-12-05. Ne porte que l'ouvert ; le validé part dans
 `RESTE_A_FAIRE.archive.md`.
 
 ## En attente de validation
@@ -16,9 +16,16 @@ Mis à jour le 2026-12-04. Ne porte que l'ouvert ; le validé part dans
 - [ ] Même exercice (lecture en configuration exacte) pour les autres frames,
       puis annoter les 9 autres frames retenues (06 12 18 25 31 37 44 50 62), en
       suivant chaque élément d'une frame à l'autre.
-- [ ] Vérifier dans le livre : N4 à 180° (dôme à trois lobes) ; A1 à 180°
-      (forme « Pulvis ») ; P1 croix–cercle–croix (planche exacte).
-- [ ] Pendentifs non identifiés : h1, h2, h4, h7 ; confirmer h3, h9, h10.
+- [ ] Valider la double vérification du 2026-12-05
+      (`notes/verification_2026-12-05.md`) : N2 corrigé en Gomme (1F749) ;
+      planches exactes ajoutées ; C1 = 1F752 sans sens attesté (hypothèse
+      crocus martis + sel ammoniac).
+- [ ] Restent sans entrée après vérification : N4 à 180° ; C1 comme signe
+      unique. Piste : Schneider, *Lexikon alchemistisch-pharmazeutischer
+      Symbole* (1962), classé par sens, non disponible ici.
+- [ ] Pendentifs : candidats posés (voir la note de vérification), mais seule
+      leur moitié est visible. Chercher une frame où la bande de texte en
+      découvre davantage ; sinon les laisser incertains.
 - [ ] Transcrire les textes latins (anneaux R1–R3, médaillons, bande intérieure).
 - [ ] Confronter les pistes de « formules » aux textes de Flamel sur Source
       Library (Livre des figures hiéroglyphiques id 69b418f02b0edf3eaa2de597 ;

@@ -29,10 +29,10 @@ L'identité de chaque glyphe et ses deux sens sont dans `REGISTRE_GLYPHES.md`.
 | B1 | au-dessus de B | 190° | ≈180° | « AR » retourné : aucune lecture à 180° ; à 0° = eau régale (1F707) |
 | B2 | sur B | 0° | =0° | ♁ antimoine / Terre |
 | C | 4 h | 0° (fixe) | =0° | Régule de cuivre (1F735) |
-| C1 | au-dessus de C | 185° | ≈180° | trident étoilé retourné : aucune lecture à 180° ; à 0° = 1F752 |
+| C1 | au-dessus de C | 185° | ≈180° | trident étoilé retourné : aucune lecture à 180° ; à 0° = 1F752, sans sens Unicode ; hypothèse : crocus martis + sel ammoniac |
 | Z | centre | fixe | =0° | Borax-2 (1F743) |
 | N1 | 12 h | 180° | =180° | ♀ + petit cercle ≈ minerai de cuivre (1F720) ; à 0° = minerai d'antimoine (1F72B) |
-| N2 | 2 h | 120° | intermédiaire | symétrique : Stratum super stratum (1F75C) dans tous les sens |
+| N2 | 2 h | 120° | intermédiaire | quasi symétrique : Gomme, gomme arabique (1F749, Pl. 105) dans tous les sens |
 | N3 | 4 h | 60° | intermédiaire | vu presque couché : Acid. arsenici (Pl. 24) ; à 0° et 180° = Crocus de cuivre (1F723) |
 | N4 | 6 h | 0° | =0° | Régule d'antimoine (1F730) |
 | N5 | 8 h | 300° (−60°) | intermédiaire, plus proche de 0° | 0° : régule de cuivre (1F735) / 180° : régule d'antimoine (≈ Pl. 8) |
@@ -70,7 +70,7 @@ indique qu'aucun élément n'occupe cette place.
 | Rayon | Médaillon (+ satellite) | Nœud N | Pendentif h | Nœud P | Glyphe g |
 |---|---|---|---|---|---|
 | 12 h | A Argent (+ A1 vinaigre) | N1 cuivre (antimoine à 0°) | h1 ? | P1 antimoniate de cuivre | g1 Sel |
-| 2 h | — | N2 stratum super stratum | h3 ♁ ? | — | g2 sublimé (cuivre/antimoine) |
+| 2 h | — | N2 gomme | h3 ♁ ? | — | g2 sublimé (cuivre/antimoine) |
 | 4 h | C régule de cuivre (+ C1) | N3 crocus de cuivre / arsenic | h5 vinaigre | P3 sublimé d'antimoine | g3 Calx |
 | 6 h | — | N4 régule d'antimoine | h7 ? | — | g4 antimoniate de cuivre |
 | 8 h | B mercure sublimé (+ B1, B2 ♁) | N5 régule de cuivre/antimoine | h9 nitre ? | P2 Calx | g5 crocus de cuivre |

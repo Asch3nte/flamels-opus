@@ -31,7 +31,7 @@ Pas encore de note.
 
 ## Remarques et retours
 
-—
+- **Vérifié le 2026-12-05** : forme Symbola de 1F711 MERCURY SUBLIMATE identique. Le livre (Pl. 16) écrit Mercurius sublimatus autrement (☿ + ♎) : même sens, autre dessin.
 
 <!-- Ajouter ici les retours, par exemple :
 > [!question] …
