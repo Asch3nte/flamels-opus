@@ -31,7 +31,7 @@ Mouvement : **F** fixe · **CCW** couche antihoraire (N, P) · **CW** couche hor
 | [N3](glyphes/N3.md) | 736,640 | o+o (tick central) | 1F723 Crocus of copper | identique | Pl. 26 Crocus Veneris (exact) ; de côté : Pl. 24 Acid. arsenici | proposé |
 | [N4](glyphes/N4.md) | 512,772 | coupe + couronne | 1F730 Regulus of antimony | dôme à 3 lobes : aucune entrée (vérifié) | Pl. 75 | proposé |
 | [N5](glyphes/N5.md) | 288,640 | ♀ couronné | 1F735 Regulus-4 | couronne sous ♁ ≈ Pl. 8 Antimonii regulus | comme C | proposé |
-| [N6](glyphes/N6.md) | 288,382 | idem N5 | idem | idem | idem | proposé |
+| [N6](glyphes/N6.md) | 288,382 | idem [N5](glyphes/N5.md) | idem | idem | idem | proposé |
 
 ## Nœuds gris (CCW)
 
@@ -47,17 +47,17 @@ Double vérification du 2026-12-05 : les glyphes sont des caractères Unicode
 dessinés dans la police **Symbola** ; c'est contre elle (pas contre les dessins
 de référence du tableau Unicode) qu'il faut comparer. Voir `notes/verification_2026-12-05.md`.
 
-Concordance totale avec le second chercheur pour P1–P3 et g1–g6
+Concordance totale avec le second chercheur pour [P1](glyphes/P1.md)–[P3](glyphes/P3.md) et [g1](glyphes/g1.md)–[g6](glyphes/g6.md)
 (`sources/second-chercheur_frame1.md`).
 
-g2, g3, g4 sont les jumeaux de P3, P2, P1 et tournent en sens inverse.
+[g2](glyphes/g2.md), [g3](glyphes/g3.md), [g4](glyphes/g4.md) sont les jumeaux de [P3](glyphes/P3.md), [P2](glyphes/P2.md), [P1](glyphes/P1.md) et tournent en sens inverse.
 
 | Id | Pos. f00 | Forme | Lecture 0° | Lecture 180° | Livre | Statut |
 |---|---|---|---|---|---|---|
 | [g1](glyphes/g1.md) | 512,353 | ⊖ | 1F714 Salt | identique | Pl. 21 Sal commune, Nitrum | proposé — paraît ⊕ (1F728) en f00 car traversé par un rayon ; ⦶ (1F715 Nitre) vu de côté |
-| [g2](glyphes/g2.md) | 650,433 | ✳ + ○ | 1F72C | 1F722 | = P3 | proposé |
-| [g3](glyphes/g3.md) | 650,593 | C fléché | 1F74C Calx | — | = P2 | proposé |
-| [g4](glyphes/g4.md) | 512,673 | croix–cercle–croix | 1F725 | identique | = P1 | proposé |
+| [g2](glyphes/g2.md) | 650,433 | ✳ + ○ | 1F72C | 1F722 | = [P3](glyphes/P3.md) | proposé |
+| [g3](glyphes/g3.md) | 650,593 | C fléché | 1F74C Calx | — | = [P2](glyphes/P2.md) | proposé |
+| [g4](glyphes/g4.md) | 512,673 | croix–cercle–croix | 1F725 | identique | = [P1](glyphes/P1.md) | proposé |
 | [g5](glyphes/g5.md) | 373,593 | ΦЄ | 1F724 Crocus of copper-2 | — | Pl. 32 Crocus Veneris « ΦЄ » (exact) | proposé |
 | [g6](glyphes/g6.md) | 373,433 | ◇ + tige | 1F719 Rock salt-2 | — | Pl. 71 Sal gemmae | proposé |
 

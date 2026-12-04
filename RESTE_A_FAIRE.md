@@ -9,7 +9,7 @@ Les questions sans réponse (identité, sens, interprétation) sont dans
 ## En attente de validation
 
 - [ ] Frame 00 v2 (`annotations/annot_frame_00_EN.png`) : lectures 0°/180°,
-      g1–g6 réidentifiés, P1 corrigé (1F725), pendentifs h1–h12.
+      [g1](glyphes/g1.md)–[g6](glyphes/g6.md) réidentifiés, [P1](glyphes/P1.md) corrigé (1F725), pendentifs [h1](glyphes/h1.md)–[h12](glyphes/h12.md).
 - [ ] Lecture de la frame 00 dans sa configuration exacte
       (`notes/frame00_lecture.md`) : sens de chaque glyphe, rayons alignés,
       comparaison avec le second chercheur.
@@ -20,10 +20,10 @@ Les questions sans réponse (identité, sens, interprétation) sont dans
       puis annoter les 9 autres frames retenues (06 12 18 25 31 37 44 50 62), en
       suivant chaque élément d'une frame à l'autre.
 - [ ] Valider la double vérification du 2026-12-05
-      (`notes/verification_2026-12-05.md`) : N2 corrigé en Gomme (1F749) ;
-      planches exactes ajoutées ; C1 = 1F752 sans sens attesté (hypothèse
+      (`notes/verification_2026-12-05.md`) : [N2](glyphes/N2.md) corrigé en Gomme (1F749) ;
+      planches exactes ajoutées ; [C1](glyphes/C1.md) = 1F752 sans sens attesté (hypothèse
       crocus martis + sel ammoniac).
-- [ ] Restent sans entrée après vérification : N4 à 180° ; C1 comme signe
+- [ ] Restent sans entrée après vérification : [N4](glyphes/N4.md) à 180° ; [C1](glyphes/C1.md) comme signe
       unique. Piste : Schneider, *Lexikon alchemistisch-pharmazeutischer
       Symbole* (1962), classé par sens, non disponible ici.
 - [ ] Pendentifs : candidats posés (voir la note de vérification), mais seule
