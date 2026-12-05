@@ -208,28 +208,23 @@ Claude Code, run `/session` once, open Obsidian. Everything is in English.
 
 ### 4.2 Feedback conventions
 
-Feedback is written in the card or note concerned. Every note has two
-buttons at the bottom right:
+Feedback is written in the card or note concerned, with the study plugin's
+buttons:
 
-- **✓ Accept**: validates the reading and accepts the corrections (green
-  text) of the selected passage, or of the whole card if nothing is selected.
-  A confirmation lists what will change.
-- **✎ Edit**: opens a short form (correction, question or note) about the
-  selected passage, or the whole card if nothing is selected. Select a few
-  words of the passage first, then click.
-
-In reading view, small buttons also appear in the text itself:
-
-- **✓** next to a *proposed* (or *uncertain*, *to study*) pill: validates the
-  reading.
-- **✎** next to a status pill, or on hover over any paragraph, list item or
-  table row: opens a short form (correction, question or note). It is saved
-  as a callout signed with your initials, under the passage concerned, and
-  the passage turns **orange** until it is handled.
-- At the next `/session`, Claude applies the correction: the new text shows
-  in **green** and Claude answers under your callout. **✓** on the green text
-  accepts it; it then returns to normal, and the exchange stays in the card
-  as a record. Details: [CODE_COULEURS.md](CODE_COULEURS.md).
+- **On every line** (paragraph, list item, table row), at its end: **✓**
+  accepts the line (a *proposed* status becomes *validated*, green corrected
+  text is accepted, otherwise a *validated* pill is added to the line);
+  **✎** opens a short form (correction, question or note) about that line.
+  The buttons are faint and light up when the pointer is over the line
+  (reading view).
+- **In the note's header** (top right): **✓ Accept card** and **✎ Comment
+  card** do the same for the whole card, or for the selected passage.
+- A correction is saved as a callout signed with your initials, under the
+  line, and the line turns **orange** until it is handled. At the next
+  `/session`, Claude applies it: the new text shows in **green**, with
+  Claude's answer under your callout. **✓** on that line accepts it; the
+  exchange stays in the card as a record. Details:
+  [CODE_COULEURS.md](CODE_COULEURS.md).
 
 The same can be typed by hand (Ctrl+E for editing):
   ```

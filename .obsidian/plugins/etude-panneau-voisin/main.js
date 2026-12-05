@@ -161,32 +161,21 @@ module.exports = class PanneauVoisin extends Plugin {
     const en = this.anglais;
     const fichier = this.app.vault.getAbstractFileByPath(ctx.sourcePath);
     if (!fichier) return;
-    // a) statuts à valider : ✓ et ✎
-    el.querySelectorAll('a.tag').forEach((a) => {
-      const href = a.getAttribute('href');
-      if (!STATUTS_A_VALIDER.includes(href) || a.closest('.callout')) return;
-      const memes = Array.from(el.querySelectorAll('a.tag')).filter((x) => x.getAttribute('href') === href);
-      const rang = memes.indexOf(a);
-      const bloc = a.closest('tr, li, p') || a.parentElement;
-      const span = createSpan({ cls: 'fo-boutons' });
-      a.after(span);
-      this.bouton(span, '✓', en ? 'Validate this reading' : 'Valider cette lecture', 'fo-ok',
-        () => this.valide(fichier, ctx, el, href, rang));
-      this.bouton(span, '✎', en ? 'Correct / ask' : 'Corriger / demander', 'fo-crayon',
-        () => this.corrige(fichier, ctx, el, texte(bloc)));
-    });
-    // b) ✎ au survol des paragraphes, éléments de liste, lignes de tableau
+    // ✓ et ✎ au bout de chaque paragraphe, élément de liste, ligne de tableau
     el.querySelectorAll('p, li, tr').forEach((b) => {
       if (b.closest('.callout') || b.closest('thead') || b.querySelector('th') || b.closest('.fo-survol')) return;
-      if (b.tagName === 'LI' && b.querySelector('li')) return;
+      if (b.tagName === 'LI' && b.querySelector('li, p')) return;
+      if (b.tagName === 'P' && b.closest('li')) return;
       const t = texte(b);
       if (t.length < 2) return;
       const hote = b.tagName === 'TR' ? b.lastElementChild : b;
       if (!hote) return;
-      hote.classList.add('fo-bloc');
+      b.classList.add('fo-bloc');
       const s = createSpan({ cls: 'fo-survol' });
       hote.appendChild(s);
-      this.bouton(s, '✎', en ? 'Correct / ask about this' : 'Corriger / demander ici', 'fo-crayon',
+      this.bouton(s, '✓', en ? 'Accept this line (validated)' : 'Accepter cette ligne (validée)', 'fo-ok',
+        () => this.accepteLigne(fichier, ctx, el, t));
+      this.bouton(s, '✎', en ? 'Correct / ask about this line' : 'Corriger / demander sur cette ligne', 'fo-crayon',
         () => this.corrige(fichier, ctx, el, t));
     });
     // c) texte corrigé : ✓ pour l'accepter
@@ -206,6 +195,34 @@ module.exports = class PanneauVoisin extends Plugin {
         if (ouv.some((x) => ecrase(x).length > 3 && te.startsWith(ecrase(x)))) b.classList.add('fo-a-corriger');
       });
     });
+  }
+
+  // ✓ sur une ligne : statut à valider → validé ; texte vert → accepté ;
+  // sinon on ajoute la pastille #statut/valide en fin de ligne.
+  async accepteLigne(fichier, ctx, el, t) {
+    const en = this.anglais, info = ctx.getSectionInfo(el);
+    if (!info) { new Notice('Section introuvable / section not found'); return; }
+    const cle = ecrase(t).slice(0, 25);
+    let msg = null;
+    await this.app.vault.process(fichier, (data) => {
+      const L = data.split('\n');
+      let k = -1;
+      for (let i = info.lineStart; i <= info.lineEnd; i++) {
+        const e = ecrase(md2txt(L[i]));
+        if (e && (e.startsWith(cle) || (cle.length > 8 && e.includes(cle)))) { k = i; break; }
+      }
+      if (k < 0) { msg = en ? 'Line not found.' : 'Ligne introuvable.'; return data; }
+      const avant = L[k];
+      L[k] = L[k].replace(/#statut\/(propose|incertain|a-etudier)(?![\w\/-])/g, '#statut/valide')
+                 .replace(/<span class="corrige"[^>]*>([\s\S]*?)<\/span>/g, '$1');
+      if (L[k] === avant) {
+        if (/#statut\/valide/.test(L[k])) { msg = en ? 'Already validated.' : 'Déjà validée.'; return data; }
+        L[k] = /\|\s*$/.test(L[k]) ? L[k].replace(/\s*\|\s*$/, ' #statut/valide |') : L[k].replace(/\s*$/, ' #statut/valide');
+      }
+      msg = en ? 'Accepted.' : 'Acceptée.';
+      return L.join('\n');
+    });
+    new Notice(msg);
   }
 
   async valide(fichier, ctx, el, href, rang) {
@@ -267,17 +284,20 @@ module.exports = class PanneauVoisin extends Plugin {
       const v = leaf.view;
       if (!v || v.getViewType() !== 'markdown' || v.containerEl.querySelector('.fo-barre')) return;
       const en = this.anglais;
-      const barre = v.containerEl.createDiv({ cls: 'fo-barre' });
+      const actions = v.containerEl.querySelector('.view-header .view-actions');
+      if (!actions) return;
+      const barre = createDiv({ cls: 'fo-barre' });
+      actions.prepend(barre);
       const mk = (txt, titre, cls, action) => {
         const b = barre.createEl('button', { text: txt, cls: 'fo-barre-btn ' + cls, attr: { title: titre } });
         b.addEventListener('mousedown', (e) => { e.preventDefault(); this.memoSel = this.selection(v); });
         b.addEventListener('click', (e) => { e.preventDefault(); action(v, this.memoSel); });
       };
-      mk(en ? '✓ Accept' : '✓ Accepter',
+      mk(en ? '✓ Accept card' : '✓ Accepter la fiche',
         en ? 'Validate the reading and accept the corrections (green): of the selected passage, or of the whole card if nothing is selected'
            : 'Valider la lecture et accepter les corrections (vert) : du passage sélectionné, ou de toute la fiche si rien n\'est sélectionné',
         'fo-ok', (vw, sel) => this.accepteUI(vw, sel));
-      mk(en ? '✎ Edit' : '✎ Modifier',
+      mk(en ? '✎ Comment card' : '✎ Commenter la fiche',
         en ? 'Request a correction, ask, or add a note: about the selected passage, or the whole card if nothing is selected'
            : 'Demander une correction, poser une question ou ajouter une note : sur le passage sélectionné, ou sur toute la fiche si rien n\'est sélectionné',
         'fo-crayon', (vw, sel) => this.modifieUI(vw, sel));

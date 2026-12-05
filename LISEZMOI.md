@@ -213,29 +213,24 @@ macOS et Windows (`outils/polices.py`).
 
 ### 4.2 Conventions de retour
 
-Les retours s'écrivent dans la fiche ou la note concernée. Chaque note a deux
-boutons en bas à droite :
+Les retours s'écrivent dans la fiche ou la note concernée, avec les boutons
+du module de l'étude :
 
-- **✓ Accepter** : valide la lecture et accepte les corrections (texte vert)
-  du passage sélectionné, ou de toute la fiche si rien n'est sélectionné. Une
-  confirmation liste ce qui va changer.
-- **✎ Modifier** : ouvre un petit formulaire (correction, question ou note)
-  sur le passage sélectionné, ou sur toute la fiche si rien n'est
-  sélectionné. Sélectionner d'abord quelques mots du passage, puis cliquer.
-
-En mode lecture, de petits boutons apparaissent aussi dans le texte même :
-
-- **✓** à côté d'une pastille *proposé* (ou *incertain*, *à étudier*) :
-  valide la lecture.
-- **✎** à côté d'un statut, ou au survol de n'importe quel paragraphe,
-  élément de liste ou ligne de tableau : ouvre un petit formulaire
-  (correction, question ou note). Il est enregistré comme encadré signé de
-  tes initiales, sous le passage concerné, et le passage passe **en orange**
-  tant qu'il n'est pas traité.
-- À la `/seance` suivante, Claude applique la correction : le nouveau texte
-  s'affiche **en vert** et Claude répond sous ton encadré. **✓** sur le texte
-  vert l'accepte ; il redevient normal, et l'échange reste dans la fiche comme
-  trace. Détails : [CODE_COULEURS.md](CODE_COULEURS.md).
+- **Sur chaque ligne** (paragraphe, élément de liste, ligne de tableau), à sa
+  fin : **✓** accepte la ligne (un statut *proposé* devient *validé*, un texte
+  corrigé en vert est accepté, sinon une pastille *validé* est ajoutée à la
+  ligne) ; **✎** ouvre un petit formulaire (correction, question ou note) sur
+  cette ligne. Les boutons sont pâles et s'allument au survol de la ligne
+  (mode lecture).
+- **Dans l'en-tête de la note** (en haut à droite) : **✓ Accepter la fiche**
+  et **✎ Commenter la fiche** font de même pour toute la fiche, ou pour le
+  passage sélectionné.
+- Une correction est enregistrée comme encadré signé de tes initiales, sous la
+  ligne, et la ligne passe **en orange** tant qu'elle n'est pas traitée. À la
+  `/seance` suivante, Claude l'applique : le nouveau texte s'affiche **en
+  vert**, avec sa réponse sous ton encadré. **✓** sur cette ligne l'accepte ;
+  l'échange reste dans la fiche comme trace. Détails :
+  [CODE_COULEURS.md](CODE_COULEURS.md).
 
 On peut aussi tout écrire à la main (Ctrl+E pour l'édition) :
 
