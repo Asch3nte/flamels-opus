@@ -1,6 +1,6 @@
 # B — Médaillon B
 
-**Statut** : proposé  ·  [← Registre](../REGISTRE_GLYPHES.md)
+**Statut** : #statut/propose  ·  [← Registre](../REGISTRE_GLYPHES.md)
 
 | Frame 00 (à l'écran) |
 |---|
@@ -16,13 +16,13 @@
 
 | Sens | Unicode | Livre (Lüdy-Tenger) |
 |---|---|---|
-| 0° | 1F711/1F712 MERCURY SUBLIMATE (renvoi ♎ 1F75E SUBLIMATION) | Pl. 16 « Mercurius sublimatus » ; p. 44 : arc vers le haut = sublimé/volatil, vers le bas = précipité |
-| 180° | identique ou sans lecture propre | — |
+| #sens/0 | 1F711/1F712 MERCURY SUBLIMATE (renvoi ♎ 1F75E SUBLIMATION) | Pl. 16 « Mercurius sublimatus » ; p. 44 : arc vers le haut = sublimé/volatil, vers le bas = précipité |
+| #sens/180 | #sens/sym identique ou sans lecture propre | — |
 
 ## Frame 00
 
 - **Position** : 188,700 px, 8 h
-- **Rotation à l'écran** : 0° → =0°
+- **Rotation à l'écran** : 0° → #sens/0
 - **Lecture dans cette configuration** : Mercure sublimé (arc vers le haut).
 
 ## Texte de l'anneau du médaillon
@@ -33,7 +33,7 @@
 
 **Mot à mot** : Creatio (la création) · mutationem (le changement, la transmutation) · historicos (historiques) · cum spes (avec l'espoir) · extremum doctrinae (le bout de la doctrine) · materias (*doctrinaematerias*, collé : les matières)
 
-**Sens le plus probable** : « **La création opère la transmutation ; l'espoir au bout de la doctrine, ce sont les matières.** » Thème : le **changement**. Cela s'accorde avec le mercure (sublimé), agent de la transformation. C'est une hypothèse, mais la cohérence est frappante.
+**Sens le plus probable** : « **La création opère la transmutation ; l'espoir au bout de la doctrine, ce sont les matières.** » Thème : le **changement**. Cela s'accorde avec le mercure (sublimé), agent de la transformation. C'est une #source/hypothese, mais la cohérence est frappante.
 
 Lu sur les frames 00, 08, 16 et 24 (recoupées). Pour la nature de ce latin
 (assemblé, mots collés), voir [R1](R1.md) et [M16](../MYSTERES.md).
@@ -55,4 +55,4 @@ Pas encore de note.
 
 | Frame | Rotation | Sens | Lecture |
 |---|---|---|---|
-| 00 | 0° | =0° | Mercure sublimé (arc vers le haut). |
+| 00 | 0° | #sens/0 | Mercure sublimé (arc vers le haut). |

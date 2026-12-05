@@ -23,7 +23,7 @@ Unicode d'origine la cite comme l'une de ses sources.
 | [B](../glyphes/B.md)         | 1F711 Mercury sublimate   | Pl. 16 (autre dessin, même sens)                      |
 | [C](../glyphes/C.md), [N5](../glyphes/N5.md), [N6](../glyphes/N6.md) | 1F735                     | couronne = Regulus (Pl. 75) ; Pl. 8 Antimonii regulus |
 | [Z](../glyphes/Z.md)         | 1F743 Borax-2             | Pl. 110 / 73                                          |
-| [A1](../glyphes/A1.md) 0°     | —                         | Pl. 15 Acetum (exact)                                 |
+| [A1](../glyphes/A1.md) 0°     | —                         | Pl. 15 Acetum #source/atteste                                 |
 | [B1](../glyphes/B1.md) 0°     | 1F707 Aqua regia-2        | Pl. 102                                               |
 | [N1](../glyphes/N1.md) 0°     | 1F72B                     | Pl. 8                                                 |
 | [N2](../glyphes/N2.md)        | **1F749 Gum**             | Pl. 105 « S+S Gummi arabicum »                        |
@@ -50,7 +50,7 @@ Unicode d'origine la cite comme l'une de ses sources.
   signe. Ses deux parties, elles, sont documentées : Є traversé d'un trait =
   Crocus martis (Pl. 32 ; Worlidge 1671) et ✳ = Sal ammoniacum (Pl. 48/49 ;
   Worlidge). La lecture « crocus martis + sel ammoniac » est donc une
-  **hypothèse de composition**, pas une attestation.
+  **#source/hypothese de composition**, pas une attestation.
 - **[N4](../glyphes/N4.md) à 180°** (dôme à trois lobes) : aucune entrée trouvée.
 - **[B1](../glyphes/B1.md) et [C1](../glyphes/C1.md) à 180°** : pas de lecture.
 - **[A1](../glyphes/A1.md) à 180°** : forme 1F74B Powder ; le Pulvis du livre a un autre dessin.

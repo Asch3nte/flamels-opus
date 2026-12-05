@@ -1,6 +1,6 @@
 # D — Disque central
 
-**Statut** : proposé  ·  [← Registre](../REGISTRE_GLYPHES.md)
+**Statut** : #statut/propose  ·  [← Registre](../REGISTRE_GLYPHES.md)
 
 | Frame 00 |
 |---|

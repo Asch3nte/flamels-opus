@@ -1,6 +1,6 @@
 # Z — Centre Z
 
-**Statut** : proposé  ·  [← Registre](../REGISTRE_GLYPHES.md)
+**Statut** : #statut/propose  ·  [← Registre](../REGISTRE_GLYPHES.md)
 
 | Frame 00 (à l'écran) |
 |---|
@@ -16,13 +16,13 @@
 
 | Sens | Unicode | Livre (Lüdy-Tenger) |
 |---|---|---|
-| 0° | 1F743 BORAX-2 | Pl. 110 / 73 : signes « Borax » de cette famille W/V + tige |
-| 180° | identique ou sans lecture propre | — |
+| #sens/0 | 1F743 BORAX-2 | Pl. 110 / 73 : signes « Borax » de cette famille W/V + tige |
+| #sens/180 | #sens/sym identique ou sans lecture propre | — |
 
 ## Frame 00
 
 - **Position** : 512,505 px, centre
-- **Rotation à l'écran** : 0° → =0°
+- **Rotation à l'écran** : 0° → #sens/0
 - **Lecture dans cette configuration** : Borax (fondant).
 
 ## Second chercheur
@@ -42,4 +42,4 @@ Pas encore de note.
 
 | Frame | Rotation | Sens | Lecture |
 |---|---|---|---|
-| 00 | 0° | =0° | Borax (fondant). |
+| 00 | 0° | #sens/0 | Borax (fondant). |

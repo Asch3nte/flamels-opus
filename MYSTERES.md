@@ -16,7 +16,7 @@ Le détail de la vérification est dans
   ne l'a pas en un seul signe. Ses parties sont attestées : Є traversé d'un trait
   = Crocus martis (Pl. 32 ; Worlidge 1671), ✳ = Sal ammoniacum (Pl. 49).
 - **Ce qui manque** : une source qui donne le signe entier avec son sens.
-- **Hypothèse, non attestée** : crocus martis + sel ammoniac (*flores martis*).
+- #source/hypothese : crocus martis + sel ammoniac (*flores martis*).
 - **Pistes** : Schneider, *Lexikon alchemistisch-pharmazeutischer Symbole*
   (1962) ; la police « Newton » du projet Chymistry of Isaac Newton (Indiana),
   car les noms Unicode viennent de leurs relevés ; les manuscrits de Newton ;
@@ -138,7 +138,7 @@ Il n'est pas grammatical et contient des mots modernes (*technologiae*,
 fragments (*sempersunt*, *creareest*, *tenentlucrari*, *esthistoricos*,
 *doctrinaematerias*, *CreatioFinis*), et les mêmes fragments se répètent d'un
 anneau à l'autre dans un autre ordre.
-- **Hypothèse** : texte assemblé ou généré automatiquement à partir d'une
+- #source/hypothese : texte assemblé ou généré automatiquement à partir d'une
   notice sur l'alchimie et de formules sur Flamel.
 - **Conséquence** : il porterait des **thèmes**, pas un message chiffré mot à mot.
 - **Ce qui reste à faire** : chercher la source des fragments (notice

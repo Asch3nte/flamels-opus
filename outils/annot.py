@@ -1,8 +1,10 @@
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from polices import police, FRAMES, RACINE
 import sys, math
 from PIL import Image, ImageDraw, ImageFont
 src, out = sys.argv[1], sys.argv[2]
-B='/usr/share/fonts/liberation-sans-fonts/LiberationSans-Bold.ttf'
-SY='/usr/share/fonts/gdouros-symbola/Symbola.ttf'
+B=police('sans-bold')
+SY=police('symbola')
 fL=ImageFont.truetype(B,22); fS=ImageFont.truetype(B,17); fT=ImageFont.truetype(B,26); fG=ImageFont.truetype(SY,20)
 im=Image.open(src).convert('RGB')
 W=1024; LEG=560

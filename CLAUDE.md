@@ -1,17 +1,20 @@
-# Étude du cercle alchimique animé `gnostifr.gif`
+# Flamel's Opus — étude du cercle alchimique animé `gnostifr.gif`
 
 Projet d'**étude**, pas de programme : on décode la symbolique d'un GIF animé
 (glyphes, orientations, mouvements, combinaisons, formules alchimiques possibles).
 Ce fichier est relu à chaque session : il porte la méthode et l'état présent.
+Il vaut pour **tous les Claude** qui travaillent sur ce dépôt (voir « Deux
+chercheurs, deux Claude »). *English-speaking researcher: this file is in French;
+read it as is and speak to the researcher in the language set in `.langue`.*
 
 ## Où est quoi
 
-(Textes : `outils/deroule.py` déroule un anneau en bande droite pour le lire.)
-
-
 | Chemin | Contenu |
 |---|---|
-| `images/` → `~/Images/GNOSTICS/` | le GIF source, le PDF Unicode alchimie |
+| `README.md` / `LISEZMOI.md` | présentation du projet, installation, travail à deux (EN / FR) |
+| `CODE_COULEURS.md` | le code couleur (défini dans `outils/palette.py`) |
+| `.claude/commands/` | commandes communes : `/seance` (= `/session`), `/traduire` (= `/translate`) |
+| `images/` | le GIF source, le PDF Unicode alchimie (dans le dépôt) |
 | `images/gnostifr_frames/frame_00..74.png` | les 75 frames (1024×1024, 60 ms, boucle ≈ 4,5 s) |
 | `images/gnostifr_frames/selection_annotation/` | les 10 frames retenues : 00 06 12 18 25 31 37 44 50 62 |
 | `images/gnostifr_frames/annotations/` | images annotées livrées + `couche_horaire_superposition.png` |
@@ -22,9 +25,10 @@ Ce fichier est relu à chaque session : il porte la méthode et l'état présent
 | `MYSTERES.md` | **tout ce qui n'est pas résolu** (M01…), à tenir à jour : chaque nouveau doute y entre, chaque résolution validée part dans `MYSTERES.archive.md` |
 | `RESTE_A_FAIRE.md` | chantiers ouverts (archivés dans `RESTE_A_FAIRE.archive.md`) |
 | `notes/` | réflexions d'interprétation (lecture globale, formules) |
-| `outils/` | scripts Python (numpy + PIL ; lancer sans `-I`) |
+| `outils/` | scripts Python (numpy + PIL ; lancer sans `-I`) ; chemins et polices via `outils/polices.py` (portables) ; texte en anneau : `deroule.py` |
 | `sources/` | notes du second chercheur, noms Unicode extraits du PDF, scans du livre (hors git : `sources/lydy-tenger-scans/`, retéléchargeables) |
-| `.obsidian/` | configuration du coffre Obsidian (lanceur « Étude gnostifr » sur le Bureau) |
+| `.obsidian/` | configuration commune du coffre : thème, extraits CSS `etude` et `couleurs`, signets, module `etude-panneau-voisin` |
+| `.langue`, `en/` | **locaux, hors git** : langue et initiales du chercheur ; miroir anglais généré par `/traduire` |
 
 ## Sources
 
@@ -54,16 +58,76 @@ Ce fichier est relu à chaque session : il porte la méthode et l'état présent
   0° = le glyphe tel qu'il est en position N4 (en bas) ; 180° = retourné.
   On note la lecture à 180° **seulement si** elle diffère.
 - Un signe qui ne change jamais d'orientation garde sa lecture telle quelle.
-- Les annotations sont en **anglais** (légende : U, Book, Motion) ; les échanges en français.
+- Les annotations (schémas) sont en **anglais** (légende : U, Book, Motion).
+  Les notes communes sont en **français**. Les échanges se font dans la langue
+  du chercheur (`.langue`).
+- **Code couleur** (`CODE_COULEURS.md`, source unique `outils/palette.py`) :
+  teinte = groupe, luminosité = sens (0° clair → 180° sombre), style =
+  statut / fiabilité. Dans les notes, on l'écrit par étiquettes :
+  `#sens/0|proche0|inter|cote|proche180|180|sym`,
+  `#statut/valide|propose|incertain|a-etudier`, `#mvt/fixe|ccw|cw|spin`,
+  `#source/atteste|hypothese`, et les encadrés `> [!atteste]` / `> [!hypothese]`.
+  Toute nouvelle lecture doit porter ses étiquettes ; tout état nouveau
+  (ex. un autre type de variante) s'ajoute **d'abord** dans `palette.py`.
 - Pour annoter : éditer les entrées `E` de `outils/annot_en.py` (elles doivent
   rester conformes à `REGISTRE_GLYPHES.md`), puis
-  `python3 outils/annot_en.py <frame.png> <sortie.png>`.
+  `python3 outils/annot_en.py <frame.png> <sortie.png> [note_de_lecture.md]`.
+  Le fond de chaque étiquette suit les pastilles `#sens/…` de la note de
+  lecture de la frame (`notes/frameNN_lecture.md`).
+- Après toute modification de notes : `python3 outils/liens_ids.py <fichiers>`
+  (identifiants cliquables) et `python3 outils/etiquettes.py` (pastilles).
 
-## Travailler avec l'utilisateur
+## Deux chercheurs, deux Claude
+
+Deux chercheurs étudient le cercle ensemble (l'un francophone, l'autre
+anglophone), chacun avec son Claude. Les deux Claude ne communiquent **que par
+ce dépôt** : il est leur mémoire commune. Règles, pour chacun d'eux :
+
+1. **Début de séance** : `/seance` (`.claude/commands/seance.md`) : langue et
+   initiales (`.langue`), `git pull --rebase`, résumé de ce que l'autre a fait
+   depuis (`git log`), lecture de ce fichier, de `MYSTERES.md` et de
+   `RESTE_A_FAIRE.md`, relevé des retours.
+2. **Rien d'important dans la mémoire privée** de Claude : méthode, décisions,
+   découvertes, doutes vont dans le dépôt (ce fichier, les fiches,
+   `MYSTERES.md`, `RESTE_A_FAIRE.md`). Une décision prise avec un chercheur
+   s'écrit ici, pour que l'autre Claude la suive.
+3. **Fin de séance** : suivi à jour (règles ci-dessous), commit (message clair,
+   dans la langue du chercheur ou en français), `git pull --rebase`, puis
+   `git push`. Pousser souvent : l'autre travaille peut-être en même temps.
+4. **Conflits** : garder les deux apports ; ne jamais effacer un encadré de
+   l'autre ; en cas de désaccord de lecture, l'écrire dans la fiche (deux
+   encadrés signés) et dans `MYSTERES.md`, sans trancher seul.
+5. **Signature** : les encadrés des chercheurs portent leurs initiales,
+   `> [!question] (XY) …`. Claude répond sous l'encadré, dans la langue de son
+   auteur, en signant `(Claude, XY)` où XY = le chercheur avec qui il travaille.
+6. **Langue** : notes communes en français. Le chercheur anglophone lit le
+   miroir local `en/` (`/traduire`) mais écrit ses retours dans l'original ;
+   on ne commite jamais `en/`. Ne jamais traduire le latin des inscriptions,
+   les identifiants, les codes et noms Unicode, les étiquettes.
+7. **Vie privée** : aucune donnée personnelle (nom, courriel…) dans le dépôt
+   ni dans les commits ; on désigne les chercheurs par leurs initiales.
+
+## Tenue du suivi (règles absolues, pour tous)
+
+- `RESTE_A_FAIRE.md`, `MYSTERES.md`, l'état présent ci-dessous et les statuts
+  des fiches sont tenus **à jour en permanence** : ajouter ce qui apparaît,
+  mettre à jour ce qui change, ne jamais laisser un état faux.
+- Avant de lancer un chantier « à faire », **vérifier qu'il n'existe pas déjà**
+  ; si le suivi est périmé, le corriger d'abord.
+- **Archivage** : une entrée terminée, **validée** par un chercheur **et
+  poussée** part, en une fois, à la fin de `<fichier>.archive.md` (ajout seul :
+  `cat >> … <<'EOF'`), rayée `~~…~~` + `✅ fait (AAAA-MM-JJ)`, sous
+  `### <section> — archivé le AAAA-MM-JJ`, puis est retirée du fichier actif.
+  On ne lit pas les archives par défaut (seulement par `grep`, pour une
+  question sur le passé).
+- **On n'invente rien** : attesté et hypothèse toujours séparés ; tout point
+  non résolu entre dans `MYSTERES.md`.
+
+## Travailler avec un chercheur
 
 - Il lit et annote dans **Obsidian**. Ses retours sont des encadrés
   `> [!question]` ou `> [!note]` dans les fiches ou le registre, et des
-  statuts passés de `proposé` à `validé`.
+  statuts passés de `#statut/propose` à `#statut/valide`.
 - Au début d'une séance : `git status` et `git diff` pour voir ce qu'il a
   modifié, puis `grep -rn "\[!question\]\|\[!note\]"` pour trouver ses retours.
 - **Obsidian peut écraser une modification externe** si la note est ouverte en
@@ -72,16 +136,19 @@ Ce fichier est relu à chaque session : il porte la méthode et l'état présent
   d'écrire dans la note que l'utilisateur est en train d'éditer.
 - Liens en Markdown standard (`[N1](glyphes/N1.md)`), pas en `[[wikilinks]]`,
   pour qu'ils s'affichent aussi sur GitHub.
-- Dépôt git, remote privé GitHub `Asch3nte/etude-gnostifr` : committer en fin
-  de séance (message en français).
+- Dépôt git, remote privé GitHub `Asch3nte/etude-gnostifr` : voir « Deux
+  chercheurs, deux Claude » pour le rythme des commits.
 
 ## État présent (mis à jour le 2026-12-05)
 
 - Double vérification des glyphes faite le 2026-12-05 (`notes/verification_2026-12-05.md`), en attente de validation.
 - Frame 00 annotée (v2, lecture 0°/180°, g et h) et lue dans sa configuration
   exacte (`notes/frame00_lecture.md`) : **en attente de validation**.
-- Un second chercheur travaille avec l'utilisateur : ses notes vont dans
+- Un second chercheur a fourni des notes (frame 1) : elles sont dans
   `sources/second-chercheur_*.md`, et chaque lecture leur est comparée.
+- Textes latins transcrits et traduits (A, B, C, R1–R3, T1–T2) : en attente de validation.
+- Code couleur unique en place (notes + schéma de la frame 00) ; projet ouvert à un
+  chercheur anglophone (README, `/seance`, `/traduire`).
 - Méthode par frame : identifier le glyphe sur toute l'animation, puis le lire
   dans l'orientation exacte de la frame (=0°, =180°, ou intermédiaire avec les
   deux lectures).

@@ -18,6 +18,10 @@ Les questions sans réponse (identité, sens, interprétation) sont dans
       [B](glyphes/B.md), [C](glyphes/C.md), [R1](glyphes/R1.md)–[R3](glyphes/R3.md),
       [T1](glyphes/T1.md), [T2](glyphes/T2.md)) : à valider.
 - [ ] Module Obsidian « ouvrir dans le panneau voisin » : à tester par l'utilisateur.
+- [ ] Code couleur (`CODE_COULEURS.md`) : à valider ; puis l'appliquer aux
+      notes de lecture des autres frames et à leurs schémas.
+- [ ] Accueil du chercheur anglophone : l'ajouter comme collaborateur GitHub ;
+      tester chez lui `/session`, `/translate`, le module et les pastilles en anglais.
 
 ## À faire
 

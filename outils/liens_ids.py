@@ -10,7 +10,7 @@ def traite(path):
     base = '' if base == './' else base
     out, code = [], False
     for l in open(path, encoding='utf-8').read().split('\n'):
-        if l.startswith('```'): code = not code
+        if l.lstrip().startswith('```'): code = not code
         if code or l.startswith('#'): out.append(l); continue
         parts = re.split(r'(`[^`]*`|\[[^\]]*\]\([^)]*\)|https?://\S+)', l)
         for k in range(0, len(parts), 2):

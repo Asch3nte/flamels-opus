@@ -1,3 +1,5 @@
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from polices import police, FRAMES, RACINE
 """Compare chaque vignette 0° (glyphes/img/<id>_0.png, sinon _f00) aux symboles
 alchimiques Unicode 1F700–1F77F rendus avec Symbola, en 4 rotations + miroir.
 Score = IoU entre formes binaires normalisées (traits épaissis). Classement des 5 meilleurs.
@@ -5,7 +7,7 @@ Usage : python3 compare_symbola.py <dossier_img> [id ...]"""
 import sys, os, numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageOps
 D=sys.argv[1]; ids=sys.argv[2:]
-F=ImageFont.truetype('/usr/share/fonts/gdouros-symbola/Symbola.ttf',120)
+F=ImageFont.truetype(police('symbola'),120)
 N=64
 def norm(mask):
     ys,xs=np.nonzero(mask)

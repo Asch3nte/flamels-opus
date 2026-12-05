@@ -1,9 +1,11 @@
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from polices import police, FRAMES, RACINE
 """Génère les vignettes des fiches glyphes : vue frame 00 (écran), forme 0°, forme 180°.
 Couche antihoraire (N, P) et horaire (g, h) : prises dans les superpositions
 (glyphes non masqués). Usage : python3 outils/images_fiches.py"""
 import math
 from PIL import Image, ImageOps
-A='/home/aschnt/Images/GNOSTICS/gnostifr_frames'
+A=FRAMES
 f0=Image.open(f'{A}/frame_00.png').convert('L')
 f12=Image.open(f'{A}/frame_12.png').convert('L')
 ccw=Image.open(f'{A}/annotations/couche_antihoraire_superposition.png').convert('L')

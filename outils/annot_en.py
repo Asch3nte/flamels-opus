@@ -1,12 +1,24 @@
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from polices import police, FRAMES, RACINE
 import sys, math, textwrap
 from PIL import Image, ImageDraw, ImageFont
 src, out = sys.argv[1], sys.argv[2]
-B='/usr/share/fonts/liberation-sans-fonts/LiberationSans-Bold.ttf'
-R='/usr/share/fonts/liberation-sans-fonts/LiberationSans-Regular.ttf'
-SY='/usr/share/fonts/gdouros-symbola/Symbola.ttf'
+B=police('sans-bold')
+R=police('sans')
+SY=police('symbola')
 fL=ImageFont.truetype(B,22); fS=ImageFont.truetype(B,17); fT=ImageFont.truetype(B,28)
 fD=ImageFont.truetype(SY,17); fGly=ImageFont.truetype(SY,30); fH=ImageFont.truetype(B,19)
-col={'M':(255,196,40),'S':(255,120,40),'R':(70,200,255),'N':(90,230,110),'P':(255,70,90),'Z':(200,140,255),'D':(160,160,160),'g':(255,150,220),'h':(140,235,235)}
+from palette import COULEUR, SENS_SCHEMA
+col=dict(COULEUR)   # code couleur commun : outils/palette.py
+# Sens de chaque glyphe dans la frame (pastilles #sens/... de la note de lecture).
+# Usage : annot_en.py <frame.png> <sortie.png> [note_de_lecture.md]
+import re as _re
+_note = sys.argv[3] if len(sys.argv) > 3 else (os.path.join(RACINE,'notes','frame00_lecture.md') if 'frame_00' in src else None)
+ETAT = {}
+if _note:
+    for _l in open(_note, encoding='utf-8'):
+        _m = _re.match(r'^\| \[([A-Za-z0-9]+)\]\([^)]*\)\s*\|[^|]*\|[^|]*\|\s*#sens/(\w+)\s*\|', _l)
+        if _m: ETAT[_m.group(1)] = _m.group(2)
 U=lambda *c:''.join(chr(x) for x in c)
 # label,type,x,y,r,labeldir, title, unicode-glyph, unicode text, book text
 E=[
@@ -82,7 +94,7 @@ W=1024; LEG=1180
 def wrap(t,n): return textwrap.wrap(t,n) if t else []
 lines=[]
 groups=[('M','Large medallions'),('S','Satellites'),('R','Intermediate rings'),('N','Disc nodes (clockwise from top)'),('P','Inner nodes'),('Z','Centre'),('D','Base'),('g','Free glyphs (clockwise layer, counter-rotating against P/N)'),('h','Pendant glyphs on the r≈228 ring (clockwise layer, partly hidden)')]
-H=max(W, 120+sum(30+sum(22+ (22*len(wrap(e[8],120))+22*len(wrap(e[9],120))+22*len(wrap(e[10],120)) if e[8] else 0)+6 for e in E if e[1]==t) for t,_ in groups)+60)
+H=1000+max(W, 120+sum(30+sum(22+ (22*len(wrap(e[8],120))+22*len(wrap(e[9],120))+22*len(wrap(e[10],120)) if e[8] else 0)+6 for e in E if e[1]==t) for t,_ in groups)+60)
 cv=Image.new('RGBA',(W+LEG,H),(12,12,16,255)); cv.paste(im,(0,0))
 ov=Image.new('RGBA',cv.size,(0,0,0,0)); d=ImageDraw.Draw(ov)
 for lab,t,x,y,r,a,*_ in E:
@@ -97,10 +109,26 @@ for lab,t,x,y,r,a,*_ in E:
     bb=d.textbbox((0,0),lab,font=f); tw,th=bb[2]-bb[0],bb[3]-bb[1]
     bx,by=lx-tw/2-5, ly-th/2-5
     bx=min(max(bx,2),W-tw-12); by=min(max(by,2),W-th-14)
-    d.rounded_rectangle([bx,by,bx+tw+10,by+th+10],radius=5,fill=(0,0,0,215),outline=c+(255,),width=2)
-    d.text((bx+5-bb[0],by+5-bb[1]),lab,font=f,fill=c+(255,))
+    et=ETAT.get(lab)
+    if et and et in SENS_SCHEMA:   # fond du cadre = sens (luminosité), bordure = groupe (teinte)
+        fond,txt=SENS_SCHEMA[et]
+        if et=='cote':
+            d.rounded_rectangle([bx,by,bx+tw+10,by+th+10],radius=5,fill=(242,242,242,255))
+            d.rectangle([bx+(tw+10)//2,by+2,bx+tw+8,by+th+8],fill=(12,12,12,255))
+            fond,txt=None,(255,255,255)
+        if et=='sym': fond,txt=None,c
+        d.rounded_rectangle([bx,by,bx+tw+10,by+th+10],radius=5,fill=(fond+(255,)) if fond else None,outline=c+(255,),width=3)
+        if et=='cote':
+            for dx,dy in ((-1,0),(1,0),(0,-1),(0,1)): d.text((bx+5-bb[0]+dx,by+5-bb[1]+dy),lab,font=f,fill=(0,0,0,255))
+        d.text((bx+5-bb[0],by+5-bb[1]),lab,font=f,fill=txt+(255,))
+    else:
+        d.rounded_rectangle([bx,by,bx+tw+10,by+th+10],radius=5,fill=(0,0,0,215),outline=c+(255,),width=2)
+        d.text((bx+5-bb[0],by+5-bb[1]),lab,font=f,fill=c+(255,))
 cv=Image.alpha_composite(cv,ov); d=ImageDraw.Draw(cv)
 x0=W+24; y=20
+_cc=Image.open(os.path.join(RACINE,'glyphes','img','code_couleurs_en.png')).convert('RGB')
+_cc=_cc.resize((LEG-40,int(_cc.height*(LEG-40)/_cc.width)))
+cv.paste(_cc,(x0-4,y)); y+=_cc.height+20
 d.text((x0,y),'Frame 00: reference layer',font=fT,fill=(240,240,240)); y+=40
 d.text((x0,y),'U = Unicode Alchemical Symbols chart (v18.0)   ·   Book = Lüdy-Tenger, Alchemistische und chemische Zeichen (1928), plate (Pl.) / page',font=ImageFont.truetype(R,15),fill=(170,170,170)); y+=22
 d.text((x0,y),'Orientation: “up” = toward the image centre; 0° = the glyph as it stands at the N4 position (bottom), 180° = turned over. A 180° reading is given only if it differs.',font=ImageFont.truetype(R,15),fill=(170,170,170)); y+=22

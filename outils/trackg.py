@@ -1,6 +1,8 @@
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from polices import police, FRAMES, RACINE
 import numpy as np, sys, json
 from PIL import Image
-D='/home/aschnt/Images/GNOSTICS/gnostifr_frames/frame_%02d.png'
+D=FRAMES+'/frame_%02d.png'
 fr=[np.asarray(Image.open(D%i).convert('L')).astype(float) for i in range(75)]
 seeds=json.loads(sys.argv[1])
 h=13; R=20

@@ -1,6 +1,6 @@
 # A — Médaillon A
 
-**Statut** : proposé  ·  [← Registre](../REGISTRE_GLYPHES.md)
+**Statut** : #statut/propose  ·  [← Registre](../REGISTRE_GLYPHES.md)
 
 | Frame 00 (à l'écran) |
 |---|
@@ -16,13 +16,13 @@
 
 | Sens | Unicode | Livre (Lüdy-Tenger) |
 |---|---|---|
-| 0° | 1F71B SILVER | Pl. 27 « Argentum » (argent) |
-| 180° | identique ou sans lecture propre | — |
+| #sens/0 | 1F71B SILVER | Pl. 27 « Argentum » (argent) |
+| #sens/180 | #sens/sym identique ou sans lecture propre | — |
 
 ## Frame 00
 
 - **Position** : 512,140 px, 12 h
-- **Rotation à l'écran** : 0° → =0°
+- **Rotation à l'écran** : 0° → #sens/0
 - **Lecture dans cette configuration** : Argent.
 
 ## Texte de l'anneau du médaillon
@@ -55,4 +55,4 @@ Pas encore de note.
 
 | Frame | Rotation | Sens | Lecture |
 |---|---|---|---|
-| 00 | 0° | =0° | Argent. |
+| 00 | 0° | #sens/0 | Argent. |

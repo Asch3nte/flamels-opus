@@ -1,11 +1,54 @@
 {
   "items": [
-    {"type": "file", "path": "ACCUEIL.md", "title": "Accueil"},
-    {"type": "file", "path": "notes/verification_2026-12-05.md", "title": "À valider : vérification"},
-    {"type": "file", "path": "REGISTRE_GLYPHES.md", "title": "Registre"},
-    {"type": "file", "path": "MYSTERES.md", "title": "Mystères"},
-    {"type": "file", "path": "RESTE_A_FAIRE.md", "title": "Reste à faire"},
-    {"type": "search", "query": "\"proposé\"", "title": "Tout ce qui est « proposé »"},
-    {"type": "search", "query": "\"[!question]\" OR \"[!note]\"", "title": "Mes retours"}
+    {
+      "type": "file",
+      "path": "ACCUEIL.md",
+      "title": "Accueil"
+    },
+    {
+      "type": "file",
+      "path": "LISEZMOI.md",
+      "title": "Présentation (FR)"
+    },
+    {
+      "type": "file",
+      "path": "README.md",
+      "title": "About (EN)"
+    },
+    {
+      "type": "file",
+      "path": "CODE_COULEURS.md",
+      "title": "Code couleur"
+    },
+    {
+      "type": "file",
+      "path": "notes/verification_2026-12-05.md",
+      "title": "À valider : vérification"
+    },
+    {
+      "type": "file",
+      "path": "REGISTRE_GLYPHES.md",
+      "title": "Registre"
+    },
+    {
+      "type": "file",
+      "path": "MYSTERES.md",
+      "title": "Mystères"
+    },
+    {
+      "type": "file",
+      "path": "RESTE_A_FAIRE.md",
+      "title": "Reste à faire"
+    },
+    {
+      "type": "search",
+      "query": "tag:#statut/propose",
+      "title": "Tout ce qui est « proposé »"
+    },
+    {
+      "type": "search",
+      "query": "\"[!question]\" OR \"[!note]\"",
+      "title": "Mes retours"
+    }
   ]
 }

@@ -1,6 +1,6 @@
 # C — Médaillon C
 
-**Statut** : proposé  ·  [← Registre](../REGISTRE_GLYPHES.md)
+**Statut** : #statut/propose  ·  [← Registre](../REGISTRE_GLYPHES.md)
 
 | Frame 00 (à l'écran) |
 |---|
@@ -16,13 +16,13 @@
 
 | Sens | Unicode | Livre (Lüdy-Tenger) |
 |---|---|---|
-| 0° | 1F735 REGULUS-4 | Couronne = Regulus (Pl. 75 ; p. 44) + ♀ = cuivre → « régule de cuivre » (composé). Comparer Pl. 8 « Antimonii Regulus » (couronne sur ♁) |
-| 180° | identique ou sans lecture propre | — |
+| #sens/0 | 1F735 REGULUS-4 | Couronne = Regulus (Pl. 75 ; p. 44) + ♀ = cuivre → « régule de cuivre » (composé). Comparer Pl. 8 « Antimonii Regulus » (couronne sur ♁) |
+| #sens/180 | #sens/sym identique ou sans lecture propre | — |
 
 ## Frame 00
 
 - **Position** : 836,700 px, 4 h
-- **Rotation à l'écran** : 0° → =0°
+- **Rotation à l'écran** : 0° → #sens/0
 - **Lecture dans cette configuration** : Régule de cuivre.
 
 ## Texte de l'anneau du médaillon
@@ -55,4 +55,4 @@ Pas encore de note.
 
 | Frame | Rotation | Sens | Lecture |
 |---|---|---|---|
-| 00 | 0° | =0° | Régule de cuivre. |
+| 00 | 0° | #sens/0 | Régule de cuivre. |
