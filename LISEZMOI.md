@@ -213,7 +213,22 @@ macOS et Windows (`outils/polices.py`).
 
 ### 4.2 Conventions de retour
 
-Les retours s'écrivent dans la fiche ou la note concernée.
+Les retours s'écrivent dans la fiche ou la note concernée, en mode lecture,
+avec les boutons du module de l'étude :
+
+- **✓** à côté d'une pastille *proposé* (ou *incertain*, *à étudier*) :
+  valide la lecture.
+- **✎** à côté d'un statut, ou au survol de n'importe quel paragraphe,
+  élément de liste ou ligne de tableau : ouvre un petit formulaire
+  (correction, question ou note). Il est enregistré comme encadré signé de
+  tes initiales, sous le passage concerné, et le passage passe **en orange**
+  tant qu'il n'est pas traité.
+- À la `/seance` suivante, Claude applique la correction : le nouveau texte
+  s'affiche **en vert** et Claude répond sous ton encadré. **✓** sur le texte
+  vert l'accepte ; il redevient normal, et l'échange reste dans la fiche comme
+  trace. Détails : [CODE_COULEURS.md](CODE_COULEURS.md).
+
+On peut aussi tout écrire à la main (Ctrl+E pour l'édition) :
 
 - Validation d'une lecture : `#statut/propose` devient `#statut/valide`.
 - Questions, objections, références : un encadré sous la ligne concernée,

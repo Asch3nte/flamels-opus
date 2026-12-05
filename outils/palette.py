@@ -74,6 +74,17 @@ SOURCE = {
     'atteste':   (L('📖 attesté', '📖 attested'),   (80, 170, 255),  'fill',   L("forme ou sens trouvé tel quel dans une source", "form or meaning found as such in a source")),
     'hypothese': (L('✧ hypothèse', '✧ hypothesis'), (180, 130, 255), 'dashed', L("interprétation, non attestée", "interpretation, not attested")),
 }
+# --- 5. CORRECTIONS (texte) ------------------------------------------------------
+# Le cycle d'une correction : un chercheur la demande (bouton ✎ du module) →
+# le passage visé s'affiche en orange tant qu'elle n'est pas traitée → Claude
+# l'applique, entoure le nouveau texte de <span class="corrige">…</span> (vert)
+# et répond sous l'encadré → le chercheur accepte (bouton ✓) : le vert disparaît.
+REVISION = {
+    'a-corriger': (L('✎ à corriger', '✎ to correct'), (240, 120, 60), 'outline',
+                   L("correction demandée, pas encore traitée (texte orange)", "correction requested, not handled yet (orange text)")),
+    'corrige':    (L('✔ corrigé', '✔ corrected'), (70, 200, 140), 'fill',
+                   L("texte corrigé, à accepter par le chercheur (texte vert)", "corrected text, to be accepted by the researcher (green text)")),
+}
 MVT = {
     'fixe': (L('■ fixe', '■ fixed'),     L("ne bouge pas à l'écran", "does not move on screen")),
     'ccw':  (L('↺ CCW', '↺ CCW'),        L("couche antihoraire (N, P, cercles R)", "counter-clockwise layer (N, P, R rings)")),
@@ -132,7 +143,23 @@ def css():
                        '1px solid var(--background-modifier-border)'))
     out.append("/* Encadrés / callouts */\n"
                f'.callout[data-callout="hypothese"] {{ --callout-color: {",".join(map(str, SOURCE["hypothese"][1]))}; --callout-icon: lucide-sparkles; border: 1px dashed rgb(var(--callout-color)); }}\n'
-               f'.callout[data-callout="atteste"] {{ --callout-color: {",".join(map(str, SOURCE["atteste"][1]))}; --callout-icon: lucide-book-open-check; }}')
+               f'.callout[data-callout="atteste"] {{ --callout-color: {",".join(map(str, SOURCE["atteste"][1]))}; --callout-icon: lucide-book-open-check; }}\n'
+               f'.callout[data-callout="correction"] {{ --callout-color: {",".join(map(str, REVISION["a-corriger"][1]))}; --callout-icon: lucide-pencil; }}\n'
+               f'.callout[data-callout="corrige"] {{ --callout-color: {",".join(map(str, REVISION["corrige"][1]))}; --callout-icon: lucide-check-check; }}')
+    out.append("/* 5. Corrections : couleur du texte */")
+    ac, co = REVISION['a-corriger'][1], REVISION['corrige'][1]
+    out.append(f'.markdown-rendered .fo-a-corriger, .markdown-rendered .fo-a-corriger * {{ color: {rgb(ac)} !important; }}\n'
+               f'.markdown-rendered .fo-a-corriger {{ background: {rgb(ac, .08)}; box-shadow: inset 3px 0 0 {rgb(ac)}; }}\n'
+               f'.markdown-rendered span.corrige {{ color: {rgb(co)}; background: {rgb(co, .10)}; border-bottom: 1px dotted {rgb(co)}; border-radius: 3px; padding: 0 2px; }}\n'
+               '.fo-btn {{ font-size: .75em; padding: 0 .45em; margin-left: .3em; border-radius: 4px; cursor: pointer; '
+               'border: 1px solid var(--background-modifier-border); background: var(--background-secondary); color: var(--text-muted); line-height: 1.5; }}\n'
+               '.fo-btn:hover {{ color: var(--text-normal); background: var(--background-modifier-hover); }}\n'
+               f'.fo-btn.fo-ok:hover {{ color: {rgb(co)}; border-color: {rgb(co)}; }}\n'
+               f'.fo-btn.fo-crayon:hover {{ color: {rgb(ac)}; border-color: {rgb(ac)}; }}\n'
+               '.fo-bloc {{ position: relative; }}\n'
+               '.fo-bloc > .fo-survol {{ position: absolute; right: -1.8em; top: 0; opacity: 0; transition: opacity .15s; }}\n'
+               'td.fo-bloc > .fo-survol {{ right: .2em; top: .2em; }}\n'
+               '.fo-bloc:hover > .fo-survol {{ opacity: 1; }}'.replace('{{', '{').replace('}}', '}'))
     return '\n'.join(out) + '\n'
 
 
@@ -203,7 +230,7 @@ def legende(sortie, lg='fr'):
         d.text((24 + w + 10, y + 5), expl[lg], font=fR, fill=(190, 190, 190)); y += 38
     y += 18
     d.text((24, y), TITRES['st'][lg], font=fB, fill=(220, 220, 220)); y += 34
-    for dd in (STATUT, SOURCE):
+    for dd in (STATUT, SOURCE, REVISION):
         for k, (lib, c, style, expl) in dd.items():
             if style == 'fill': w = pastille(24, y, lib[lg], c, (255, 255, 255), bord=c)
             else: w = pastille(24, y, lib[lg], tuple(int(v * .25 + 24 * .75) for v in c), c,

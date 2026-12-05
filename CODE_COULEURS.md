@@ -57,6 +57,23 @@ Pour un paragraphe entier, on utilise un encadré :
 > [!hypothese] Hypothèse
 > [C1](glyphes/C1.md) = crocus martis + sel ammoniac (composition de deux signes attestés).
 
+## Corrections : couleur du texte
+
+Le cycle d'une correction, avec les boutons du module (mode lecture) :
+
+| Étape | Qui | Ce qu'on voit |
+|---|---|---|
+| 1. Demander | le chercheur clique ✎ (au survol d'un paragraphe ou d'une ligne, ou à côté d'un statut) | un encadré `[!correction]` orange sous le passage ; le passage visé passe **en orange** |
+| 2. Appliquer | Claude, à la `/seance` suivante | le nouveau texte s'affiche **en vert** ; Claude répond sous l'encadré (`[!corrige]` vert, ou `[!reponse]` s'il n'a pas appliqué et explique pourquoi) ; l'orange disparaît |
+| 3. Accepter | le chercheur clique ✓ sur le texte vert | le texte redevient normal ; l'échange reste dans la fiche comme trace |
+
+Valider une lecture : bouton ✓ à côté de la pastille *proposé* (elle devient *validé*).
+
+> [!correction] (XY) à propos de : « Exemple de passage »
+> Exemple : la croix est à gauche, pas à droite (voir frame 12).
+
+> [!corrige] (Claude, XY) Exemple : texte corrigé, la nouvelle forme est <span class="corrige">en vert</span>.
+
 ## Mouvement
 
 | Pastille | Écrire | Signification |
@@ -80,6 +97,9 @@ Pour un paragraphe entier, on utilise un encadré :
 ---
 
 ## English summary
+
+Corrections: ✎ on hover (reading view) opens a form; the targeted passage turns **orange** until Claude handles it; the corrected text is **green** until the researcher accepts it with ✓. ✓ next to a *proposed* pill validates it.
+
 
 ![](glyphes/img/code_couleurs_en.png)
 

@@ -161,7 +161,18 @@ ce dépôt** : il est leur mémoire commune. Règles, pour chacun d'eux :
   `> [!question]` ou `> [!note]` dans les fiches ou le registre, et des
   statuts passés de `#statut/propose` à `#statut/valide`.
 - Au début d'une séance : `git status` et `git diff` pour voir ce qu'il a
-  modifié, puis `grep -rn "\[!question\]\|\[!note\]"` pour trouver ses retours.
+  modifié, puis `grep -rn "\[!question\]\|\[!note\]\|\[!correction\]"` pour
+  trouver ses retours (souvent posés par les boutons ✓ / ✎ du module).
+- **Traiter une correction** `> [!correction] (XY) à propos de : « … »` :
+  1. l'appliquer là où elle porte, et partout où elle a des conséquences
+     (registre, lecture de frame, schéma, MYSTERES) ;
+  2. entourer le **nouveau** texte de `<span class="corrige" title="AAAA-MM-JJ, (XY)">…</span>`
+     (affiché en vert jusqu'à ce que le chercheur l'accepte par ✓) ;
+  3. répondre **juste sous** l'encadré : `> [!corrige] (Claude, XY) …` (ce
+     qui a été changé, où), ou `> [!reponse] (Claude, XY) …` si on ne
+     l'applique pas (pourquoi ; désaccord → `MYSTERES.md`). Sans réponse
+     juste dessous, le passage reste orange.
+  4. ne jamais supprimer ni réécrire l'encadré du chercheur.
 - **Obsidian peut écraser une modification externe** si la note est ouverte en
   édition (il réenregistre son tampon, et reformate les tableaux au passage).
   Après chaque écriture, revérifier le fichier (`git diff`) ; éviter

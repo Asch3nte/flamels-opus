@@ -47,7 +47,7 @@
     },
     {
       "type": "search",
-      "query": "\"[!question]\" OR \"[!note]\"",
+      "query": "\"[!question]\" OR \"[!note]\" OR \"[!correction]\"",
       "title": "Mes retours"
     }
   ]

@@ -11,5 +11,6 @@ Ouvre une séance de travail sur l'étude « Flamel's Opus », en suivant CLAUDE
 3. **Ce que l'autre a fait** : `git log --since="<date du dernier commit de ce chercheur>" --stat` (ou les 15 derniers commits), et résume-le en quelques lignes.
 4. Lis CLAUDE.md, MYSTERES.md et RESTE_A_FAIRE.md (pas les archives).
 5. **Si le chercheur est en anglais**, tiens le miroir `en/` à jour, sans qu'il ait à le demander : applique `.claude/commands/traduire.md` (étapes 1 à 4). La première fois, tout est à traduire : préviens-le que cela prend quelques minutes.
-6. **Relève les retours** : `grep -rn "\[!question\]\|\[!note\]" --include=*.md . --exclude-dir=en` et les statuts passés à `#statut/valide` depuis la dernière séance (`git log -p`).
+6. **Relève les retours** : `grep -rn "\[!question\]\|\[!note\]\|\[!correction\]" --include=*.md . --exclude-dir=en` et les statuts passés à `#statut/valide` depuis la dernière séance (`git log -p`).
+6 bis. **Traite chaque retour** selon CLAUDE.md (« Traiter une correction ») : applique, marque le nouveau texte en vert, réponds sous l'encadré ; une question reçoit une réponse `[!reponse]`. Puis `python3 outils/liens_ids.py <fichiers>` et `python3 outils/etiquettes.py`, commit et push.
 7. Termine par un état court : ce qui a changé, les retours à traiter, la prochaine étape proposée. Pour un chercheur anglophone, rappelle qu'Obsidian ouvre directement les pages en anglais (redémarrer Obsidian si le miroir vient d'être créé).

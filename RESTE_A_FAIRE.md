@@ -39,8 +39,9 @@ Les questions sans réponse (identité, sens, interprétation) sont dans
 - [ ] **Langue automatique (v1.2 du module, `/seance`, `/traduire`,
       `outils/miroir.py`)** : à tester chez le chercheur anglophone (première
       `/session`, ouverture en anglais, écriture dans le miroir puis report).
-- [ ] **Module Ctrl+clic v1.1** : à tester (plus de reformatage des tableaux ;
-      notes ouvertes en mode lecture par défaut).
+- [ ] **Module v1.3** : à tester — Ctrl+clic sans reformatage des tableaux,
+      boutons ✓ / ✎ de relecture, passages à corriger en orange, texte corrigé
+      en vert accepté par ✓.
 
 - [ ] Même exercice (lecture proposée dans la configuration propre de chaque frame) pour les autres frames,
       puis annoter les 9 autres frames retenues (06 12 18 25 31 37 44 50 62), en

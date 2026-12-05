@@ -20,24 +20,24 @@ Unicode d'origine la cite comme l'une de ses sources.
 Une correspondance de forme ne dit pas ce que l'auteur du GIF a voulu ; elle
 dit seulement à quel signe connu le glyphe ressemble.
 
-| Id        | Unicode (Symbola)         | Livre                                                 |
-| --------- | ------------------------- | ----------------------------------------------------- |
-| [A](../glyphes/A.md)         | 1F71B Silver              | Pl. 27 Argentum                                       |
-| [B](../glyphes/B.md)         | 1F711 Mercury sublimate   | Pl. 16 (autre dessin, même sens)                      |
+| Id                                                                   | Unicode (Symbola)         | Livre                                                 |
+| -------------------------------------------------------------------- | ------------------------- | ----------------------------------------------------- |
+| [A](../glyphes/A.md)                                                 | 1F71B Silver              | Pl. 27 Argentum                                       |
+| [B](../glyphes/B.md)                                                 | 1F711 Mercury sublimate   | Pl. 16 (autre dessin, même sens)                      |
 | [C](../glyphes/C.md), [N5](../glyphes/N5.md), [N6](../glyphes/N6.md) | 1F735                     | couronne = Regulus (Pl. 75) ; Pl. 8 Antimonii regulus |
-| [Z](../glyphes/Z.md)         | 1F743 Borax-2             | Pl. 110 / 73                                          |
-| [A1](../glyphes/A1.md) 0°     | —                         | Pl. 15 Acetum #source/atteste                                 |
-| [B1](../glyphes/B1.md) 0°     | 1F707 Aqua regia-2        | Pl. 102                                               |
-| [N1](../glyphes/N1.md) 0°     | 1F72B                     | Pl. 8                                                 |
-| [N2](../glyphes/N2.md)        | **1F749 Gum**             | Pl. 105 « S+S Gummi arabicum »                        |
-| [N3](../glyphes/N3.md)        | 1F723                     | Pl. 26 Crocus Veneris                                 |
-| [N4](../glyphes/N4.md) 0°     | 1F730                     | Pl. 75                                                |
-| [P1](../glyphes/P1.md), [g4](../glyphes/g4.md)    | 1F725                     | Pl. 20 Crocus Veneris, Lapis haematites               |
-| [P2](../glyphes/P2.md), [g3](../glyphes/g3.md)    | 1F74C Calx                | dessins différents (Pl. 31)                           |
-| [P3](../glyphes/P3.md), [g2](../glyphes/g2.md)    | 1F72C (0°) / 1F722 (180°) | ✳ Sal ammoniacum                                      |
-| [g1](../glyphes/g1.md)        | 1F714 Salt                | Pl. 21                                                |
-| [g5](../glyphes/g5.md)        | 1F724                     | Pl. 32 « ΦЄ »                                         |
-| [g6](../glyphes/g6.md)        | 1F719                     | Pl. 71 Sal gemmae                                     |
+| [Z](../glyphes/Z.md)                                                 | 1F743 Borax-2             | Pl. 110 / 73                                          |
+| [A1](../glyphes/A1.md) 0°                                            | —                         | Pl. 15 Acetum #source/atteste                         |
+| [B1](../glyphes/B1.md) 0°                                            | 1F707 Aqua regia-2        | Pl. 102                                               |
+| [N1](../glyphes/N1.md) 0°                                            | 1F72B                     | Pl. 8                                                 |
+| [N2](../glyphes/N2.md)                                               | **1F749 Gum**             | Pl. 105 « S+S Gummi arabicum »                        |
+| [N3](../glyphes/N3.md)                                               | 1F723                     | Pl. 26 Crocus Veneris                                 |
+| [N4](../glyphes/N4.md) 0°                                            | 1F730                     | Pl. 75                                                |
+| [P1](../glyphes/P1.md), [g4](../glyphes/g4.md)                       | 1F725                     | Pl. 20 Crocus Veneris, Lapis haematites               |
+| [P2](../glyphes/P2.md), [g3](../glyphes/g3.md)                       | 1F74C Calx                | dessins différents (Pl. 31)                           |
+| [P3](../glyphes/P3.md), [g2](../glyphes/g2.md)                       | 1F72C (0°) / 1F722 (180°) | ✳ Sal ammoniacum                                      |
+| [g1](../glyphes/g1.md)                                               | 1F714 Salt                | Pl. 21                                                |
+| [g5](../glyphes/g5.md)                                               | 1F724                     | Pl. 32 « ΦЄ »                                         |
+| [g6](../glyphes/g6.md)                                               | 1F719                     | Pl. 71 Sal gemmae                                     |
 
 ## Corrigé
 

@@ -208,11 +208,21 @@ Claude Code, run `/session` once, open Obsidian. Everything is in English.
 
 ### 4.2 Feedback conventions
 
-Feedback is written in the card or note concerned.
+Feedback is written in the card or note concerned, in reading view, with the
+study plugin's buttons:
 
-- Validation of a reading: `#statut/propose` becomes `#statut/valide`.
-- Questions, objections, references: a callout under the line concerned,
-  signed with the researcher's initials, in either language:
+- **✓** next to a *proposed* (or *uncertain*, *to study*) pill: validates the
+  reading.
+- **✎** next to a status pill, or on hover over any paragraph, list item or
+  table row: opens a short form (correction, question or note). It is saved
+  as a callout signed with your initials, under the passage concerned, and
+  the passage turns **orange** until it is handled.
+- At the next `/session`, Claude applies the correction: the new text shows
+  in **green** and Claude answers under your callout. **✓** on the green text
+  accepts it; it then returns to normal, and the exchange stays in the card
+  as a record. Details: [CODE_COULEURS.md](CODE_COULEURS.md).
+
+The same can be typed by hand (Ctrl+E for editing):
   ```
   > [!question] (XY) Why is g2 read at 180° here?
   > [!note] (XY) Compare with plate 27, second column.

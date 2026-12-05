@@ -145,3 +145,17 @@ html[lang="fr"] .markdown-rendered a.tag[href="#mvt/spin"]::after { content: "âŸ
 /* EncadrÃ©s / callouts */
 .callout[data-callout="hypothese"] { --callout-color: 180,130,255; --callout-icon: lucide-sparkles; border: 1px dashed rgb(var(--callout-color)); }
 .callout[data-callout="atteste"] { --callout-color: 80,170,255; --callout-icon: lucide-book-open-check; }
+.callout[data-callout="correction"] { --callout-color: 240,120,60; --callout-icon: lucide-pencil; }
+.callout[data-callout="corrige"] { --callout-color: 70,200,140; --callout-icon: lucide-check-check; }
+/* 5. Corrections : couleur du texte */
+.markdown-rendered .fo-a-corriger, .markdown-rendered .fo-a-corriger * { color: rgb(240,120,60) !important; }
+.markdown-rendered .fo-a-corriger { background: rgba(240,120,60,0.08); box-shadow: inset 3px 0 0 rgb(240,120,60); }
+.markdown-rendered span.corrige { color: rgb(70,200,140); background: rgba(70,200,140,0.1); border-bottom: 1px dotted rgb(70,200,140); border-radius: 3px; padding: 0 2px; }
+.fo-btn { font-size: .75em; padding: 0 .45em; margin-left: .3em; border-radius: 4px; cursor: pointer; border: 1px solid var(--background-modifier-border); background: var(--background-secondary); color: var(--text-muted); line-height: 1.5; }
+.fo-btn:hover { color: var(--text-normal); background: var(--background-modifier-hover); }
+.fo-btn.fo-ok:hover { color: rgb(70,200,140); border-color: rgb(70,200,140); }
+.fo-btn.fo-crayon:hover { color: rgb(240,120,60); border-color: rgb(240,120,60); }
+.fo-bloc { position: relative; }
+.fo-bloc > .fo-survol { position: absolute; right: -1.8em; top: 0; opacity: 0; transition: opacity .15s; }
+td.fo-bloc > .fo-survol { right: .2em; top: .2em; }
+.fo-bloc:hover > .fo-survol { opacity: 1; }
