@@ -299,7 +299,7 @@ Les règles qu'ils suivent sont dans `CLAUDE.md` :
 
 ## 6. Code couleur
 
-![Code couleur](glyphes/img/code_couleurs.png)
+<p align="center"><img src="glyphes/img/code_couleurs.png" alt="Code couleur"></p>
 
 Teinte = quel signe (groupe). Luminosité = dans quel sens (0° clair, 180°
 sombre). Style = niveau de confiance. Détail : [CODE_COULEURS.md](CODE_COULEURS.md).

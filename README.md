@@ -287,7 +287,7 @@ The rules they follow are in `CLAUDE.md`:
 
 ## 6. Colour code
 
-![Colour code](glyphes/img/code_couleurs_en.png)
+<p align="center"><img src="glyphes/img/code_couleurs_en.png" alt="Colour code"></p>
 
 Hue = which sign (group). Lightness = which way up (0° light, 180° dark).
 Style = level of confidence. Details: [CODE_COULEURS.md](CODE_COULEURS.md).

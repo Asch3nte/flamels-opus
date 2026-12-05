@@ -6,3 +6,10 @@ body {
 /* Vignettes des fiches : taille fixe, centrées dans les tableaux */
 .markdown-rendered table img, .markdown-source-view table img { width: 160px; max-width: 160px; }
 .markdown-rendered td, .markdown-rendered th { vertical-align: middle; }
+/* Images centrées : seules dans un paragraphe, et dans les tableaux (cellules et tableau) */
+.markdown-rendered .image-embed, .markdown-source-view .image-embed { display: block; text-align: center; }
+.markdown-rendered p > img, .markdown-rendered .image-embed img,
+.markdown-source-view .image-embed img { display: block; margin-left: auto; margin-right: auto; }
+.markdown-rendered td:has(img), .markdown-rendered table:has(img) th { text-align: center; }
+.markdown-rendered table:has(img) { margin-left: auto; margin-right: auto; }
+.markdown-rendered td img { display: block; margin: 0 auto; }

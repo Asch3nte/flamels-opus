@@ -8,6 +8,10 @@ cadre ET dans ce cercle sont copiés. Un anneau étant circulaire, sa rotation
 propre entre les deux frames ne change pas ces pixels. Rien d'autre n'est
 ajouté : le reste est la frame 00 telle quelle, sur fond noir.
 
+Cadrage : la figure n'est pas symétrique autour du centre du disque (elle
+dépasse plus vers le haut). On centre donc le carré final sur la boîte
+englobante de la figure complète, avec une marge égale des quatre côtés.
+
 Usage : python3 outils/icone.py   → images/icone/flamels-opus_{1100,512,256,128,64}.png
 """
 import os, sys
@@ -34,6 +38,15 @@ for y in range(int(cy0 - R_A1 - 2), 0):                     # lignes au-dessus d
         if (x - cx0) ** 2 + (y - cy0) ** 2 <= (R_A1 + 1.5) ** 2:
             toile[y + oy, x + ox] = f2[y + DECALAGE[1], x + DECALAGE[0]]
             ajout += int(f2[y + DECALAGE[1], x + DECALAGE[0]].max() > 40)
+# centrage sur la boîte englobante de la figure (marge égale partout)
+g = toile.max(2)
+ys, xs = np.nonzero(g > 40)
+cx, cy = (xs.min() + xs.max()) / 2, (ys.min() + ys.max()) / 2
+cote = int(max(xs.max() - xs.min(), ys.max() - ys.min()) * 1.08)
+grand = np.zeros((COTE * 2, COTE * 2, 3), np.uint8)
+grand[COTE // 2:COTE // 2 + COTE, COTE // 2:COTE // 2 + COTE] = toile
+x0, y0 = int(round(cx - cote / 2)) + COTE // 2, int(round(cy - cote / 2)) + COTE // 2
+toile = grand[y0:y0 + cote, x0:x0 + cote]
 im = Image.fromarray(toile)
 os.makedirs(os.path.join(RACINE, 'images', 'icone'), exist_ok=True)
 for n in (1100, 512, 256, 128, 64):
