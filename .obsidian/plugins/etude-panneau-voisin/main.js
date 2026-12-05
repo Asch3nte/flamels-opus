@@ -315,7 +315,7 @@ module.exports = class PanneauVoisin extends Plugin {
   }
 
   // ligne Markdown visée et étendue de son bloc
-  cible(lignes, sel) {
+  repereLigne(lignes, sel) {
     let i = null;
     if (sel && sel.ligne != null && (sel.texte || '').trim() === '' ) i = sel.ligne;
     if (sel && sel.texte && sel.texte.trim()) {
@@ -347,7 +347,7 @@ module.exports = class PanneauVoisin extends Plugin {
     const f = v.file, en = this.anglais;
     if (!f) return;
     const L = (await this.app.vault.read(f)).split('\n');
-    const c = this.cible(L, sel);
+    const c = this.repereLigne(L, sel);
     let a = 0, b = L.length - 1, seulStatut = null;
     if (c) {
       a = L[c.i].trim().startsWith('|') ? c.i : c.a; b = L[c.i].trim().startsWith('|') ? c.i : c.b;
@@ -383,7 +383,7 @@ module.exports = class PanneauVoisin extends Plugin {
     const f = v.file, en = this.anglais;
     if (!f) return;
     const L = (await this.app.vault.read(f)).split('\n');
-    const c = this.cible(L, sel);
+    const c = this.repereLigne(L, sel);
     let apres, court = null;
     if (c) {
       const t = md2txt(L[c.debut]);
