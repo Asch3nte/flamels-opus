@@ -26,6 +26,30 @@ function texte(el) {
   return t.replace(/#[\w\/-]+/g, '').replace(/[«»]/g, '').replace(/\s+/g, ' ').trim();
 }
 
+// Forme « écrasée » pour comparer texte affiché et Markdown : lettres et chiffres seuls.
+const ecrase = (t) => (t || '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
+
+// Markdown d'une ligne → texte tel qu'affiché (approché).
+function md2txt(l) {
+  return l.replace(/^\s*(?:[-*+]|\d+\.)\s+/, '').replace(/^>\s*/, '')
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, '').replace(/\]\([^)]*\)/g, ']')
+    .replace(/<[^>]+>/g, '').replace(/#[\w\/-]+/g, '').replace(/[\[\]*_`|]/g, ' ')
+    .replace(/\s+/g, ' ').trim();
+}
+
+class Confirmation extends Modal {
+  constructor(app, titre, lignes, ok, en) { super(app); this.t = titre; this.l = lignes; this.ok = ok; this.en = en; }
+  onOpen() {
+    const c = this.contentEl;
+    c.createEl('h3', { text: this.t });
+    const ul = c.createEl('ul');
+    this.l.forEach((x) => ul.createEl('li', { text: x }));
+    const b = c.createEl('button', { text: this.en ? 'Confirm' : 'Confirmer', cls: 'mod-cta' });
+    b.onclick = () => { this.close(); this.ok(); };
+  }
+  onClose() { this.contentEl.empty(); }
+}
+
 class FenetreCorrection extends Modal {
   constructor(app, opts) { super(app); this.opts = opts; }
   onOpen() {
@@ -59,6 +83,8 @@ class FenetreCorrection extends Modal {
 }
 
 module.exports = class PanneauVoisin extends Plugin {
+  onunload() { document.querySelectorAll('.fo-barre').forEach((b) => b.remove()); }
+
   async onload() {
     this.cible = null;
     this.passe = null;          // chemin à ne pas rediriger (original demandé)
@@ -76,6 +102,9 @@ module.exports = class PanneauVoisin extends Plugin {
       }, { capture: true });
     }
     this.registerMarkdownPostProcessor((el, ctx) => this.relecture(el, ctx));
+    this.app.workspace.onLayoutReady(() => this.installeBarres());
+    this.registerEvent(this.app.workspace.on('layout-change', () => this.installeBarres()));
+    this.registerEvent(this.app.workspace.on('active-leaf-change', () => this.installeBarres()));
     this.addCommand({
       id: 'basculer-langue', name: 'Original / English mirror',
       callback: () => this.bascule(),
@@ -173,7 +202,8 @@ module.exports = class PanneauVoisin extends Plugin {
       el.querySelectorAll('p, li, tr').forEach((b) => {
         if (b.closest('.callout')) return;
         const t = texte(b);
-        if (ouv.some((x) => x.length > 3 && t.startsWith(x))) b.classList.add('fo-a-corriger');
+        const te = ecrase(t);
+        if (ouv.some((x) => ecrase(x).length > 3 && te.startsWith(ecrase(x)))) b.classList.add('fo-a-corriger');
       });
     });
   }
@@ -229,6 +259,135 @@ module.exports = class PanneauVoisin extends Plugin {
       }
       return L.join('\n');
     });
+  }
+
+  // ---------- 4. Barre d'actions : ✓ Accepter, ✎ Modifier ----------
+  installeBarres() {
+    this.app.workspace.iterateAllLeaves((leaf) => {
+      const v = leaf.view;
+      if (!v || v.getViewType() !== 'markdown' || v.containerEl.querySelector('.fo-barre')) return;
+      const en = this.anglais;
+      const barre = v.containerEl.createDiv({ cls: 'fo-barre' });
+      const mk = (txt, titre, cls, action) => {
+        const b = barre.createEl('button', { text: txt, cls: 'fo-barre-btn ' + cls, attr: { title: titre } });
+        b.addEventListener('mousedown', (e) => { e.preventDefault(); this.memoSel = this.selection(v); });
+        b.addEventListener('click', (e) => { e.preventDefault(); action(v, this.memoSel); });
+      };
+      mk(en ? '✓ Accept' : '✓ Accepter',
+        en ? 'Validate the reading and accept the corrections (green): of the selected passage, or of the whole card if nothing is selected'
+           : 'Valider la lecture et accepter les corrections (vert) : du passage sélectionné, ou de toute la fiche si rien n\'est sélectionné',
+        'fo-ok', (vw, sel) => this.accepteUI(vw, sel));
+      mk(en ? '✎ Edit' : '✎ Modifier',
+        en ? 'Request a correction, ask, or add a note: about the selected passage, or the whole card if nothing is selected'
+           : 'Demander une correction, poser une question ou ajouter une note : sur le passage sélectionné, ou sur toute la fiche si rien n\'est sélectionné',
+        'fo-crayon', (vw, sel) => this.modifieUI(vw, sel));
+    });
+  }
+
+  // texte sélectionné (lecture) ou ligne du curseur (édition)
+  selection(v) {
+    if (v.getMode && v.getMode() === 'source' && v.editor) {
+      return { texte: v.editor.getSelection(), ligne: v.editor.getCursor('from').line };
+    }
+    const s = window.getSelection();
+    if (s && s.rangeCount && !s.isCollapsed && v.containerEl.contains(s.anchorNode)) return { texte: s.toString(), ligne: null };
+    return null;
+  }
+
+  // ligne Markdown visée et étendue de son bloc
+  cible(lignes, sel) {
+    let i = null;
+    if (sel && sel.ligne != null && (sel.texte || '').trim() === '' ) i = sel.ligne;
+    if (sel && sel.texte && sel.texte.trim()) {
+      const k = ecrase(sel.texte.split('\n').find((x) => ecrase(x).length > 2) || sel.texte);
+      for (const n of [40, 20, 10]) {
+        const cle = k.slice(0, n);
+        if (cle.length < 3) continue;
+        i = lignes.findIndex((l) => ecrase(md2txt(l)).includes(cle));
+        if (i >= 0) break;
+      }
+      if (i < 0) i = sel.ligne != null ? sel.ligne : null;
+    }
+    if (i == null || i < 0) return null;
+    const vide = (l) => l.trim() === '' || /^#{1,6}\s/.test(l);
+    let a = i, b = i;
+    if (lignes[i].trim().startsWith('|')) {
+      while (a > 0 && lignes[a - 1].trim().startsWith('|')) a--;
+      while (b < lignes.length - 1 && lignes[b + 1].trim().startsWith('|')) b++;
+      return { i, a, b, debut: i };            // une ligne de tableau : elle-même
+    }
+    while (a > 0 && !vide(lignes[a - 1])) a--;
+    while (b < lignes.length - 1 && !vide(lignes[b + 1])) b++;
+    let debut = a;                               // élément de liste : sa propre ligne
+    for (let k = i; k >= a; k--) if (/^\s*(?:[-*+]|\d+\.)\s/.test(lignes[k])) { debut = k; break; }
+    return { i, a: debut, b, debut, blocA: a };
+  }
+
+  async accepteUI(v, sel) {
+    const f = v.file, en = this.anglais;
+    if (!f) return;
+    const L = (await this.app.vault.read(f)).split('\n');
+    const c = this.cible(L, sel);
+    let a = 0, b = L.length - 1, seulStatut = null;
+    if (c) {
+      a = L[c.i].trim().startsWith('|') ? c.i : c.a; b = L[c.i].trim().startsWith('|') ? c.i : c.b;
+    } else {
+      seulStatut = L.findIndex((l) => /^\*\*Statut\*\*/.test(l));
+    }
+    const reS = /#statut\/(propose|incertain|a-etudier)(?![\w\/-])/g;
+    const reC = /<span class="corrige"[^>]*>([\s\S]*?)<\/span>/g;
+    let nS = 0, nC = 0;
+    for (let k = a; k <= b; k++) {
+      if (seulStatut == null || k === seulStatut) nS += (L[k].match(reS) || []).length;
+      nC += (L[k].match(reC) || []).length;
+    }
+    if (!nS && !nC) { new Notice(en ? 'Nothing to accept here.' : 'Rien à accepter ici.'); return; }
+    const quoi = c ? (en ? 'Selected passage' : 'Passage sélectionné') : (en ? 'Whole card' : 'Toute la fiche');
+    const det = [];
+    if (nS) det.push((en ? 'status → validated: ' : 'statut → validé : ') + nS);
+    if (nC) det.push((en ? 'corrections accepted (green text becomes normal): ' : 'corrections acceptées (le vert redevient normal) : ') + nC);
+    new Confirmation(this.app, (en ? 'Accept — ' : 'Accepter — ') + quoi, det, async () => {
+      await this.app.vault.process(f, (data) => {
+        const M = data.split('\n');
+        for (let k = a; k <= b; k++) {
+          if (seulStatut == null || k === seulStatut) M[k] = M[k].replace(reS, '#statut/valide');
+          M[k] = M[k].replace(reC, '$1');
+        }
+        return M.join('\n');
+      });
+      new Notice(en ? 'Accepted.' : 'Accepté.');
+    }, en).open();
+  }
+
+  async modifieUI(v, sel) {
+    const f = v.file, en = this.anglais;
+    if (!f) return;
+    const L = (await this.app.vault.read(f)).split('\n');
+    const c = this.cible(L, sel);
+    let apres, court = null;
+    if (c) {
+      const t = md2txt(L[c.debut]);
+      court = t.length > 70 ? t.slice(0, 70).replace(/\s+\S*$/, '') + '…' : t;
+      apres = c.b;
+    } else {
+      const st = L.findIndex((l) => /^\*\*Statut\*\*/.test(l));
+      apres = st >= 0 ? st : Math.max(0, L.findIndex((l) => /^#\s/.test(l)));
+    }
+    new FenetreCorrection(this.app, {
+      anglais: en, extrait: court || (en ? 'the whole card' : 'toute la fiche'), initiales: await this.initiales(),
+      envoie: async (type, t, ini) => {
+        if (!(await this.initiales())) await this.gardeInitiales(ini);
+        const sujet = court ? `« ${court} »` : (en ? 'the whole card' : 'la fiche entière');
+        const titre = `> [!${type}] (${ini}) ${en ? 'about' : 'à propos de'} : ${sujet}`;
+        await this.app.vault.process(f, (data) => {
+          const M = data.split('\n');
+          M.splice(apres + 1, 0, '', titre, ...t.split('\n').map((l) => '> ' + l), '');
+          return M.join('\n').replace(/\n{3,}/g, '\n\n');
+        });
+        new Notice(en ? 'Saved. Your Claude will handle it at the next /session.'
+                      : 'Enregistré. Claude le traitera à la prochaine /seance.');
+      },
+    }).open();
   }
 
   async lisLangue() {

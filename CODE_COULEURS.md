@@ -59,7 +59,7 @@ Pour un paragraphe entier, on utilise un encadré :
 
 ## Corrections : couleur du texte
 
-Le cycle d'une correction, avec les boutons du module (mode lecture) :
+Le cycle d'une correction, avec les boutons **✓ Accepter** / **✎ Modifier** en bas à droite de chaque note (sur le passage sélectionné, ou sur toute la fiche), ou les petits boutons ✓ / ✎ dans le texte en mode lecture :
 
 | Étape | Qui | Ce qu'on voit |
 |---|---|---|

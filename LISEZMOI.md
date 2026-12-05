@@ -213,8 +213,17 @@ macOS et Windows (`outils/polices.py`).
 
 ### 4.2 Conventions de retour
 
-Les retours s'écrivent dans la fiche ou la note concernée, en mode lecture,
-avec les boutons du module de l'étude :
+Les retours s'écrivent dans la fiche ou la note concernée. Chaque note a deux
+boutons en bas à droite :
+
+- **✓ Accepter** : valide la lecture et accepte les corrections (texte vert)
+  du passage sélectionné, ou de toute la fiche si rien n'est sélectionné. Une
+  confirmation liste ce qui va changer.
+- **✎ Modifier** : ouvre un petit formulaire (correction, question ou note)
+  sur le passage sélectionné, ou sur toute la fiche si rien n'est
+  sélectionné. Sélectionner d'abord quelques mots du passage, puis cliquer.
+
+En mode lecture, de petits boutons apparaissent aussi dans le texte même :
 
 - **✓** à côté d'une pastille *proposé* (ou *incertain*, *à étudier*) :
   valide la lecture.

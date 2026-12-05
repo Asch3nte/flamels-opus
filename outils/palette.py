@@ -159,7 +159,14 @@ def css():
                '.fo-bloc {{ position: relative; }}\n'
                '.fo-bloc > .fo-survol {{ position: absolute; right: -1.8em; top: 0; opacity: 0; transition: opacity .15s; }}\n'
                'td.fo-bloc > .fo-survol {{ right: .2em; top: .2em; }}\n'
-               '.fo-bloc:hover > .fo-survol {{ opacity: 1; }}'.replace('{{', '{').replace('}}', '}'))
+               '.fo-bloc:hover > .fo-survol {{ opacity: 1; }}\n'
+               '.fo-barre {{ position: absolute; right: 22px; bottom: 18px; z-index: 30; display: flex; gap: 8px; }}\n'
+               '.fo-barre-btn {{ font-size: .9em; padding: 6px 14px; border-radius: 8px; cursor: pointer; font-weight: 600; '
+               'box-shadow: 0 2px 8px rgba(0,0,0,.35); border: 1px solid var(--background-modifier-border); background: var(--background-secondary); color: var(--text-normal); }}\n'
+               f'.fo-barre-btn.fo-ok {{ border-color: {rgb(co)}; color: {rgb(co)}; }}\n'
+               f'.fo-barre-btn.fo-ok:hover {{ background: {rgb(co)}; color: #111; }}\n'
+               f'.fo-barre-btn.fo-crayon {{ border-color: {rgb(ac)}; color: {rgb(ac)}; }}\n'
+               f'.fo-barre-btn.fo-crayon:hover {{ background: {rgb(ac)}; color: #111; }}'.replace('{{', '{').replace('}}', '}'))
     return '\n'.join(out) + '\n'
 
 

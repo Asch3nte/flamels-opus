@@ -208,8 +208,17 @@ Claude Code, run `/session` once, open Obsidian. Everything is in English.
 
 ### 4.2 Feedback conventions
 
-Feedback is written in the card or note concerned, in reading view, with the
-study plugin's buttons:
+Feedback is written in the card or note concerned. Every note has two
+buttons at the bottom right:
+
+- **✓ Accept**: validates the reading and accepts the corrections (green
+  text) of the selected passage, or of the whole card if nothing is selected.
+  A confirmation lists what will change.
+- **✎ Edit**: opens a short form (correction, question or note) about the
+  selected passage, or the whole card if nothing is selected. Select a few
+  words of the passage first, then click.
+
+In reading view, small buttons also appear in the text itself:
 
 - **✓** next to a *proposed* (or *uncertain*, *to study*) pill: validates the
   reading.
