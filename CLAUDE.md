@@ -46,7 +46,7 @@ Ce fichier est relu à chaque session : il porte la méthode et l'état présent
 ## Conventions (fixées avec l'utilisateur)
 
 - **Étiquettes** : A B C médaillons ; A1 B1 C1 (B2) satellites ; R1–R3 grands
-  cercles de texte centrés sur P1–P3 ; T1 bande de texte extérieure (fixe), T2
+  cercles de texte : R1 sur P1 (12 h), R2 sur P2 (8 h), R3 sur P3 (4 h) ; T1 bande de texte extérieure (fixe), T2
   bande intérieure (horaire) ; N1–N6 nœuds du disque (sens horaire depuis le haut) ;
   P1–P3 nœuds gris ; Z centre ; D disque ; g1–g6 glyphes volants ;
   h1–h12 pendentifs à moitié cachés.
