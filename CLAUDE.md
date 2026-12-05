@@ -1,9 +1,13 @@
 # Flamel's Opus — étude du cercle alchimique animé `flamels-opus.gif`
 
-Projet d'**étude**, pas de programme : on cherche à savoir si un GIF animé de
-signes alchimiques porte un sens (glyphes, orientations, mouvements,
-combinaisons, formules alchimiques possibles), et lequel. On ne sait pas qui
-l'a fait, ni pourquoi.
+Projet d'**étude**, pas de programme. L'objet : un GIF animé de signes
+alchimiques, probablement généré automatiquement (latin compris). **Qui l'a
+fait, d'où vient le latin, ce qu'un auteur a voulu : hors sujet** (décision du
+chercheur, 2026-12-05). L'exercice : traiter l'image comme un **tirage** — ce
+que « l'Univers », par sa part d'aléatoire, a assemblé — et chercher ce que ce
+tirage se trouve dire qui **mérite d'être comparé** aux formules et figures
+alchimiques, gnostiques, hermétiques (glyphes, orientations, mouvements,
+combinaisons, couples signe–mot).
 
 ## Posture : honnêteté, recul, discernement, prudence
 
@@ -15,8 +19,15 @@ note, README, schéma, commit) respecte ces règles :
   2. *correspondance* (une forme coïncide avec un signe d'une référence) ;
   3. *attesté* (la source donne ce sens à cette forme) ;
   4. *hypothèse* (notre interprétation, y compris « ce que l'auteur a voulu »).
-  Une correspondance ou une attestation **ne dit rien de l'intention de
-  l'auteur du GIF**.
+  On ne raisonne pas en intention d'auteur : on compare ce que le tirage
+  présente à ce que disent les sources.
+- **Discernement face au hasard** : beaucoup de signes et de mots → des échos
+  apparaissent forcément. Noter chaque résonance **avec sa force** (précise ou
+  vague ; une source ou plusieurs ; banale ou rare dans la tradition), sans la
+  gonfler ni l'écarter d'office.
+- **Ne rien exclure sans démonstration** : une piste (ex. l'orientation des
+  signes, M22) reste ouverte tant qu'on n'a pas montré, textes à l'appui,
+  qu'elle ne mène à rien.
 - **Vocabulaire** : pas de « c'est », « établi », « confirmé », « en réalité »,
   « clairement », « frappant », « exact » pour une interprétation. Écrire
   « correspond à », « a la forme de », « se lit », « on propose »,
@@ -82,8 +93,8 @@ read it as is and speak to the researcher in the language set in `.langue`.*
   bande intérieure (horaire) ; [N1](glyphes/N1.md)–[N6](glyphes/N6.md) nœuds du disque (sens horaire depuis le haut) ;
   [P1](glyphes/P1.md)–[P3](glyphes/P3.md) nœuds gris ; Z centre ; D disque ; [g1](glyphes/g1.md)–[g6](glyphes/g6.md) glyphes volants ;
   [h1](glyphes/h1.md)–[h12](glyphes/h12.md) pendentifs à moitié cachés.
-- **Orientation** (convention de travail, choisie par nous ; que
-  l'orientation porte un sens est une hypothèse, voir M22) : le « haut » d'un
+- **Orientation** (convention de travail, choisie par nous ; une piste
+  d'étude gardée ouverte, voir M22) : le « haut » d'un
   glyphe = vers le centre de l'image.
   0° = le glyphe tel qu'il est en position [N4](glyphes/N4.md) (en bas) ; 180° = retourné.
   On note la lecture à 180° **seulement si** elle diffère.
@@ -113,6 +124,10 @@ Deux chercheurs étudient le cercle ensemble (l'un francophone, l'autre
 anglophone), chacun avec son Claude. Les deux Claude ne communiquent **que par
 ce dépôt** : il est leur mémoire commune. Règles, pour chacun d'eux :
 
+0. **Synchronisation** : le chercheur peut synchroniser seul depuis Obsidian
+   (bouton ⟳ : commit de ses retours, `pull --rebase`, `push` ; arrêt sans
+   rien perdre s'il y a conflit) ; le bouton ✦ ouvre une séance Claude
+   (`outils/seance.sh`). Un conflit laissé par ⟳ se règle en séance.
 1. **Début de séance** : `/seance` (`.claude/commands/seance.md`) : langue et
    initiales (`.langue`), `git pull --rebase`, résumé de ce que l'autre a fait
    depuis (`git log`), lecture de ce fichier, de `MYSTERES.md` et de
@@ -201,5 +216,5 @@ ce dépôt** : il est leur mémoire commune. Règles, pour chacun d'eux :
 - Piste (hypothèse) : plusieurs signes passeraient du cuivre à l'antimoine en
   se retournant ([N1](glyphes/N1.md), [N5](glyphes/N5.md)/N6, [P3](glyphes/P3.md)/g2, [h8](glyphes/h8.md)), si l'on admet la convention
   d'orientation. À éprouver, pas à présupposer.
-- Provenance du GIF inconnue (M21) ; nom de fichier d'origine : `gnostifr.gif`
+- Provenance du GIF hors sujet (M21, archivé) ; nom de fichier d'origine : `gnostifr.gif`
   (renommé `flamels-opus.gif` le 2026-12-05, avec le projet).

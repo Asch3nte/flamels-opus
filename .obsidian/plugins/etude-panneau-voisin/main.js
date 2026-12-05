@@ -9,6 +9,10 @@
 //    liste ou ligne de tableau ; ✓ sur chaque texte corrigé (vert) pour
 //    l'accepter. Un passage visé par une correction non traitée s'affiche en
 //    orange. Couleurs : outils/palette.py (section 5) ; cycle : CODE_COULEURS.md.
+// 4. Barre de gauche : ⟳ Synchroniser (git : enregistre les retours, récupère
+//    ceux de l'autre, envoie ; sans Claude) et ✦ Séance (ouvre un terminal sur
+//    `claude /seance`, qui fusionne, traite les retours, traduit, pousse).
+//    Au lancement d'Obsidian : récupération automatique des nouveautés.
 // Fonctionne en lecture et en édition (aperçu en direct), y compris dans les
 // tableaux : le clic est intercepté avant qu'Obsidian n'entre dans la cellule,
 // ce qui évite qu'il passe la cellule en édition et reformate le tableau.
@@ -102,6 +106,19 @@ module.exports = class PanneauVoisin extends Plugin {
       }, { capture: true });
     }
     this.registerMarkdownPostProcessor((el, ctx) => this.relecture(el, ctx));
+    const en = this.anglais;
+    this.addRibbonIcon('refresh-cw', en ? 'Sync: save my feedback, get the other side\'s, send'
+                                        : 'Synchroniser : enregistrer mes retours, récupérer ceux de l\'autre, envoyer',
+      () => this.synchronise(true));
+    this.addRibbonIcon('sparkles', en ? 'Claude session (/session): merge, handle feedback, translate, share'
+                                      : 'Séance Claude (/seance) : fusionner, traiter les retours, traduire, partager',
+      () => this.seance());
+    this.addCommand({ id: 'synchroniser', name: en ? 'Sync' : 'Synchroniser', callback: () => this.synchronise(true) });
+    this.addCommand({ id: 'seance', name: en ? 'Claude session (/session)' : 'Séance Claude (/seance)', callback: () => this.seance() });
+    this.etat = this.addStatusBarItem();
+    this.etat.addClass('mod-clickable');
+    this.etat.addEventListener('click', () => this.synchronise(true));
+    this.app.workspace.onLayoutReady(() => setTimeout(() => this.recupere(), 1500));
     this.app.workspace.onLayoutReady(() => this.installeBarres());
     this.registerEvent(this.app.workspace.on('layout-change', () => this.installeBarres()));
     this.registerEvent(this.app.workspace.on('active-leaf-change', () => this.installeBarres()));
@@ -408,6 +425,94 @@ module.exports = class PanneauVoisin extends Plugin {
                       : 'Enregistré. Claude le traitera à la prochaine /seance.');
       },
     }).open();
+  }
+
+  // ---------- 5. Synchronisation (git) et séance Claude ----------
+  racine() { return this.app.vault.adapter.getBasePath ? this.app.vault.adapter.getBasePath() : null; }
+
+  git(args) {
+    const { execFile } = require('child_process');
+    return new Promise((ok) => execFile('git', args, { cwd: this.racine(), timeout: 60000 },
+      (err, out, errout) => ok({ code: err ? (err.code || 1) : 0, out: (out || '').trim(), err: (errout || '').trim() })));
+  }
+
+  montre(txt) { if (this.etat) this.etat.setText(txt); }
+
+  async conflitEnCours() {
+    const fs = require('fs'), path = require('path'), g = path.join(this.racine(), '.git');
+    return ['rebase-merge', 'rebase-apply', 'MERGE_HEAD'].some((x) => fs.existsSync(path.join(g, x)));
+  }
+
+  // au lancement : récupérer seulement (rien n'est envoyé)
+  async recupere() {
+    const en = this.anglais;
+    if (!this.racine() || await this.conflitEnCours()) return;
+    const av = (await this.git(['rev-parse', 'HEAD'])).out;
+    const r = await this.git(['pull', '--rebase', '--autostash']);
+    if (r.code) { await this.git(['rebase', '--abort']); this.montre(en ? '⚠ sync: conflict' : '⚠ synchro : conflit'); return; }
+    const n = (await this.git(['rev-list', '--count', av + '..HEAD'])).out;
+    this.montre((en ? '⟳ up to date' : '⟳ à jour') + (n && n !== '0' ? (en ? ` (+${n} received)` : ` (+${n} reçus)`) : ''));
+    if (n && n !== '0') new Notice(en ? `${n} update(s) received from the other side.` : `${n} mise(s) à jour reçue(s) de l'autre côté.`);
+  }
+
+  async synchronise(bavard) {
+    const en = this.anglais;
+    if (!this.racine()) { new Notice('Desktop only.'); return; }
+    if (this.occupe) return;
+    this.occupe = true;
+    try {
+      this.montre(en ? '⟳ syncing…' : '⟳ synchro…');
+      if (await this.conflitEnCours()) {
+        new Notice(en ? 'A merge is in progress: start a Claude session (✦) to finish it.'
+                      : 'Une fusion est en cours : lance une séance Claude (✦) pour la terminer.', 10000);
+        this.montre(en ? '⚠ merge in progress' : '⚠ fusion en cours'); return;
+      }
+      const ini = (await this.initiales()) || 'XX';
+      await this.git(['add', '-A']);
+      const local = (await this.git(['diff', '--cached', '--name-only'])).out.split('\n').filter(Boolean);
+      if (local.length) {
+        const r = await this.git(['commit', '-m', `Retours (${ini}) depuis Obsidian : ${local.length} fichier(s)`]);
+        if (r.code) { new Notice('git commit : ' + r.err.slice(0, 200), 10000); return; }
+      }
+      const av = (await this.git(['rev-parse', 'HEAD'])).out;
+      const p = await this.git(['pull', '--rebase', '--autostash']);
+      if (p.code) {
+        await this.git(['rebase', '--abort']);
+        new Notice(en ? 'You both changed the same lines. Your work is saved locally; start a Claude session (✦): it merges by keeping both contributions.'
+                      : 'Vous avez modifié les mêmes lignes tous les deux. Ton travail est enregistré localement ; lance une séance Claude (✦) : elle fusionne en gardant les deux apports.', 15000);
+        this.montre(en ? '⚠ conflict: session needed' : '⚠ conflit : séance nécessaire'); return;
+      }
+      const recus = (await this.git(['rev-list', '--count', av + '..HEAD'])).out;
+      const pu = await this.git(['push']);
+      if (pu.code) { new Notice((en ? 'Send failed: ' : 'Envoi impossible : ') + pu.err.slice(0, 200), 15000); this.montre('⚠ push'); return; }
+      const msg = (en ? `Synced: ${local.length} file(s) sent, ${recus} update(s) received.`
+                      : `Synchronisé : ${local.length} fichier(s) envoyé(s), ${recus} mise(s) à jour reçue(s).`);
+      if (bavard) new Notice(msg);
+      this.montre(en ? '⟳ up to date' : '⟳ à jour');
+    } finally { this.occupe = false; }
+  }
+
+  seance() {
+    const en = this.anglais, dir = this.racine();
+    if (!dir) return;
+    const { spawn } = require('child_process');
+    const lance = (cmd, args) => { const c = spawn(cmd, args, { cwd: dir, detached: true, stdio: 'ignore' }); c.on('error', () => this.seanceManuelle()); c.unref(); };
+    if (process.platform === 'darwin') {
+      lance('osascript', ['-e', `tell application "Terminal" to do script "cd '${dir}' && claude /session"`, '-e', 'tell application "Terminal" to activate']);
+    } else if (process.platform === 'win32') {
+      lance('cmd.exe', ['/c', 'start', 'cmd', '/k', `cd /d "${dir}" && claude /session`]);
+    } else if (process.env.FLATPAK_ID) {
+      // en flatpak : le lien est déclaré par outils/installer_seance.sh
+      require('electron').shell.openExternal('flamels-opus-seance://run').catch(() => this.seanceManuelle());
+    } else {
+      lance(require('path').join(dir, 'outils', 'seance.sh'), []);
+    }
+    new Notice(en ? 'Opening a Claude session in a terminal…' : 'Ouverture d\'une séance Claude dans un terminal…');
+  }
+
+  seanceManuelle() {
+    new Notice(this.anglais ? 'Could not open a terminal. Run, in the study folder: claude /session  (Linux, once: outils/installer_seance.sh)'
+                            : 'Impossible d\'ouvrir un terminal. Lance, dans le dossier de l\'étude : claude /seance  (Linux, une fois : outils/installer_seance.sh)', 15000);
   }
 
   async lisLangue() {

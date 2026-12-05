@@ -14,7 +14,8 @@ inscriptions, and whether they encode anything, such as alchemical
 ## 1. The project
 
 The object of study is a 75-frame animated GIF (1024 × 1024, about 4.5 s per
-loop). Its author, date, origin and purpose are **unknown to us**.
+loop). Its author and origin are unknown, and they are not the subject: the
+image, and its Latin in particular, were probably generated automatically.
 
 What can be observed in it:
 
@@ -25,10 +26,16 @@ What can be observed in it:
 - eight inscriptions in Latin, which is often ungrammatical, and in which the
   name *Flamel* appears.
 
-Whether all this forms a deliberate system that carries a meaning, a
-decorative composition that borrows the look of alchemy, or something in
-between, is **precisely what this study tries to find out**. Nothing in these
-pages should be read as a conclusion.
+**The exercise.** We treat the image as a draw: whatever chance, or "the
+Universe" through its randomness, has put together here. The question is not
+what an author meant, but **what this draw happens to say that is worth
+comparing** with alchemical, gnostic and hermetic formulas and figures: which
+signs meet, in which order, in which orientation, next to which words.
+
+This requires discernment. In a figure with dozens of signs and hundreds of
+words, some echoes are bound to appear by chance; a resonance is only worth
+noting with its strength stated (how specific it is, how many sources share
+it). Nothing in these pages should be read as a conclusion.
 
 ### Approach
 
@@ -38,11 +45,13 @@ pages should be read as a conclusion.
    3,695 signs). The GIF's signs look identical to the Unicode characters as
    drawn by the Symbola font; this suggests, without proving it, that they were
    typed as characters.
-2. **Configuration** (working hypothesis): *if* a sign's orientation carries
-   meaning, as it does in some alchemical notations, then each frame should be
-   read as it is: a sign upright (0°) and turned over (180°) may not read the
-   same. The orientation convention (up = towards the centre; 0° = as seen at
-   the bottom, position [N4](glyphes/N4.md)) is **our choice**, not something the image states.
+2. **Configuration**: in some alchemical notations a sign turned over reads
+   differently. Whether orientation matters here is not known; it is **kept
+   as a line of study** until it has been shown to lead nowhere when compared
+   with the texts. Each frame is therefore read as it is, upright (0°) and
+   turned over (180°). The orientation convention (up = towards the centre;
+   0° = as seen at the bottom, position [N4](glyphes/N4.md)) is **our
+   choice**, not something the image states.
 3. **Interpretation**: look for possible sequences ("formulas") along the
    spokes and where the two layers cross, and compare them with the texts
    attributed to Flamel and with the antimony tradition (Basil Valentine).
@@ -53,9 +62,10 @@ pages should be read as a conclusion.
 |---|---|---|
 | **Observed / measured** | seen in the frames, or measured with a stated method | the two layers turn at 4.8° per frame |
 | **Correspondence** | a form matches a sign in a reference (by eye, and by a similarity score) | node [P1](glyphes/P1.md) has the same form as Unicode 1F725 and Lüdy-Tenger plate 20 |
-| **Hypothesis** | an interpretation, however plausible | [P1](glyphes/P1.md) *means* "copper antimoniate" *in this image* |
+| **Hypothesis** | an interpretation, however plausible | [P1](glyphes/P1.md), read as "copper antimoniate", echoes formula X |
 
-A correspondence of form says nothing about what the image's author meant.
+A correspondence of form says that a sign *looks like* a known sign; what
+the draw "says" is then built by us, by comparison.
 The notes keep the three levels apart, in words and in colour
 ([CODE_COULEURS.md](CODE_COULEURS.md)).
 
@@ -63,14 +73,13 @@ The notes keep the three levels apart, in words and in colour
 
 The open questions are listed in [MYSTERES.md](MYSTERES.md). Among them:
 
-- who made the image, when, and why;
-- whether the orientation of the signs matters at all;
-- whether the Latin was composed by hand or assembled or generated
-  automatically (several signs point to the latter);
+- whether the orientation of the signs yields readings that make sense
+  against the alchemical texts (kept open, not excluded);
 - what some signs are: half-hidden pendants, a starred trident with no
   attested meaning, readings that only exist upright;
-- whether the image transmits anything from the tradition attributed to
-  Flamel, beyond his name.
+- which of the echoes we find (sign sequences, sign–word pairs) are strong
+  enough to be worth comparing with known formulas, and which are the
+  ordinary effect of chance.
 
 ### Rules of the study
 
@@ -248,7 +257,23 @@ The same can be typed by hand (Ctrl+E for editing):
 - Annotated diagrams and their legends are in English.
 - Commit messages and callouts may be in either language.
 
-### 4.4 Shared memory
+### 4.4 Sync and sessions
+
+Two buttons in Obsidian's left bar (and in the command palette, Ctrl+P):
+
+- **⟳ Sync** (no Claude needed): saves your feedback in a commit, fetches the
+  other side's work, merges it and sends yours. Obsidian also fetches
+  automatically at start-up. The status bar (bottom) shows the state; a
+  click on it syncs too. If you both changed the same lines, nothing is
+  lost: Sync stops and asks for a session.
+- **✦ Session**: opens a terminal on `claude /session` (= `/seance`). Claude
+  syncs, merges conflicts by keeping both contributions, handles the
+  feedback, updates the English mirror, and shares the result.
+
+On Linux with Obsidian installed through flatpak, run
+`outils/installer_seance.sh` once so that the ✦ button can open the terminal.
+
+### 4.5 Shared memory
 
 The two assistants do not communicate directly; they share the repository
 (`CLAUDE.md`, the cards, `MYSTERES.md`, `RESTE_A_FAIRE.md`, the git history).

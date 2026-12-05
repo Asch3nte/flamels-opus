@@ -132,18 +132,16 @@ en sens inverse. Faut-il lire ces croisements comme des réactions ?
 
 ## Textes
 
-### M16 — Ce latin est-il généré ?
-Il n'est pas grammatical et contient des mots modernes (*technologiae*,
-*islamicorum*, *AD*, *Europa*, *Eric*). Des mots sont collés à la jonction des
-fragments (*sempersunt*, *creareest*, *tenentlucrari*, *esthistoricos*,
-*doctrinaematerias*, *CreatioFinis*), et les mêmes fragments se répètent d'un
-anneau à l'autre dans un autre ordre.
-- #source/hypothese : texte assemblé ou généré automatiquement à partir d'une
-  notice sur l'alchimie et de formules sur Flamel.
-- **Conséquence** : il porterait des **thèmes**, pas un message chiffré mot à mot.
-- **Ce qui reste à faire** : chercher la source des fragments (notice
-  d'encyclopédie ? générateur de « lorem ipsum » latin ?). Si on la trouve,
-  on saura ce qui a été voulu.
+### M16 — Que dit ce latin, pris tel qu'il est ?
+Il est probablement généré (agrammatical, mots modernes : *technologiae*,
+*islamicorum*, *AD*, *Europa*, *Eric* ; mots collés aux jonctions :
+*sempersunt*, *creareest*, *tenentlucrari*, *esthistoricos*,
+*doctrinaematerias*, *CreatioFinis* ; fragments répétés d'un anneau à
+l'autre). Son origine est **hors sujet** (décision du 2026-12-05) : on le
+prend comme un tirage.
+- **Ce qui reste à faire** : relever ce que ce tirage juxtapose (mots,
+  collages, mots voisins d'un signe) et le comparer aux formules alchimiques,
+  gnostiques et hermétiques ; noter chaque écho avec sa force.
 
 ### M17 — « 2 *termini* detegenda » ([T1](glyphes/T1.md))
 Un « 2 » en chiffre, suivi de *termini* en **italique** : c'est la seule mise en
@@ -151,9 +149,9 @@ forme particulière de tous les textes. « Deux termes à dévoiler » : est-ce 
 consigne (deux mots-clés, deux signes) ou un artefact de génération ?
 
 ### M18 — « Eric » ([T2](glyphes/T2.md))
-Le nom propre *Eric* est lu avec certitude (point du i visible). Pourquoi ce
-nom ? Il pourrait renvoyer à Eric John Holmyard, historien de l'alchimie, mais
-**rien ne l'atteste**.
+Le nom propre *Eric* est lu avec certitude (point du i visible). D'où il vient
+est hors sujet ; ce qu'on peut se demander, c'est s'il fait écho à quelque
+chose dans les textes comparés (nom, étymologie, figure). Rien trouvé à ce jour.
 
 ### M19 — Accords entre textes et signes
 - Le médaillon [B](glyphes/B.md), mercure, porte *mutationem* (le changement).
@@ -164,9 +162,9 @@ nom ? Il pourrait renvoyer à Eric John Holmyard, historien de l'alchimie, mais
 - [R1](glyphes/R1.md), au sommet, est le seul cercle qui nomme Flamel avec
   *Creatio* ; [R3](glyphes/R3.md) porte *Finis*.
 
-Ces accords sont-ils voulus, ou est-ce une coïncidence ? Avec des textes
-qui répètent les mêmes fragments, des « accords » apparents peuvent naître
-du hasard : il faudrait estimer combien on en trouverait par chance.
+Que valent ces échos ? Avec des textes qui répètent les mêmes fragments, des
+« accords » apparents naissent aussi du hasard : à noter avec leur force
+(voir M23), sans les gonfler ni les écarter d'office.
 
 ### M20 — Où commence chaque texte, et à quelle vitesse tourne-t-il ?
 Les textes forment des boucles sans marque de début. Un petit signe ▾ précède
@@ -176,27 +174,20 @@ eux-mêmes ; leur vitesse n'est pas mesurée.
 
 ## Cadre de l'étude
 
-### M21 — Provenance du GIF
-- **Ce qu'on sait** : le fichier d'origine s'appelait `gnostifr.gif` (renommé
-  `flamels-opus.gif` le 2026-12-05 avec le projet ; nom qui laisse penser à
-  une origine francophone, sans plus). 75 frames, 1024 × 1024, 60 ms.
-- **Ce qu'on ne sait pas** : qui l'a fait, quand, avec quel outil, dans quel
-  but (œuvre, décor, jeu, énigme, génération automatique).
-- **Pistes** : recherche d'image inversée ; métadonnées du fichier ; demander
-  à la personne qui l'a transmis.
+### M22 — L'orientation des signes : que donne-t-elle face aux textes ?
+On ne sait pas si l'orientation compte ; on **ne l'exclut pas**. Certaines
+notations alchimiques donnent un autre sens à un signe retourné (Lüdy-Tenger,
+p. 44). La lecture « 0° / 180° » repose sur deux conventions **à nous** (haut
+= vers le centre ; 0° = la forme vue en [N4](glyphes/N4.md)).
+- **Ce qui reste à faire** : lire les configurations retournées et les
+  confronter aux textes ; noter celles qui font écho (et avec quelle force) et
+  celles qui ne donnent rien. On ne fermera la piste que si, textes à l'appui,
+  elle ne mène nulle part.
 
-### M22 — L'orientation des signes porte-t-elle un sens ?
-Toute la lecture « 0° / 180° » repose sur deux choix **à nous** : le haut d'un
-signe est tourné vers le centre, et 0° = la forme vue en [N4](glyphes/N4.md). Certaines
-notations alchimiques donnent bien un autre sens à un signe retourné
-(Lüdy-Tenger, p. 44), mais rien ne prouve que l'auteur du GIF l'ait voulu : la
-rotation peut n'être qu'un effet d'animation. À éprouver : les lectures
-retournées forment-elles plus de suites cohérentes qu'un tirage au hasard ?
-
-### M23 — Correspondance de forme ≠ intention
-Que les glyphes soient identiques, à l'œil, à des caractères Unicode en
-Symbola dit qu'ils ressemblent à ces caractères ; cela ne dit ni que l'auteur
-les a choisis pour leur sens, ni qu'il les connaissait. Un choix fait à l'œil
-dans un tableau de symboles est aussi possible. Les lectures « attestées »
-le sont **dans les sources**, pas dans l'intention de l'auteur.
-
+### M23 — Correspondance de forme, écho, hasard
+Qu'un glyphe ressemble à un signe connu (Unicode, Lüdy-Tenger) permet de le
+lire ; un rapprochement avec une formule est ensuite **construit par nous**.
+Avec autant de signes et de mots, des échos apparaissent par hasard.
+- **Ce qui reste à faire** : se donner une façon simple de dire la force d'un
+  écho (précis ou vague ; une source ou plusieurs ; banal ou rare dans la
+  tradition), et l'appliquer à chaque rapprochement noté.

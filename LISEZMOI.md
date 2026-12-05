@@ -14,7 +14,9 @@ exemple des « formules » liées à la tradition attribuée à Nicolas Flamel.*
 ## 1. Le projet
 
 L'objet de l'étude est un GIF animé de 75 frames (1024 × 1024, environ 4,5 s
-par boucle). Son auteur, sa date, son origine et son but nous sont **inconnus**.
+par boucle). Son auteur et son origine sont inconnus, et ce n'est pas le sujet :
+l'image, et son latin en particulier, ont probablement été générés
+automatiquement.
 
 Ce qu'on y observe :
 
@@ -25,10 +27,18 @@ Ce qu'on y observe :
 - huit inscriptions en latin, souvent agrammatical, où apparaît le nom de
   *Flamel*.
 
-Savoir si l'ensemble forme un système délibéré porteur de sens, une
-composition décorative qui emprunte l'apparence de l'alchimie, ou quelque
-chose entre les deux, c'est **précisément ce que l'étude cherche à savoir**.
-Rien dans ces pages ne doit être lu comme une conclusion.
+**L'exercice.** On traite l'image comme un tirage : ce que le hasard, ou
+« l'Univers » par sa part d'aléatoire, a assemblé ici. La question n'est pas ce
+qu'un auteur a voulu dire, mais **ce que ce tirage se trouve dire qui mérite
+d'être comparé** aux formules et aux figures alchimiques, gnostiques et
+hermétiques : quels signes se rencontrent, dans quel ordre, dans quel sens, à
+côté de quels mots.
+
+Cela demande du discernement. Dans une figure de plusieurs dizaines de signes
+et de centaines de mots, des échos apparaissent forcément par hasard : une
+résonance ne vaut d'être notée qu'avec sa force (à quel point elle est
+précise, combien de sources la partagent). Rien dans ces pages ne doit être lu
+comme une conclusion.
 
 ### Démarche
 
@@ -38,10 +48,11 @@ Rien dans ces pages ne doit être lu comme une conclusion.
    (1928 ; 128 planches, 3 695 signes). Les signes du GIF ont l'air identiques
    aux caractères Unicode tels que les dessine la police Symbola ; cela suggère,
    sans le prouver, qu'ils ont été saisis comme des caractères.
-2. **Configuration** (hypothèse de travail) : *si* l'orientation d'un signe
-   porte un sens, comme dans certaines notations alchimiques, il faut lire
-   chaque frame telle qu'elle est : un signe à l'endroit (0°) et retourné
-   (180°) peut ne pas se lire pareil. La convention d'orientation (haut = vers
+2. **Configuration** : dans certaines notations alchimiques, un signe
+   retourné se lit autrement. On ne sait pas si l'orientation compte ici ;
+   elle reste **une piste d'étude** tant qu'on n'a pas montré, textes à
+   l'appui, qu'elle ne mène à rien. On lit donc chaque frame telle qu'elle
+   est, à l'endroit (0°) et retourné (180°). La convention d'orientation (haut = vers
    le centre ; 0° = tel qu'il apparaît en bas, position [N4](glyphes/N4.md)) est **notre choix**,
    pas une donnée de l'image.
 3. **Interprétation** : chercher d'éventuelles suites (« formules ») le long des
@@ -54,9 +65,10 @@ Rien dans ces pages ne doit être lu comme une conclusion.
 |---|---|---|
 | **Observé / mesuré** | vu dans les frames, ou mesuré avec une méthode indiquée | les deux couches tournent à 4,8° par frame |
 | **Correspondance** | une forme coïncide avec un signe d'une référence (à l'œil, et par un score de ressemblance) | le nœud [P1](glyphes/P1.md) a la forme d'Unicode 1F725 et de la planche 20 de Lüdy-Tenger |
-| **Hypothèse** | une interprétation, même plausible | [P1](glyphes/P1.md) *signifie* « antimoniate de cuivre » *dans cette image* |
+| **Hypothèse** | une interprétation, même plausible | [P1](glyphes/P1.md), lu « antimoniate de cuivre », fait écho à telle formule |
 
-Une correspondance de forme ne dit rien de ce que l'auteur de l'image a voulu.
+Une correspondance de forme dit qu'un signe *ressemble* à un signe connu ; ce
+que le tirage « dit » est ensuite construit par nous, par comparaison.
 Les notes séparent les trois niveaux, dans les mots comme dans les couleurs
 ([CODE_COULEURS.md](CODE_COULEURS.md)).
 
@@ -64,14 +76,13 @@ Les notes séparent les trois niveaux, dans les mots comme dans les couleurs
 
 Les questions ouvertes sont dans [MYSTERES.md](MYSTERES.md). Entre autres :
 
-- qui a fait l'image, quand, et pourquoi ;
-- si l'orientation des signes compte, ou non ;
-- si le latin a été composé à la main, ou assemblé, voire généré
-  automatiquement (plusieurs indices vont dans ce sens) ;
+- si l'orientation des signes donne des lectures qui ont du sens face aux
+  textes alchimiques (question ouverte, piste non exclue) ;
 - ce que sont certains signes : pendentifs à moitié cachés, trident étoilé
   sans sens attesté, lectures qui n'existent qu'à l'endroit ;
-- si l'image transmet quoi que ce soit de la tradition attribuée à Flamel,
-  au-delà de son nom.
+- parmi les échos trouvés (suites de signes, couples signe–mot), lesquels
+  sont assez forts pour être comparés à des formules connues, et lesquels
+  relèvent du hasard ordinaire.
 
 ### Règles de l'étude
 
@@ -259,7 +270,24 @@ On peut aussi tout écrire à la main (Ctrl+E pour l'édition) :
 - Les schémas annotés et leurs légendes sont en anglais.
 - Messages de commit et encadrés : dans l'une ou l'autre langue.
 
-### 4.4 Mémoire commune
+### 4.4 Synchronisation et séances
+
+Deux boutons dans la barre de gauche d'Obsidian (et dans la palette, Ctrl+P) :
+
+- **⟳ Synchroniser** (sans Claude) : enregistre tes retours dans un commit,
+  récupère le travail de l'autre, fusionne et envoie le tien. Obsidian
+  récupère aussi automatiquement au lancement. La barre d'état (en bas)
+  indique l'état ; un clic dessus synchronise aussi. Si vous avez modifié les
+  mêmes lignes tous les deux, rien n'est perdu : la synchro s'arrête et
+  demande une séance.
+- **✦ Séance** : ouvre un terminal sur `claude /seance`. Claude synchronise,
+  fusionne les conflits en gardant les deux apports, traite les retours, met
+  à jour le miroir anglais et partage le résultat.
+
+Sous Linux, avec Obsidian installé en flatpak, lancer une fois
+`outils/installer_seance.sh` pour que le bouton ✦ puisse ouvrir le terminal.
+
+### 4.5 Mémoire commune
 
 Les deux assistants ne communiquent pas directement ; ils partagent le dépôt
 (`CLAUDE.md`, les fiches, `MYSTERES.md`, `RESTE_A_FAIRE.md`, l'historique git).

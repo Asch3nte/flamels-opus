@@ -39,7 +39,8 @@ Les questions sans réponse (identité, sens, interprétation) sont dans
 - [ ] **Langue automatique (v1.2 du module, `/seance`, `/traduire`,
       `outils/miroir.py`)** : à tester chez le chercheur anglophone (première
       `/session`, ouverture en anglais, écriture dans le miroir puis report).
-- [ ] **Module v1.5** : à tester — ✓ / ✎ au bout de chaque ligne, boutons de
+- [ ] **Module v1.6** : à tester — boutons ⟳ Synchroniser et ✦ Séance (barre de
+      gauche), récupération au lancement ; — ✓ / ✎ au bout de chaque ligne, boutons de
       fiche dans l'en-tête ; — Ctrl+clic sans reformatage des tableaux,
       boutons ✓ / ✎ de relecture, passages à corriger en orange, texte corrigé
       en vert accepté par ✓.
