@@ -8,7 +8,7 @@ __pycache__/
 *.py[cod]
 
 # Réglage local de chaque chercheur (langue, initiales) / per-researcher local settings
-.langue
+.lang
 # Miroir anglais généré localement par /traduire
 en/
 # Réglages Claude Code propres à chaque poste

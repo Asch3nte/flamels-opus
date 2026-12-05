@@ -2,8 +2,8 @@
   "theme": "obsidian",
   "baseFontSize": 16,
   "enabledCssSnippets": [
-    "etude",
-    "couleurs"
+    "study",
+    "colours"
   ],
   "showRibbon": true
 }

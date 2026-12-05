@@ -1,0 +1,9 @@
+{
+  "id": "flamels-opus",
+  "name": "Flamel's Opus : panneau voisin et langue",
+  "version": "1.6.0",
+  "minAppVersion": "1.0.0",
+  "description": "Ctrl+clic sur un lien : l'ouvre dans le panneau d'à côté. En anglais : ouvre directement la traduction de chaque note (miroir en/).",
+  "author": "Flamel's Opus",
+  "isDesktopOnly": false
+}

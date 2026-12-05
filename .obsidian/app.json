@@ -1,7 +1,7 @@
 {
   "useMarkdownLinks": true,
   "newLinkFormat": "relative",
-  "attachmentFolderPath": "glyphes/img",
+  "attachmentFolderPath": "glyphs/img",
   "alwaysUpdateLinks": true,
   "livePreview": true,
   "readableLineLength": false,

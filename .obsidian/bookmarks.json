@@ -2,12 +2,12 @@
   "items": [
     {
       "type": "file",
-      "path": "ACCUEIL.md",
-      "title": "Accueil"
+      "path": "HOME.md",
+      "title": "Home"
     },
     {
       "type": "file",
-      "path": "LISEZMOI.md",
+      "path": "README.fr.md",
       "title": "Présentation (FR)"
     },
     {
@@ -17,38 +17,38 @@
     },
     {
       "type": "file",
-      "path": "CODE_COULEURS.md",
-      "title": "Code couleur"
+      "path": "COLOUR_CODE.md",
+      "title": "Colour code"
     },
     {
       "type": "file",
       "path": "notes/verification_2026-12-05.md",
-      "title": "À valider : vérification"
+      "title": "To validate: verification"
     },
     {
       "type": "file",
-      "path": "REGISTRE_GLYPHES.md",
-      "title": "Registre"
+      "path": "GLYPH_REGISTRY.md",
+      "title": "Glyph registry"
     },
     {
       "type": "file",
-      "path": "MYSTERES.md",
-      "title": "Mystères"
+      "path": "MYSTERIES.md",
+      "title": "Mysteries"
     },
     {
       "type": "file",
-      "path": "RESTE_A_FAIRE.md",
-      "title": "Reste à faire"
+      "path": "TODO.md",
+      "title": "To do"
     },
     {
       "type": "search",
       "query": "tag:#statut/propose",
-      "title": "Tout ce qui est « proposé »"
+      "title": "Everything proposed"
     },
     {
       "type": "search",
       "query": "\"[!question]\" OR \"[!note]\" OR \"[!correction]\"",
-      "title": "Mes retours"
+      "title": "Feedback"
     }
   ]
 }
