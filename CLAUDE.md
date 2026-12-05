@@ -151,8 +151,8 @@ ce dépôt** : il est leur mémoire commune. Règles, pour chacun d'eux :
    écrire dans le miroir : son Claude reporte ses écrits dans les originaux
    **avant** toute retraduction. On ne commite jamais `en/`. Ne jamais traduire le latin des inscriptions,
    les identifiants, les codes et noms Unicode, les étiquettes.
-7. **Vie privée** : aucune donnée personnelle (nom, courriel…) dans le dépôt
-   ni dans les commits ; on désigne les chercheurs par leurs initiales.
+7. **Vie privée** (dépôt **public**) : aucune donnée personnelle (nom,
+   courriel, chemin de dossier personnel…) dans le dépôt ni dans les commits ; on désigne les chercheurs par leurs initiales.
 
 ## Tenue du suivi (règles absolues, pour tous)
 
@@ -194,7 +194,8 @@ ce dépôt** : il est leur mémoire commune. Règles, pour chacun d'eux :
   d'écrire dans la note que l'utilisateur est en train d'éditer.
 - Liens en Markdown standard (`[N1](glyphes/N1.md)`), pas en `[[wikilinks]]`,
   pour qu'ils s'affichent aussi sur GitHub.
-- Dépôt git, remote privé GitHub `Asch3nte/flamels-opus` : voir « Deux
+- Dépôt git, remote GitHub **public** `Asch3nte/flamels-opus` (rendu public le
+  2026-12-05 : tout ce qui est poussé est lisible par tous) : voir « Deux
   chercheurs, deux Claude » pour le rythme des commits.
 
 ## État présent (mis à jour le 2026-12-05)

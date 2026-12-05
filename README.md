@@ -126,10 +126,15 @@ The open questions are listed in [MYSTERES.md](MYSTERES.md). Among them:
 | `.claude/commands/` | the shared Claude commands (`/seance`, `/traduire`…) |
 | `.obsidian/` | the shared Obsidian setup (theme, colours, bookmarks, plugin) |
 
-The shared notes are written in **French**, the reference language of the
-study. An English-speaking reader never needs to open them: Claude keeps a
-local English translation of every note, and Obsidian opens it instead
-(§4.3). Annotated diagrams are in **English**.
+File and folder names are in English. The **content** of the shared notes
+is written in French, the working language of the study; the annotated
+diagrams are in English.
+
+For an English-speaking reader, Claude translates every note into English, in
+a local folder `en/` that is not shared. The translation is made at the first
+`/session` (§3.4) and kept up to date at each later one; from then on, Obsidian
+opens the English version of any note automatically (§4.3). Until that first
+session, the notes show in French.
 
 ---
 
@@ -137,8 +142,10 @@ local English translation of every note, and Obsidian opens it instead
 
 ### 3.1 Access and copy
 
-1. The repository is **private**. The owner adds you as a collaborator on
-   GitHub (*Settings → Collaborators*); accept the invitation.
+1. The repository is **public**: anyone can read and copy it. To **contribute**
+   (send your feedback with ⟳ Sync or a Claude session), you need write
+   access: the owner adds you as a collaborator on GitHub (*Settings →
+   Collaborators*); accept the invitation.
 2. Install **git**, then copy the repository:
    ```bash
    git clone https://github.com/Asch3nte/flamels-opus.git
@@ -330,4 +337,5 @@ Style = level of confidence. Details: [CODE_COULEURS.md](CODE_COULEURS.md).
 - Nicolas Flamel (attributed), *Le Livre des figures hiéroglyphiques* and the
   *Testament*, on Source Library.
 
-The repository is private. Nobody's personal information belongs in it.
+The repository is public. Nobody's personal information belongs in it:
+researchers are named by their initials only.

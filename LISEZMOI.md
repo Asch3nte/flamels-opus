@@ -133,10 +133,15 @@ Les questions ouvertes sont dans [MYSTERES.md](MYSTERES.md). Entre autres :
 | `.claude/commands/` | les commandes Claude communes (`/seance`, `/traduire`…) |
 | `.obsidian/` | la configuration Obsidian commune (thème, couleurs, signets, module) |
 
-Les notes communes sont en **français**, langue de référence de l'étude. Un
-lecteur anglophone n'a jamais à les ouvrir : Claude tient à jour une traduction
-anglaise locale de chaque note, qu'Obsidian ouvre à la place (§4.3). Les
-schémas annotés sont en **anglais**.
+Les noms de fichiers et de dossiers sont en anglais. Le **contenu** des notes
+communes est en français, langue de travail de l'étude ; les schémas annotés
+sont en anglais.
+
+Pour un lecteur anglophone, Claude traduit chaque note en anglais, dans un
+dossier local `en/` qui n'est pas partagé. La traduction est faite à la
+première `/seance` (§3.4) et tenue à jour aux suivantes ; dès lors, Obsidian
+ouvre automatiquement la version anglaise de chaque note (§4.3). Avant cette
+première séance, les notes s'affichent en français.
 
 ---
 
@@ -144,8 +149,11 @@ schémas annotés sont en **anglais**.
 
 ### 3.1 Accès et copie
 
-1. Le dépôt est **privé**. Son propriétaire t'ajoute comme collaborateur sur
-   GitHub (*Settings → Collaborators*) ; accepte l'invitation.
+1. Le dépôt est **public** : tout le monde peut le lire et le copier. Pour
+   **contribuer** (envoyer ses retours par ⟳ Synchroniser ou une séance
+   Claude), il faut un droit d'écriture : le propriétaire t'ajoute comme
+   collaborateur sur GitHub (*Settings → Collaborators*) ; accepte
+   l'invitation.
 2. Installe **git**, puis copie le dépôt :
    ```bash
    git clone https://github.com/Asch3nte/flamels-opus.git
@@ -345,4 +353,5 @@ sombre). Style = niveau de confiance. Détail : [CODE_COULEURS.md](CODE_COULEURS
 - Nicolas Flamel (attribué), *Le Livre des figures hiéroglyphiques* et le
   *Testament*, sur Source Library.
 
-Le dépôt est privé. Aucune information personnelle n'y a sa place.
+Le dépôt est public. Aucune information personnelle n'y a sa place : les
+chercheurs ne sont désignés que par leurs initiales.
