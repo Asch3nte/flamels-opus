@@ -1,57 +1,99 @@
 # Flamel's Opus
 
-**A collaborative study of an animated alchemical circle (`gnostifr.gif`):
-its glyphs, their orientations and movements, its Latin inscriptions, and the
-alchemical "formulas" they may encode, read against the tradition attributed to
-Nicolas Flamel.**
+**A collaborative study of an animated circle of alchemical signs
+(`flamels-opus.gif`): its glyphs, their orientations and movements, its Latin
+inscriptions, and whether they encode anything, such as alchemical
+"formulas" related to the tradition attributed to Nicolas Flamel.**
 
 *Version française : [LISEZMOI.md](LISEZMOI.md).*
 
-![The circle, frame 00](images/gnostifr_frames/frame_00.png)
+![The circle, frame 00](images/frames/frame_00.png)
 
 ---
 
 ## 1. The project
 
-The image is a 75-frame animated GIF (1024 × 1024, about 4.5 s per loop). It
-looks like a talisman. In fact it is a precise machine: three medallions that
-spiral to the centre, two counter-rotating layers of alchemical signs turning at
-4.8° per frame, satellites spinning on themselves, and eight Latin
-inscriptions.
+The object of study is a 75-frame animated GIF (1024 × 1024, about 4.5 s per
+loop). Its author, date, origin and purpose are **unknown to us**.
 
-The study proceeds in three steps:
+What can be observed in it:
 
-1. **Identity**: identify every sign once and for all, across the whole
-   animation, against two references: the Unicode *Alchemical Symbols* block
-   (1F700–1F77F, drawn in the Symbola font, which the GIF uses) and Fritz
-   Lüdy-Tenger, *Alchemistische und chemische Zeichen* (1928), 128 plates and
-   3,695 signs.
-2. **Configuration**: read each frame as it is. A sign means one thing upright
-   (0°) and sometimes another turned over (180°); its orientation at a given
-   moment is part of the message.
-3. **Interpretation**: look for sequences ("formulas") along the spokes and at
-   the crossings of the two layers, and compare them with the Flamel texts and
-   the antimony tradition (Basil Valentine).
+- three medallions that move towards the centre along spiral paths;
+- two layers of signs turning in opposite directions (measured at 4.8° per
+  frame, see `outils/derotation.py`);
+- small satellites that turn on themselves;
+- eight inscriptions in Latin, which is often ungrammatical, and in which the
+  name *Flamel* appears.
+
+Whether all this forms a deliberate system that carries a meaning, a
+decorative composition that borrows the look of alchemy, or something in
+between, is **precisely what this study tries to find out**. Nothing in these
+pages should be read as a conclusion.
+
+### Approach
+
+1. **Identification**: propose, for each sign, the closest correspondence in
+   two references: the Unicode *Alchemical Symbols* block (1F700–1F77F) and
+   Fritz Lüdy-Tenger, *Alchemistische und chemische Zeichen* (1928; 128 plates,
+   3,695 signs). The GIF's signs look identical to the Unicode characters as
+   drawn by the Symbola font; this suggests, without proving it, that they were
+   typed as characters.
+2. **Configuration** (working hypothesis): *if* a sign's orientation carries
+   meaning, as it does in some alchemical notations, then each frame should be
+   read as it is: a sign upright (0°) and turned over (180°) may not read the
+   same. The orientation convention (up = towards the centre; 0° = as seen at
+   the bottom, position [N4](glyphes/N4.md)) is **our choice**, not something the image states.
+3. **Interpretation**: look for possible sequences ("formulas") along the
+   spokes and where the two layers cross, and compare them with the texts
+   attributed to Flamel and with the antimony tradition (Basil Valentine).
+
+### Three levels of confidence
+
+| Level | What it means | Example |
+|---|---|---|
+| **Observed / measured** | seen in the frames, or measured with a stated method | the two layers turn at 4.8° per frame |
+| **Correspondence** | a form matches a sign in a reference (by eye, and by a similarity score) | node [P1](glyphes/P1.md) has the same form as Unicode 1F725 and Lüdy-Tenger plate 20 |
+| **Hypothesis** | an interpretation, however plausible | [P1](glyphes/P1.md) *means* "copper antimoniate" *in this image* |
+
+A correspondence of form says nothing about what the image's author meant.
+The notes keep the three levels apart, in words and in colour
+([CODE_COULEURS.md](CODE_COULEURS.md)).
+
+### What we do not know
+
+The open questions are listed in [MYSTERES.md](MYSTERES.md). Among them:
+
+- who made the image, when, and why;
+- whether the orientation of the signs matters at all;
+- whether the Latin was composed by hand or assembled or generated
+  automatically (several signs point to the latter);
+- what some signs are: half-hidden pendants, a starred trident with no
+  attested meaning, readings that only exist upright;
+- whether the image transmits anything from the tradition attributed to
+  Flamel, beyond his name.
 
 ### Rules of the study
 
-- **Nothing is invented.** Every reading states its source. *Attested* (found
-  as such in a source) and *hypothesis* (our interpretation) are always kept
-  apart, in words and in colour.
-- **No mystery goes unrecorded.** Whatever is unresolved goes into
-  [MYSTERES.md](MYSTERES.md) (M01, M02…), with what we know, what is missing,
-  and the next lead.
+- **Nothing is invented.** Every reading states its source and its level of
+  confidence. Doubt is written down, not smoothed over.
+- **No question goes unrecorded.** Whatever is unresolved, odd or still to be
+  decided goes into [MYSTERES.md](MYSTERES.md), with what is known, what is
+  missing, and the next lead.
 - **The repository is the shared memory.** Two researchers and two Claude
   assistants work on it; nothing that matters lives anywhere else.
 
 ### Where things stand
 
-- 35 signs identified, each with its own card (`glyphes/`), plus the eight
-  inscriptions (rings [R1](glyphes/R1.md)–[R3](glyphes/R3.md), bands [T1](glyphes/T1.md)–[T2](glyphes/T2.md), medallions A, B, C), transcribed,
-  translated word for word, with their most probable meaning.
-- Frame 00 read in its exact configuration
-  ([notes/frame00_lecture.md](notes/frame00_lecture.md)).
-- A double check of every sign against both references
+- 35 signs and 8 inscriptions have a card. Identifications are **proposed**;
+  only two readings have been validated by the researchers so far (the 0°
+  reading of [N1](glyphes/N1.md), and [P2](glyphes/P2.md) as *Calx*).
+- The inscriptions (rings [R1](glyphes/R1.md)–[R3](glyphes/R3.md), bands
+  [T1](glyphes/T1.md)–[T2](glyphes/T2.md), medallions [A](glyphes/A.md),
+  [B](glyphes/B.md), [C](glyphes/C.md)) are transcribed (checked on several
+  frames), translated word for word, and given a tentative meaning.
+- Frame 00 has a proposed reading in its own configuration
+  ([notes/frame00_lecture.md](notes/frame00_lecture.md)), awaiting validation.
+- Every sign has been checked a second time against both references
   ([notes/verification_2026-12-05.md](notes/verification_2026-12-05.md)).
 - Open questions: [MYSTERES.md](MYSTERES.md). Tasks: [RESTE_A_FAIRE.md](RESTE_A_FAIRE.md).
 
@@ -62,9 +104,9 @@ The study proceeds in three steps:
 | Path | Content |
 |---|---|
 | `ACCUEIL.md` | home page (opened by Obsidian) |
-| `REGISTRE_GLYPHES.md` | **index of the decoding**: one line per sign, a link to its card |
+| `REGISTRE_GLYPHES.md` | **index**: one line per sign (proposed correspondence, status), a link to its card |
 | `glyphes/<id>.md` | **one card per sign**: thumbnails, readings by orientation, frames, feedback |
-| `MYSTERES.md` | every unresolved question |
+| `MYSTERES.md` | every open question, oddity or point still to be decided |
 | `RESTE_A_FAIRE.md` | open tasks (finished ones go to `*.archive.md`) |
 | `CODE_COULEURS.md` | the colour code, for the notes and the diagrams |
 | `notes/` | frame readings, verification, interpretation |
@@ -89,8 +131,8 @@ generated locally on demand (§4.3).
    GitHub (*Settings → Collaborators*); accept the invitation.
 2. Install **git**, then copy the repository:
    ```bash
-   git clone https://github.com/Asch3nte/etude-gnostifr.git
-   cd etude-gnostifr
+   git clone https://github.com/Asch3nte/flamels-opus.git
+   cd flamels-opus
    ```
 3. (Optional) Download the book scans, about 100 images that are kept out of git:
    ```bash
@@ -106,12 +148,12 @@ configuration is already in the repository.
    - Linux: `flatpak install flathub md.obsidian.Obsidian`
    - macOS: `brew install --cask obsidian`, or the installer from obsidian.md
    - Windows: `winget install Obsidian.Obsidian`, or the installer from obsidian.md
-2. **Open the study**: *Open folder as vault* → choose the `etude-gnostifr`
+2. **Open the study**: *Open folder as vault* → choose the `flamels-opus`
    folder. The theme, the colour code, the bookmarks and the home page load by
    themselves.
 3. **Turn on the study plugin** (once): *Settings → Community plugins → Turn on
-   community plugins*, then check that **"Étude : ouvrir dans le panneau
-   voisin"** is enabled. Obsidian blocks third-party plugins until you do this;
+   community plugins*, then check that **"Flamel's Opus : ouvrir dans le
+   panneau voisin"** is enabled. Obsidian blocks third-party plugins until you do this;
    this one is a few lines of code written for the study and stored in
    `.obsidian/plugins/`.
 4. **Check the styles**: *Settings → Appearance → CSS snippets*: `etude` and
@@ -131,71 +173,66 @@ their fonts on Linux, macOS and Windows by themselves (`outils/polices.py`).
 ### 3.4 Claude Code (your assistant)
 
 1. Install Claude Code ([documentation](https://code.claude.com/docs)).
-2. Start it **in the repository folder** (`cd etude-gnostifr` then `claude`).
+2. Start it **in the repository folder** (`cd flamels-opus` then `claude`).
    It reads `CLAUDE.md` automatically: the method, the conventions, the state
-   of the study, and the rules for working as two.
+   of the study, and the rules shared by both assistants.
 3. Type **`/session`** (or `/seance`). The first time, Claude asks for your
    language (`en` or `fr`) and your initials, and stores them in a local file
    `.langue`, which is not shared. It then speaks your language.
 
 ---
 
-## 4. Working together
+## 4. Organisation of the work
 
-### 4.1 Reading in Obsidian
+### 4.1 Navigation in Obsidian
 
-- **Left sidebar, bookmarks**: home page, the note to validate, the registry,
-  the mysteries, the tasks, and two saved searches ("everything proposed",
-  "my feedback").
-- **Plain click** on an identifier ([N1](glyphes/N1.md), [g3](glyphes/g3.md)…) opens its card. **Ctrl+click**
-  (Cmd+click on a Mac) opens it in the neighbouring pane and keeps reusing that
-  pane.
-- **Ctrl+E** switches between reading and editing.
-- **Ctrl + hover** over a link previews it.
-- Click a pill (`#sens/180`…) to list every note that carries it.
+- Bookmarks (left sidebar): home page, presentation, colour code, the note
+  awaiting validation, the registry, the open questions, the tasks, and two
+  saved searches (proposed readings; researchers' feedback).
+- A click on an identifier ([N1](glyphes/N1.md), [g3](glyphes/g3.md)…) opens
+  its card; Ctrl+click (Cmd+click on macOS) opens it in the neighbouring pane,
+  which is then reused.
+- Ctrl+E switches between reading and editing; Ctrl + hover previews a link.
+- A click on a pill (`#sens/180`, `#statut/propose`…) lists the notes that
+  carry it.
 
-### 4.2 Giving feedback
+### 4.2 Feedback conventions
 
-Write directly in the card concerned, then tell your Claude "I've annotated".
+Feedback is written in the card or note concerned.
 
-- **To validate** a reading: replace `#statut/propose` with `#statut/valide`.
-- **To ask or correct**: add a callout under the line concerned, signed with
-  your initials:
+- Validation of a reading: `#statut/propose` becomes `#statut/valide`.
+- Questions, objections, references: a callout under the line concerned,
+  signed with the researcher's initials, in either language:
   ```
   > [!question] (XY) Why is g2 read at 180° here?
   > [!note] (XY) Compare with plate 27, second column.
   ```
-  You may write in English. Claude answers each callout in its author's
-  language.
+- Each assistant answers under the callout, in the language of its author,
+  and records anything unresolved in [MYSTERES.md](MYSTERES.md).
 
-### 4.3 Language
+### 4.3 Languages
 
-- The **shared notes stay in French**, so that there is only one version to
-  maintain.
-- **`/translate`** (or `/traduire`) asks your Claude to build an English mirror
-  of every note in `en/`. It is local, not shared, and refreshed on demand:
-  only the notes that changed are translated again. Read in `en/`, but
-  **write your feedback in the original** (each mirror page links to it).
+- The shared notes are kept in French, so that a single version exists.
+- `/translate` (or `/traduire`) generates a local English mirror of the notes
+  in `en/`, not shared and refreshed on demand. Feedback goes into the
+  originals; each mirror page links to its original.
 - Annotated diagrams and their legends are in English.
-- Commit messages and callouts can be in either language.
+- Commit messages and callouts may be in either language.
 
-### 4.4 Two researchers, two Claudes, one memory
+### 4.4 Shared memory
 
-The two assistants never talk to each other directly. They share **the
-repository**: `CLAUDE.md` (method and rules), `MYSTERES.md`, `RESTE_A_FAIRE.md`,
-the cards, and the git history. Each one:
+The two assistants do not communicate directly; they share the repository
+(`CLAUDE.md`, the cards, `MYSTERES.md`, `RESTE_A_FAIRE.md`, the git history).
+The rules they follow are in `CLAUDE.md`:
 
-- starts every session with `/session`, which pulls the latest version,
-  summarises what the other has done, and collects new feedback;
-- ends every session by updating the tracking files and committing, then
-  pushing;
-- keeps nothing important in its private memory: if it matters, it goes into
-  the repository.
-
-**git in practice**: `git pull --rebase` before working; small, frequent
-commits; `git push` at the end. If both of you edited the same card, keep both
-contributions and never delete the other's callouts. Claude handles this for
-you if you ask.
+- each session opens with `/session` (or `/seance`): latest version pulled,
+  summary of the other side's changes since the last session, new feedback
+  collected;
+- each session closes with the tracking files updated, a commit and a push;
+- decisions and findings are written into the repository, never kept only in
+  an assistant's private memory;
+- when both researchers edited the same note, both contributions are kept and
+  no callout is deleted; disagreements are recorded, not settled unilaterally.
 
 ---
 
@@ -222,7 +259,7 @@ you if you ask.
 ![Colour code](glyphes/img/code_couleurs_en.png)
 
 Hue = which sign (group). Lightness = which way up (0° light, 180° dark).
-Style = how sure we are. Details: [CODE_COULEURS.md](CODE_COULEURS.md).
+Style = level of confidence. Details: [CODE_COULEURS.md](CODE_COULEURS.md).
 
 ---
 

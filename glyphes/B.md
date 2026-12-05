@@ -12,7 +12,7 @@
 - **Groupe** : Médaillons
 - **Mouvement** : Fixe à l'écran
 
-## Lectures selon le sens
+## Correspondances selon le sens
 
 | Sens | Unicode | Livre (Lüdy-Tenger) |
 |---|---|---|
@@ -23,7 +23,7 @@
 
 - **Position** : 188,700 px, 8 h
 - **Rotation à l'écran** : 0° → #sens/0
-- **Lecture dans cette configuration** : Mercure sublimé (arc vers le haut).
+- **Lecture proposée dans cette configuration** : Mercure sublimé (arc vers le haut).
 
 ## Texte de l'anneau du médaillon
 
@@ -33,7 +33,7 @@
 
 **Mot à mot** : Creatio (la création) · mutationem (le changement, la transmutation) · historicos (historiques) · cum spes (avec l'espoir) · extremum doctrinae (le bout de la doctrine) · materias (*doctrinaematerias*, collé : les matières)
 
-**Sens le plus probable** : « **La création opère la transmutation ; l'espoir au bout de la doctrine, ce sont les matières.** » Thème : le **changement**. Cela s'accorde avec le mercure (sublimé), agent de la transformation. C'est une #source/hypothese, mais la cohérence est frappante.
+**Lecture proposée** (#source/hypothese ; c'est nous qui relions les mots) : « *La création opère la transmutation ; l'espoir au bout de la doctrine, ce sont les matières.* » Observation : le mot *mutationem* (changement) figure sur le médaillon dont le signe correspond au mercure sublimé, que la tradition associe à la transformation. Coïncidence ou intention : on ne peut pas trancher (voir M19).
 
 Lu sur les frames 00, 08, 16 et 24 (recoupées). Pour la nature de ce latin
 (assemblé, mots collés), voir [R1](R1.md) et [M16](../MYSTERES.md).

@@ -42,7 +42,7 @@ des gris dérivés des deux pôles.
 
 | Pastille | Écrire | Signification |
 |---|---|---|
-| #statut/valide | `#statut/valide` | confirmé par les chercheurs |
+| #statut/valide | `#statut/valide` | validé par un chercheur (ce qui reste une lecture, pas une preuve) |
 | #statut/propose | `#statut/propose` | lecture proposée, à valider |
 | #statut/incertain | `#statut/incertain` | lecture partielle (glyphe caché…) |
 | #statut/a-etudier | `#statut/a-etudier` | pas encore étudié |

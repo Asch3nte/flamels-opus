@@ -1,7 +1,34 @@
-# Flamel's Opus — étude du cercle alchimique animé `gnostifr.gif`
+# Flamel's Opus — étude du cercle alchimique animé `flamels-opus.gif`
 
-Projet d'**étude**, pas de programme : on décode la symbolique d'un GIF animé
-(glyphes, orientations, mouvements, combinaisons, formules alchimiques possibles).
+Projet d'**étude**, pas de programme : on cherche à savoir si un GIF animé de
+signes alchimiques porte un sens (glyphes, orientations, mouvements,
+combinaisons, formules alchimiques possibles), et lequel. On ne sait pas qui
+l'a fait, ni pourquoi.
+
+## Posture : honnêteté, recul, discernement, prudence
+
+C'est une étude : **on n'est encore sûr de rien**. Toute écriture (fiche,
+note, README, schéma, commit) respecte ces règles :
+
+- **Quatre niveaux, toujours distingués** :
+  1. *observé / mesuré* (dans les frames, avec la méthode) ;
+  2. *correspondance* (une forme coïncide avec un signe d'une référence) ;
+  3. *attesté* (la source donne ce sens à cette forme) ;
+  4. *hypothèse* (notre interprétation, y compris « ce que l'auteur a voulu »).
+  Une correspondance ou une attestation **ne dit rien de l'intention de
+  l'auteur du GIF**.
+- **Vocabulaire** : pas de « c'est », « établi », « confirmé », « en réalité »,
+  « clairement », « frappant », « exact » pour une interprétation. Écrire
+  « correspond à », « a la forme de », « se lit », « on propose »,
+  « peut-être », « à l'œil ». « Validé » est réservé à une validation par un
+  chercheur (`#statut/valide`).
+- **Nos conventions sont des choix**, pas des données de l'image :
+  l'orientation (haut = centre, 0° = position [N4](glyphes/N4.md)), la lecture par rayons, le
+  découpage en couches. Le dire quand on s'en sert.
+- **Montrer ce qui est bancal** : incohérence, signe douteux, mot collé, écart
+  entre deux sources s'écrivent noir sur blanc et entrent dans `MYSTERES.md`.
+- En cas de doute sur une formulation : la plus prudente.
+
 Ce fichier est relu à chaque session : il porte la méthode et l'état présent.
 Il vaut pour **tous les Claude** qui travaillent sur ce dépôt (voir « Deux
 chercheurs, deux Claude »). *English-speaking researcher: this file is in French;
@@ -15,9 +42,9 @@ read it as is and speak to the researcher in the language set in `.langue`.*
 | `CODE_COULEURS.md` | le code couleur (défini dans `outils/palette.py`) |
 | `.claude/commands/` | commandes communes : `/seance` (= `/session`), `/traduire` (= `/translate`) |
 | `images/` | le GIF source, le PDF Unicode alchimie (dans le dépôt) |
-| `images/gnostifr_frames/frame_00..74.png` | les 75 frames (1024×1024, 60 ms, boucle ≈ 4,5 s) |
-| `images/gnostifr_frames/selection_annotation/` | les 10 frames retenues : 00 06 12 18 25 31 37 44 50 62 |
-| `images/gnostifr_frames/annotations/` | images annotées livrées + `couche_horaire_superposition.png` |
+| `images/frames/frame_00..74.png` | les 75 frames (1024×1024, 60 ms, boucle ≈ 4,5 s) |
+| `images/frames/selection_annotation/` | les 10 frames retenues : 00 06 12 18 25 31 37 44 50 62 |
+| `images/frames/annotations/` | images annotées livrées + `couche_horaire_superposition.png` |
 | `ACCUEIL.md` | page d'accueil (ouverte par Obsidian au lancement) |
 | `REGISTRE_GLYPHES.md` | **index du décodage** : résumé + lien vers chaque fiche |
 | `glyphes/<id>.md` | **une fiche par glyphe**, qui fait foi : vignettes (frame 00, 0°, 180°), lectures, frames, retours |
@@ -39,8 +66,9 @@ read it as is and speak to the researcher in the language set in `.langue`.*
     `https://images.sourcelibrary.org/pages/69c866786c6f3cc53c85640c/00NN.jpg`
     (copies locales dans `sources/lydy-tenger-scans/`).
   - Index des formes : scan 0032. Règles d'orientation : p. 44 (scan 48).
-- **Police** : les glyphes du GIF sont des caractères Unicode dessinés en
-  **Symbola**. Comparer à Symbola (`outils/compare_symbola.py`), pas seulement
+- **Police** : les glyphes du GIF ont l'air identiques aux caractères Unicode
+  dessinés en **Symbola** (correspondance à l'œil et par score ; non prouvé
+  qu'ils aient été saisis ainsi). Comparer à Symbola (`outils/compare_symbola.py`), pas seulement
   aux dessins du tableau Unicode, qui diffèrent parfois.
 - Unicode ne donne pas toujours de sens : la proposition L2/09-037R2 (2009)
   liste certains noms sans annotation (ex. 1F751/1F752 TRIDENT).
@@ -49,13 +77,15 @@ read it as is and speak to the researcher in the language set in `.langue`.*
 
 ## Conventions (fixées avec l'utilisateur)
 
-- **Étiquettes** : A B C médaillons ; A1 B1 C1 (B2) satellites ; R1–R3 grands
-  cercles de texte : R1 sur P1 (12 h), R2 sur P2 (8 h), R3 sur P3 (4 h) ; T1 bande de texte extérieure (fixe), T2
-  bande intérieure (horaire) ; N1–N6 nœuds du disque (sens horaire depuis le haut) ;
-  P1–P3 nœuds gris ; Z centre ; D disque ; g1–g6 glyphes volants ;
-  h1–h12 pendentifs à moitié cachés.
-- **Orientation** : le « haut » d'un glyphe = vers le centre de l'image.
-  0° = le glyphe tel qu'il est en position N4 (en bas) ; 180° = retourné.
+- **Étiquettes** : A B C médaillons ; [A1](glyphes/A1.md) [B1](glyphes/B1.md) [C1](glyphes/C1.md) ([B2](glyphes/B2.md)) satellites ; [R1](glyphes/R1.md)–[R3](glyphes/R3.md) grands
+  cercles de texte : [R1](glyphes/R1.md) sur [P1](glyphes/P1.md) (12 h), [R2](glyphes/R2.md) sur [P2](glyphes/P2.md) (8 h), [R3](glyphes/R3.md) sur [P3](glyphes/P3.md) (4 h) ; [T1](glyphes/T1.md) bande de texte extérieure (fixe), [T2](glyphes/T2.md)
+  bande intérieure (horaire) ; [N1](glyphes/N1.md)–[N6](glyphes/N6.md) nœuds du disque (sens horaire depuis le haut) ;
+  [P1](glyphes/P1.md)–[P3](glyphes/P3.md) nœuds gris ; Z centre ; D disque ; [g1](glyphes/g1.md)–[g6](glyphes/g6.md) glyphes volants ;
+  [h1](glyphes/h1.md)–[h12](glyphes/h12.md) pendentifs à moitié cachés.
+- **Orientation** (convention de travail, choisie par nous ; que
+  l'orientation porte un sens est une hypothèse, voir M22) : le « haut » d'un
+  glyphe = vers le centre de l'image.
+  0° = le glyphe tel qu'il est en position [N4](glyphes/N4.md) (en bas) ; 180° = retourné.
   On note la lecture à 180° **seulement si** elle diffère.
 - Un signe qui ne change jamais d'orientation garde sa lecture telle quelle.
 - Les annotations (schémas) sont en **anglais** (légende : U, Book, Motion).
@@ -136,7 +166,7 @@ ce dépôt** : il est leur mémoire commune. Règles, pour chacun d'eux :
   d'écrire dans la note que l'utilisateur est en train d'éditer.
 - Liens en Markdown standard (`[N1](glyphes/N1.md)`), pas en `[[wikilinks]]`,
   pour qu'ils s'affichent aussi sur GitHub.
-- Dépôt git, remote privé GitHub `Asch3nte/etude-gnostifr` : voir « Deux
+- Dépôt git, remote privé GitHub `Asch3nte/flamels-opus` : voir « Deux
   chercheurs, deux Claude » pour le rythme des commits.
 
 ## État présent (mis à jour le 2026-12-05)
@@ -146,14 +176,17 @@ ce dépôt** : il est leur mémoire commune. Règles, pour chacun d'eux :
   exacte (`notes/frame00_lecture.md`) : **en attente de validation**.
 - Un second chercheur a fourni des notes (frame 1) : elles sont dans
   `sources/second-chercheur_*.md`, et chaque lecture leur est comparée.
-- Textes latins transcrits et traduits (A, B, C, R1–R3, T1–T2) : en attente de validation.
+- Textes latins transcrits et traduits (A, B, C, [R1](glyphes/R1.md)–[R3](glyphes/R3.md), [T1](glyphes/T1.md)–[T2](glyphes/T2.md)) : en attente de validation.
 - Code couleur unique en place (notes + schéma de la frame 00) ; projet ouvert à un
   chercheur anglophone (README, `/seance`, `/traduire`).
 - Méthode par frame : identifier le glyphe sur toute l'animation, puis le lire
   dans l'orientation exacte de la frame (=0°, =180°, ou intermédiaire avec les
   deux lectures).
-- Mouvement établi : deux couches contre-rotatives à 4,8°/frame (N + P
+- Mouvement mesuré (`outils/rate.py`, `outils/derotation.py`) : deux couches contre-rotatives à 4,8°/frame (N + P
   antihoraire ; g + h + bande de texte intérieure horaire, 360°/boucle), médaillons fixes à l'écran,
   satellites qui tournent sur eux-mêmes, Z et D fixes.
-- Fil conducteur repéré : alternance **cuivre ↔ antimoine** selon le sens
-  (N1, N5/N6, P3/g2, h8). À exploiter dans la lecture globale.
+- Piste (hypothèse) : plusieurs signes passeraient du cuivre à l'antimoine en
+  se retournant ([N1](glyphes/N1.md), [N5](glyphes/N5.md)/N6, [P3](glyphes/P3.md)/g2, [h8](glyphes/h8.md)), si l'on admet la convention
+  d'orientation. À éprouver, pas à présupposer.
+- Provenance du GIF inconnue (M21) ; nom de fichier d'origine : `gnostifr.gif`
+  (renommé `flamels-opus.gif` le 2026-12-05, avec le projet).

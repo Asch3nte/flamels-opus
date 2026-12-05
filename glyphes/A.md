@@ -12,7 +12,7 @@
 - **Groupe** : Médaillons
 - **Mouvement** : Fixe à l'écran (le médaillon voyage en spirale, le glyphe reste droit)
 
-## Lectures selon le sens
+## Correspondances selon le sens
 
 | Sens | Unicode | Livre (Lüdy-Tenger) |
 |---|---|---|
@@ -23,7 +23,7 @@
 
 - **Position** : 512,140 px, 12 h
 - **Rotation à l'écran** : 0° → #sens/0
-- **Lecture dans cette configuration** : Argent.
+- **Lecture proposée dans cette configuration** : Argent.
 
 ## Texte de l'anneau du médaillon
 
@@ -33,7 +33,7 @@
 
 **Mot à mot** : cum (avec / lorsque) · spes (l'espoir) · extremum (l'extrême, le dernier) · doctrinae (de l'enseignement) · saecula mundi (les siècles du monde) · est historicos (*esthistoricos*, collé : est… historiques)
 
-**Sens le plus probable** : « **L'espoir est au bout de la doctrine ; les siècles du monde en font l'histoire.** » Thème : la **doctrine** et le **temps**. Cela s'accorde avec l'argent, Lune, première étape (la projection au blanc).
+**Lecture proposée** (#source/hypothese ; c'est nous qui relions les mots) : « *L'espoir est au bout de la doctrine ; les siècles du monde en font l'histoire.* » Thème possible : la doctrine et le temps. On pourrait le rapprocher de l'argent (Lune), associé chez certains auteurs à la première étape de l'Œuvre ; ce rapprochement est de nous, sans indice dans l'image.
 
 Lu sur les frames 00, 08, 16 et 24 (recoupées). Pour la nature de ce latin
 (assemblé, mots collés), voir [R1](R1.md) et [M16](../MYSTERES.md).

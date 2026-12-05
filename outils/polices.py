@@ -2,7 +2,7 @@
 Windows), sinon via fc-match. Et donne la racine du dépôt."""
 import os, subprocess, glob
 RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-FRAMES = os.path.join(RACINE, 'images', 'gnostifr_frames')
+FRAMES = os.path.join(RACINE, 'images', 'frames')
 _CANDIDATS = {
     'sans-bold': ['LiberationSans-Bold.ttf', 'DejaVuSans-Bold.ttf', 'Arial Bold.ttf', 'arialbd.ttf'],
     'sans': ['LiberationSans-Regular.ttf', 'DejaVuSans.ttf', 'Arial.ttf', 'arial.ttf'],

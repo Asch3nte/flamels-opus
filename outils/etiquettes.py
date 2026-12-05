@@ -70,7 +70,7 @@ def traite(path):
             if nom == 'notes/frame00_lecture.md' and section.startswith('## Tableau') and len(c) > 5 and sens(c[4]):
                 c[4] = f' {sens(c[4])} '
             # Lectures selon le sens : 0° / 180°
-            if 'Lectures selon le sens' in section and len(c) > 3:
+            if ('Lectures selon le sens' in section or 'Correspondances selon le sens' in section) and len(c) > 3:
                 if c[1].strip() == '0°': c[1] = ' #sens/0 '
                 if c[1].strip() == '180°': c[1] = ' #sens/180 '
                 if c[1].strip() == '#sens/180' and c[2].strip().startswith('identique') and '#sens/sym' not in c[2]:

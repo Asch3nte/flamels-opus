@@ -75,56 +75,73 @@
 .markdown-rendered a.tag[href="#sens/0"] { font-size: 0 !important; padding: 0 !important; background: none !important; border: none !important; text-decoration: none !important; }
 .markdown-rendered a.tag[href="#sens/0"]::after { content: "▲ 0°"; font-size: .8rem; font-weight: 700; padding: 1px 8px; border-radius: 10px; display: inline-block; white-space: nowrap; line-height: 1.5; background: rgb(242,242,242); color: rgb(17,17,17); border: 1px solid rgb(120,120,120); }
 html[lang="fr"] .markdown-rendered a.tag[href="#sens/0"]::after { content: "▲ 0°"; }
+.cm-hashtag.cm-tag-sens0 { background: rgb(242,242,242) !important; color: rgb(17,17,17) !important; }
 .markdown-rendered a.tag[href="#sens/proche0"] { font-size: 0 !important; padding: 0 !important; background: none !important; border: none !important; text-decoration: none !important; }
 .markdown-rendered a.tag[href="#sens/proche0"]::after { content: "▲ ≈0°"; font-size: .8rem; font-weight: 700; padding: 1px 8px; border-radius: 10px; display: inline-block; white-space: nowrap; line-height: 1.5; background: rgb(190,190,190); color: rgb(17,17,17); border: 1px solid rgb(120,120,120); }
 html[lang="fr"] .markdown-rendered a.tag[href="#sens/proche0"]::after { content: "▲ ≈0°"; }
+.cm-hashtag.cm-tag-sensproche0 { background: rgb(190,190,190) !important; color: rgb(17,17,17) !important; }
 .markdown-rendered a.tag[href="#sens/inter"] { font-size: 0 !important; padding: 0 !important; background: none !important; border: none !important; text-decoration: none !important; }
 .markdown-rendered a.tag[href="#sens/inter"]::after { content: "◆ between"; font-size: .8rem; font-weight: 700; padding: 1px 8px; border-radius: 10px; display: inline-block; white-space: nowrap; line-height: 1.5; background: rgb(128,128,128); color: rgb(255,255,255); border: 1px solid rgb(120,120,120); }
 html[lang="fr"] .markdown-rendered a.tag[href="#sens/inter"]::after { content: "◆ inter."; }
+.cm-hashtag.cm-tag-sensinter { background: rgb(128,128,128) !important; color: rgb(255,255,255) !important; }
 .markdown-rendered a.tag[href="#sens/cote"] { font-size: 0 !important; padding: 0 !important; background: none !important; border: none !important; text-decoration: none !important; }
 .markdown-rendered a.tag[href="#sens/cote"]::after { content: "◀▶ 90°"; font-size: .8rem; font-weight: 700; padding: 1px 8px; border-radius: 10px; display: inline-block; white-space: nowrap; line-height: 1.5; background: linear-gradient(90deg, #f2f2f2 0 50%, #0c0c0c 50% 100%); color: #fff; border: 1px solid #888; text-shadow: 0 0 2px #000, 0 0 2px #000; }
 html[lang="fr"] .markdown-rendered a.tag[href="#sens/cote"]::after { content: "◀▶ 90°"; }
+.cm-hashtag.cm-tag-senscote { background: linear-gradient(90deg, #f2f2f2 0 50%, #0c0c0c 50% 100%) !important; color: #fff !important; text-shadow: 0 0 2px #000, 0 0 2px #000; }
 .markdown-rendered a.tag[href="#sens/proche180"] { font-size: 0 !important; padding: 0 !important; background: none !important; border: none !important; text-decoration: none !important; }
 .markdown-rendered a.tag[href="#sens/proche180"]::after { content: "▼ ≈180°"; font-size: .8rem; font-weight: 700; padding: 1px 8px; border-radius: 10px; display: inline-block; white-space: nowrap; line-height: 1.5; background: rgb(70,70,70); color: rgb(255,255,255); border: 1px solid rgb(120,120,120); }
 html[lang="fr"] .markdown-rendered a.tag[href="#sens/proche180"]::after { content: "▼ ≈180°"; }
+.cm-hashtag.cm-tag-sensproche180 { background: rgb(70,70,70) !important; color: rgb(255,255,255) !important; }
 .markdown-rendered a.tag[href="#sens/180"] { font-size: 0 !important; padding: 0 !important; background: none !important; border: none !important; text-decoration: none !important; }
 .markdown-rendered a.tag[href="#sens/180"]::after { content: "▼ 180°"; font-size: .8rem; font-weight: 700; padding: 1px 8px; border-radius: 10px; display: inline-block; white-space: nowrap; line-height: 1.5; background: rgb(12,12,12); color: rgb(255,255,255); border: 1px solid rgb(120,120,120); }
 html[lang="fr"] .markdown-rendered a.tag[href="#sens/180"]::after { content: "▼ 180°"; }
+.cm-hashtag.cm-tag-sens180 { background: rgb(12,12,12) !important; color: rgb(255,255,255) !important; }
 .markdown-rendered a.tag[href="#sens/sym"] { font-size: 0 !important; padding: 0 !important; background: none !important; border: none !important; text-decoration: none !important; }
 .markdown-rendered a.tag[href="#sens/sym"]::after { content: "◇ sym."; font-size: .8rem; font-weight: 700; padding: 1px 8px; border-radius: 10px; display: inline-block; white-space: nowrap; line-height: 1.5; background: transparent; color: var(--text-normal); border: 1px dashed var(--text-muted); }
 html[lang="fr"] .markdown-rendered a.tag[href="#sens/sym"]::after { content: "◇ sym."; }
+.cm-hashtag.cm-tag-senssym { background: transparent !important; color: var(--text-normal) !important; }
 /* 3. Statut et fiabilité / status and reliability : style */
 .markdown-rendered a.tag[href="#statut/valide"] { font-size: 0 !important; padding: 0 !important; background: none !important; border: none !important; text-decoration: none !important; }
 .markdown-rendered a.tag[href="#statut/valide"]::after { content: "✓ validated"; font-size: .8rem; font-weight: 700; padding: 1px 8px; border-radius: 10px; display: inline-block; white-space: nowrap; line-height: 1.5; background: rgb(46,160,67); color: #fff; border: 1px solid rgb(46,160,67); }
 html[lang="fr"] .markdown-rendered a.tag[href="#statut/valide"]::after { content: "✓ validé"; }
+.cm-hashtag.cm-tag-statutvalide { background: rgb(46,160,67) !important; color: #fff !important; }
 .markdown-rendered a.tag[href="#statut/propose"] { font-size: 0 !important; padding: 0 !important; background: none !important; border: none !important; text-decoration: none !important; }
 .markdown-rendered a.tag[href="#statut/propose"]::after { content: "? proposed"; font-size: .8rem; font-weight: 700; padding: 1px 8px; border-radius: 10px; display: inline-block; white-space: nowrap; line-height: 1.5; background: rgba(230,170,40,0.15); color: rgb(230,170,40); border: 1.5px solid rgb(230,170,40); }
 html[lang="fr"] .markdown-rendered a.tag[href="#statut/propose"]::after { content: "? proposé"; }
+.cm-hashtag.cm-tag-statutpropose { background: rgba(230,170,40,0.15) !important; color: rgb(230,170,40) !important; }
 .markdown-rendered a.tag[href="#statut/incertain"] { font-size: 0 !important; padding: 0 !important; background: none !important; border: none !important; text-decoration: none !important; }
 .markdown-rendered a.tag[href="#statut/incertain"]::after { content: "≈ uncertain"; font-size: .8rem; font-weight: 700; padding: 1px 8px; border-radius: 10px; display: inline-block; white-space: nowrap; line-height: 1.5; background: rgba(150,150,150,0.15); color: rgb(150,150,150); border: 1.5px dotted rgb(150,150,150); }
 html[lang="fr"] .markdown-rendered a.tag[href="#statut/incertain"]::after { content: "≈ incertain"; }
+.cm-hashtag.cm-tag-statutincertain { background: rgba(150,150,150,0.15) !important; color: rgb(150,150,150) !important; }
 .markdown-rendered a.tag[href="#statut/a-etudier"] { font-size: 0 !important; padding: 0 !important; background: none !important; border: none !important; text-decoration: none !important; }
 .markdown-rendered a.tag[href="#statut/a-etudier"]::after { content: "… to study"; font-size: .8rem; font-weight: 700; padding: 1px 8px; border-radius: 10px; display: inline-block; white-space: nowrap; line-height: 1.5; background: rgba(150,150,150,0.15); color: rgb(150,150,150); border: 1.5px dashed rgb(150,150,150); }
 html[lang="fr"] .markdown-rendered a.tag[href="#statut/a-etudier"]::after { content: "… à étudier"; }
+.cm-hashtag.cm-tag-statuta-etudier { background: rgba(150,150,150,0.15) !important; color: rgb(150,150,150) !important; }
 .markdown-rendered a.tag[href="#source/atteste"] { font-size: 0 !important; padding: 0 !important; background: none !important; border: none !important; text-decoration: none !important; }
 .markdown-rendered a.tag[href="#source/atteste"]::after { content: "📖 attested"; font-size: .8rem; font-weight: 700; padding: 1px 8px; border-radius: 10px; display: inline-block; white-space: nowrap; line-height: 1.5; background: rgb(80,170,255); color: #fff; border: 1px solid rgb(80,170,255); }
 html[lang="fr"] .markdown-rendered a.tag[href="#source/atteste"]::after { content: "📖 attesté"; }
+.cm-hashtag.cm-tag-sourceatteste { background: rgb(80,170,255) !important; color: #fff !important; }
 .markdown-rendered a.tag[href="#source/hypothese"] { font-size: 0 !important; padding: 0 !important; background: none !important; border: none !important; text-decoration: none !important; }
 .markdown-rendered a.tag[href="#source/hypothese"]::after { content: "✧ hypothesis"; font-size: .8rem; font-weight: 700; padding: 1px 8px; border-radius: 10px; display: inline-block; white-space: nowrap; line-height: 1.5; background: rgba(180,130,255,0.15); color: rgb(180,130,255); border: 1.5px dashed rgb(180,130,255); }
 html[lang="fr"] .markdown-rendered a.tag[href="#source/hypothese"]::after { content: "✧ hypothèse"; }
+.cm-hashtag.cm-tag-sourcehypothese { background: rgba(180,130,255,0.15) !important; color: rgb(180,130,255) !important; }
 /* 4. Mouvement / motion */
 .markdown-rendered a.tag[href="#mvt/fixe"] { font-size: 0 !important; padding: 0 !important; background: none !important; border: none !important; text-decoration: none !important; }
 .markdown-rendered a.tag[href="#mvt/fixe"]::after { content: "■ fixed"; font-size: .8rem; font-weight: 700; padding: 1px 8px; border-radius: 10px; display: inline-block; white-space: nowrap; line-height: 1.5; background: var(--background-modifier-hover); color: var(--text-normal); border: 1px solid var(--background-modifier-border); }
 html[lang="fr"] .markdown-rendered a.tag[href="#mvt/fixe"]::after { content: "■ fixe"; }
+.cm-hashtag.cm-tag-mvtfixe { background: var(--background-modifier-hover) !important; color: var(--text-normal) !important; }
 .markdown-rendered a.tag[href="#mvt/ccw"] { font-size: 0 !important; padding: 0 !important; background: none !important; border: none !important; text-decoration: none !important; }
 .markdown-rendered a.tag[href="#mvt/ccw"]::after { content: "↺ CCW"; font-size: .8rem; font-weight: 700; padding: 1px 8px; border-radius: 10px; display: inline-block; white-space: nowrap; line-height: 1.5; background: var(--background-modifier-hover); color: var(--text-normal); border: 1px solid var(--background-modifier-border); }
 html[lang="fr"] .markdown-rendered a.tag[href="#mvt/ccw"]::after { content: "↺ CCW"; }
+.cm-hashtag.cm-tag-mvtccw { background: var(--background-modifier-hover) !important; color: var(--text-normal) !important; }
 .markdown-rendered a.tag[href="#mvt/cw"] { font-size: 0 !important; padding: 0 !important; background: none !important; border: none !important; text-decoration: none !important; }
 .markdown-rendered a.tag[href="#mvt/cw"]::after { content: "↻ CW"; font-size: .8rem; font-weight: 700; padding: 1px 8px; border-radius: 10px; display: inline-block; white-space: nowrap; line-height: 1.5; background: var(--background-modifier-hover); color: var(--text-normal); border: 1px solid var(--background-modifier-border); }
 html[lang="fr"] .markdown-rendered a.tag[href="#mvt/cw"]::after { content: "↻ CW"; }
+.cm-hashtag.cm-tag-mvtcw { background: var(--background-modifier-hover) !important; color: var(--text-normal) !important; }
 .markdown-rendered a.tag[href="#mvt/spin"] { font-size: 0 !important; padding: 0 !important; background: none !important; border: none !important; text-decoration: none !important; }
 .markdown-rendered a.tag[href="#mvt/spin"]::after { content: "⟳ spins"; font-size: .8rem; font-weight: 700; padding: 1px 8px; border-radius: 10px; display: inline-block; white-space: nowrap; line-height: 1.5; background: var(--background-modifier-hover); color: var(--text-normal); border: 1px solid var(--background-modifier-border); }
 html[lang="fr"] .markdown-rendered a.tag[href="#mvt/spin"]::after { content: "⟳ tourne"; }
+.cm-hashtag.cm-tag-mvtspin { background: var(--background-modifier-hover) !important; color: var(--text-normal) !important; }
 /* Encadrés / callouts */
 .callout[data-callout="hypothese"] { --callout-color: 180,130,255; --callout-icon: lucide-sparkles; border: 1px dashed rgb(var(--callout-color)); }
 .callout[data-callout="atteste"] { --callout-color: 80,170,255; --callout-icon: lucide-book-open-check; }

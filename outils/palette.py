@@ -19,7 +19,7 @@ Usage : python3 outils/palette.py
   -> .obsidian/snippets/couleurs.css, glyphes/img/code_couleurs.png (FR)
      et glyphes/img/code_couleurs_en.png (EN)
 """
-import os, sys
+import os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 L = lambda fr, en: {'fr': fr, 'en': en}
@@ -101,9 +101,14 @@ def css():
 
     def tag(t, lib, fond, texte, bord, extra=''):
         s = f'.markdown-rendered a.tag[href="#{t}"]'
+        # éditeur (aperçu en direct) : Obsidian donne la classe cm-tag-<étiquette
+        # sans caractères spéciaux> ; on colore sans masquer le texte, qui reste
+        # modifiable.
+        cm = '.cm-hashtag.cm-tag-' + re.sub(r'[^_a-zA-Z0-9\-]', '', t)
         return (f'{s} {{ {base} }}\n'
                 f'{s}::after {{ content: "{lib["en"]}"; {pill} background: {fond}; color: {texte}; border: {bord}; {extra}}}\n'
-                f'html[lang="fr"] {s}::after {{ content: "{lib["fr"]}"; }}')
+                f'html[lang="fr"] {s}::after {{ content: "{lib["fr"]}"; }}\n'
+                f'{cm} {{ background: {fond} !important; color: {texte} !important; {extra}}}')
     out.append("/* 2. Sens / orientation : luminosité */")
     for k, (lib, f, t, _) in SENS.items():
         if k == 'cote':

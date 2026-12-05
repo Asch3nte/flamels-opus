@@ -6,5 +6,6 @@
   "livePreview": true,
   "readableLineLength": false,
   "showLineNumber": false,
-  "promptDelete": true
+  "promptDelete": true,
+  "defaultViewMode": "preview"
 }

@@ -1,4 +1,4 @@
-# Reste à faire — étude gnostifr
+# Reste à faire — Flamel's Opus
 
 Mis à jour le 2026-12-05. Ne porte que l'ouvert ; le validé part dans
 `RESTE_A_FAIRE.archive.md`.
@@ -10,7 +10,7 @@ Les questions sans réponse (identité, sens, interprétation) sont dans
 
 - [ ] Frame 00 v2 (`annotations/annot_frame_00_EN.png`) : lectures 0°/180°,
       [g1](glyphes/g1.md)–[g6](glyphes/g6.md) réidentifiés, [P1](glyphes/P1.md) corrigé (1F725), pendentifs [h1](glyphes/h1.md)–[h12](glyphes/h12.md).
-- [ ] Lecture de la frame 00 dans sa configuration exacte
+- [ ] Lecture proposée de la frame 00 dans sa configuration propre
       (`notes/frame00_lecture.md`) : sens de chaque glyphe, rayons alignés,
       comparaison avec le second chercheur.
 
@@ -25,12 +25,28 @@ Les questions sans réponse (identité, sens, interprétation) sont dans
 
 ## À faire
 
-- [ ] Même exercice (lecture en configuration exacte) pour les autres frames,
+- [ ] **Passe de prudence (2026-12-05)** : README, LISEZMOI, CLAUDE.md
+      (section « Posture »), fiches, notes et MYSTERES (M21–M23) reformulés
+      pour séparer observé / correspondance / attesté / hypothèse. **À relire
+      par les chercheurs** ; signaler toute affirmation encore trop assurée.
+- [ ] **Cohérence des pastilles de sens** : certaines fiches et la lecture de
+      la frame 00 classent différemment le même angle (ex. [h2](glyphes/h2.md)
+      à 150° : « inter » dans la frame 00, « proche180 » dans la fiche ; aussi
+      [h3](glyphes/h3.md), [h5](glyphes/h5.md), [h6](glyphes/h6.md),
+      [h9](glyphes/h9.md), [h11](glyphes/h11.md), [N2](glyphes/N2.md),
+      [N3](glyphes/N3.md)). Fixer une règle chiffrée (ex. ±15° = 0°/180°,
+      ±60° = proche) et calculer les pastilles depuis l'angle.
+- [ ] **Renommer le dossier local** `~/projets/etude-gnostifr` →
+      `~/projets/flamels-opus` (Obsidian fermé), puis rouvrir le coffre.
+- [ ] **Module Ctrl+clic v1.1** : à tester (plus de reformatage des tableaux ;
+      notes ouvertes en mode lecture par défaut).
+
+- [ ] Même exercice (lecture proposée dans la configuration propre de chaque frame) pour les autres frames,
       puis annoter les 9 autres frames retenues (06 12 18 25 31 37 44 50 62), en
       suivant chaque élément d'une frame à l'autre.
 - [ ] Valider la double vérification du 2026-12-05
       (`notes/verification_2026-12-05.md`) : [N2](glyphes/N2.md) corrigé en Gomme (1F749) ;
-      planches exactes ajoutées ; [C1](glyphes/C1.md) = 1F752 sans sens attesté (hypothèse
+      planches correspondantes ajoutées ; [C1](glyphes/C1.md) = 1F752 sans sens attesté (hypothèse
       crocus martis + sel ammoniac).
 - [ ] Restent sans entrée après vérification : [N4](glyphes/N4.md) à 180° ; [C1](glyphes/C1.md) comme signe
       unique. Piste : Schneider, *Lexikon alchemistisch-pharmazeutischer

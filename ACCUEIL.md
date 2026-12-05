@@ -1,13 +1,13 @@
-# Flamel's Opus — le cercle alchimique `gnostifr.gif`
+# Flamel's Opus — le cercle alchimique `flamels-opus.gif`
 
 *Présentation et installation : [LISEZMOI](LISEZMOI.md) · English: [README](README.md)*
 
-![](images/gnostifr.gif)
+![](images/flamels-opus.gif)
 
 ## Où aller
 
 - **[Registre des glyphes](REGISTRE_GLYPHES.md)** : le décodage, avec un lien vers chaque fiche.
-- **[Lecture de la frame 00](notes/frame00_lecture.md)** : chaque glyphe dans son orientation exacte, les rayons alignés, la comparaison avec le second chercheur.
+- **[Lecture de la frame 00](notes/frame00_lecture.md)** : lecture proposée de chaque glyphe dans son orientation à cette frame, les rayons alignés, la comparaison avec le second chercheur.
 - **Textes latins** : [T1](glyphes/T1.md) · [T2](glyphes/T2.md) · [R1](glyphes/R1.md) · [R2](glyphes/R2.md) · [R3](glyphes/R3.md) · médaillons [A](glyphes/A.md) [B](glyphes/B.md) [C](glyphes/C.md)
 - **[Mystères](MYSTERES.md)** : tout ce qui n'est pas résolu ([C1](glyphes/C1.md), signes retournés, pendentifs…).
 - **[Double vérification du 2026-12-05](notes/verification_2026-12-05.md)** : à relire et valider.
@@ -18,9 +18,9 @@
 
 ## Images
 
-- [Frame 00 annotée](images/gnostifr_frames/annotations/annot_frame_00_EN.png)
-- [Couche horaire superposée](images/gnostifr_frames/annotations/couche_horaire_superposition.png) (g, h, texte intérieur)
-- [Couche antihoraire superposée](images/gnostifr_frames/annotations/couche_antihoraire_superposition.png) (N, P)
+- [Frame 00 annotée](images/frames/annotations/annot_frame_00_EN.png)
+- [Couche horaire superposée](images/frames/annotations/couche_horaire_superposition.png) (g, h, texte intérieur)
+- [Couche antihoraire superposée](images/frames/annotations/couche_antihoraire_superposition.png) (N, P)
 
 ## Comment me faire un retour
 

@@ -11,7 +11,7 @@ Le détail de la vérification est dans
 ## Identité des signes
 
 ### M01 — C1 : sens du trident étoilé
-- **Ce qu'on sait** : la forme est exactement 1F752 STARRED TRIDENT. La
+- **Ce qu'on sait** : la forme est identique, à l'œil, à 1F752 STARRED TRIDENT. La
   proposition Unicode (L2/09-037R2, 2009) le liste **sans aucun sens**. Le livre
   ne l'a pas en un seul signe. Ses parties sont attestées : Є traversé d'un trait
   = Crocus martis (Pl. 32 ; Worlidge 1671), ✳ = Sal ammoniacum (Pl. 49).
@@ -164,10 +164,39 @@ nom ? Il pourrait renvoyer à Eric John Holmyard, historien de l'alchimie, mais
 - [R1](glyphes/R1.md), au sommet, est le seul cercle qui nomme Flamel avec
   *Creatio* ; [R3](glyphes/R3.md) porte *Finis*.
 
-Ces accords sont-ils voulus, ou est-ce une coïncidence ?
+Ces accords sont-ils voulus, ou est-ce une coïncidence ? Avec des textes
+qui répètent les mêmes fragments, des « accords » apparents peuvent naître
+du hasard : il faudrait estimer combien on en trouverait par chance.
 
 ### M20 — Où commence chaque texte, et à quelle vitesse tourne-t-il ?
 Les textes forment des boucles sans marque de début. Un petit signe ▾ précède
 *cum* sur l'anneau de [A](glyphes/A.md) en frame 00 : est-ce une marque de
 début ? Le texte des grands cercles et celui des médaillons tournent sur
 eux-mêmes ; leur vitesse n'est pas mesurée.
+
+## Cadre de l'étude
+
+### M21 — Provenance du GIF
+- **Ce qu'on sait** : le fichier d'origine s'appelait `gnostifr.gif` (renommé
+  `flamels-opus.gif` le 2026-12-05 avec le projet ; nom qui laisse penser à
+  une origine francophone, sans plus). 75 frames, 1024 × 1024, 60 ms.
+- **Ce qu'on ne sait pas** : qui l'a fait, quand, avec quel outil, dans quel
+  but (œuvre, décor, jeu, énigme, génération automatique).
+- **Pistes** : recherche d'image inversée ; métadonnées du fichier ; demander
+  à la personne qui l'a transmis.
+
+### M22 — L'orientation des signes porte-t-elle un sens ?
+Toute la lecture « 0° / 180° » repose sur deux choix **à nous** : le haut d'un
+signe est tourné vers le centre, et 0° = la forme vue en [N4](glyphes/N4.md). Certaines
+notations alchimiques donnent bien un autre sens à un signe retourné
+(Lüdy-Tenger, p. 44), mais rien ne prouve que l'auteur du GIF l'ait voulu : la
+rotation peut n'être qu'un effet d'animation. À éprouver : les lectures
+retournées forment-elles plus de suites cohérentes qu'un tirage au hasard ?
+
+### M23 — Correspondance de forme ≠ intention
+Que les glyphes soient identiques, à l'œil, à des caractères Unicode en
+Symbola dit qu'ils ressemblent à ces caractères ; cela ne dit ni que l'auteur
+les a choisis pour leur sens, ni qu'il les connaissait. Un choix fait à l'œil
+dans un tableau de symboles est aussi possible. Les lectures « attestées »
+le sont **dans les sources**, pas dans l'intention de l'auteur.
+

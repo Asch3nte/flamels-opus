@@ -1,59 +1,105 @@
 # Flamel's Opus
 
-**Étude à plusieurs d'un cercle alchimique animé (`gnostifr.gif`) : ses
-glyphes, leurs orientations et leurs mouvements, ses inscriptions latines, et
-les « formules » alchimiques qu'ils pourraient porter, lues à la lumière de la
-tradition attribuée à Nicolas Flamel.**
+**Étude à plusieurs d'un cercle animé de signes alchimiques
+(`flamels-opus.gif`) : ses glyphes, leurs orientations et leurs mouvements, ses
+inscriptions latines, et la question de savoir s'ils portent un sens, par
+exemple des « formules » liées à la tradition attribuée à Nicolas Flamel.**
 
 *English version: [README.md](README.md).*
 
-![Le cercle, frame 00](images/gnostifr_frames/frame_00.png)
+![Le cercle, frame 00](images/frames/frame_00.png)
 
 ---
 
 ## 1. Le projet
 
-L'image est un GIF animé de 75 frames (1024 × 1024, environ 4,5 s par boucle).
-Elle a l'air d'un talisman. C'est en réalité une machine précise : trois
-médaillons qui convergent en spirale vers le centre, deux couches de signes
-alchimiques qui tournent en sens contraires à 4,8° par frame, des satellites
-qui tournent sur eux-mêmes, et huit inscriptions latines.
+L'objet de l'étude est un GIF animé de 75 frames (1024 × 1024, environ 4,5 s
+par boucle). Son auteur, sa date, son origine et son but nous sont **inconnus**.
 
-L'étude avance en trois temps :
+Ce qu'on y observe :
 
-1. **L'identité** : identifier chaque signe une fois pour toutes, sur toute
-   l'animation, face à deux références : le bloc Unicode *Alchemical Symbols*
-   (1F700–1F77F, dessiné dans la police Symbola, celle du GIF) et Fritz
-   Lüdy-Tenger, *Alchemistische und chemische Zeichen* (1928), 128 planches et
-   3 695 signes.
-2. **La configuration** : lire chaque frame telle qu'elle est. Un signe veut
-   dire une chose à l'endroit (0°) et parfois une autre retourné (180°) ; son
-   orientation à un instant donné fait partie du message.
-3. **L'interprétation** : chercher des suites (« formules ») le long des rayons
-   et aux croisements des deux couches, et les confronter aux textes de Flamel
-   et à la tradition de l'antimoine (Basile Valentin).
+- trois médaillons qui se déplacent vers le centre en suivant des spirales ;
+- deux couches de signes qui tournent en sens contraires (mesuré : 4,8° par
+  frame, voir `outils/derotation.py`) ;
+- de petits satellites qui tournent sur eux-mêmes ;
+- huit inscriptions en latin, souvent agrammatical, où apparaît le nom de
+  *Flamel*.
+
+Savoir si l'ensemble forme un système délibéré porteur de sens, une
+composition décorative qui emprunte l'apparence de l'alchimie, ou quelque
+chose entre les deux, c'est **précisément ce que l'étude cherche à savoir**.
+Rien dans ces pages ne doit être lu comme une conclusion.
+
+### Démarche
+
+1. **Identification** : proposer, pour chaque signe, la correspondance la plus
+   proche dans deux références : le bloc Unicode *Alchemical Symbols*
+   (1F700–1F77F) et Fritz Lüdy-Tenger, *Alchemistische und chemische Zeichen*
+   (1928 ; 128 planches, 3 695 signes). Les signes du GIF ont l'air identiques
+   aux caractères Unicode tels que les dessine la police Symbola ; cela suggère,
+   sans le prouver, qu'ils ont été saisis comme des caractères.
+2. **Configuration** (hypothèse de travail) : *si* l'orientation d'un signe
+   porte un sens, comme dans certaines notations alchimiques, il faut lire
+   chaque frame telle qu'elle est : un signe à l'endroit (0°) et retourné
+   (180°) peut ne pas se lire pareil. La convention d'orientation (haut = vers
+   le centre ; 0° = tel qu'il apparaît en bas, position [N4](glyphes/N4.md)) est **notre choix**,
+   pas une donnée de l'image.
+3. **Interprétation** : chercher d'éventuelles suites (« formules ») le long des
+   rayons et aux croisements des deux couches, et les confronter aux textes
+   attribués à Flamel et à la tradition de l'antimoine (Basile Valentin).
+
+### Trois niveaux de confiance
+
+| Niveau | Ce que cela veut dire | Exemple |
+|---|---|---|
+| **Observé / mesuré** | vu dans les frames, ou mesuré avec une méthode indiquée | les deux couches tournent à 4,8° par frame |
+| **Correspondance** | une forme coïncide avec un signe d'une référence (à l'œil, et par un score de ressemblance) | le nœud [P1](glyphes/P1.md) a la forme d'Unicode 1F725 et de la planche 20 de Lüdy-Tenger |
+| **Hypothèse** | une interprétation, même plausible | [P1](glyphes/P1.md) *signifie* « antimoniate de cuivre » *dans cette image* |
+
+Une correspondance de forme ne dit rien de ce que l'auteur de l'image a voulu.
+Les notes séparent les trois niveaux, dans les mots comme dans les couleurs
+([CODE_COULEURS.md](CODE_COULEURS.md)).
+
+### Ce qu'on ne sait pas
+
+Les questions ouvertes sont dans [MYSTERES.md](MYSTERES.md). Entre autres :
+
+- qui a fait l'image, quand, et pourquoi ;
+- si l'orientation des signes compte, ou non ;
+- si le latin a été composé à la main, ou assemblé, voire généré
+  automatiquement (plusieurs indices vont dans ce sens) ;
+- ce que sont certains signes : pendentifs à moitié cachés, trident étoilé
+  sans sens attesté, lectures qui n'existent qu'à l'endroit ;
+- si l'image transmet quoi que ce soit de la tradition attribuée à Flamel,
+  au-delà de son nom.
 
 ### Règles de l'étude
 
-- **On n'invente rien.** Chaque lecture cite sa source. L'*attesté* (trouvé tel
-  quel dans une source) et l'*hypothèse* (notre interprétation) sont toujours
-  séparés, dans les mots comme dans les couleurs.
-- **Aucun mystère ne reste non noté.** Tout ce qui n'est pas résolu va dans
-  [MYSTERES.md](MYSTERES.md) (M01, M02…), avec ce qu'on sait, ce qui manque et
-  la piste suivante.
+- **On n'invente rien.** Chaque lecture indique sa source et son niveau de
+  confiance. Le doute s'écrit ; on ne le lisse pas.
+- **Aucune question ne reste non notée.** Ce qui n'est pas résolu, ce qui
+  paraît bancal, ce sur quoi il faut encore statuer va dans
+  [MYSTERES.md](MYSTERES.md), avec ce qu'on sait, ce qui manque et la piste
+  suivante.
 - **Le dépôt est la mémoire commune.** Deux chercheurs et deux assistants
   Claude y travaillent ; rien d'important ne vit ailleurs.
 
 ### Où on en est
 
-- 35 signes identifiés, chacun avec sa fiche (`glyphes/`), plus les huit
-  inscriptions (cercles [R1](glyphes/R1.md)–[R3](glyphes/R3.md), bandes [T1](glyphes/T1.md)–[T2](glyphes/T2.md), médaillons A, B, C), transcrites,
-  traduites mot à mot, avec leur sens le plus probable.
-- La frame 00 lue dans sa configuration exacte
-  ([notes/frame00_lecture.md](notes/frame00_lecture.md)).
-- Une double vérification de chaque signe face aux deux références
+- 35 signes et 8 inscriptions ont une fiche. Les identifications sont
+  **proposées** ; deux lectures seulement ont été validées par les chercheurs
+  à ce jour (la lecture 0° de [N1](glyphes/N1.md), et [P2](glyphes/P2.md)
+  comme *Calx*).
+- Les inscriptions (cercles [R1](glyphes/R1.md)–[R3](glyphes/R3.md), bandes
+  [T1](glyphes/T1.md)–[T2](glyphes/T2.md), médaillons [A](glyphes/A.md),
+  [B](glyphes/B.md), [C](glyphes/C.md)) sont transcrites (vérifiées sur
+  plusieurs frames), traduites mot à mot, avec un sens proposé.
+- La frame 00 a une lecture proposée dans sa configuration propre
+  ([notes/frame00_lecture.md](notes/frame00_lecture.md)), en attente de
+  validation.
+- Chaque signe a été vérifié une seconde fois face aux deux références
   ([notes/verification_2026-12-05.md](notes/verification_2026-12-05.md)).
-- Les questions ouvertes : [MYSTERES.md](MYSTERES.md). Les tâches :
+- Questions ouvertes : [MYSTERES.md](MYSTERES.md). Tâches :
   [RESTE_A_FAIRE.md](RESTE_A_FAIRE.md).
 
 ---
@@ -63,9 +109,9 @@ L'étude avance en trois temps :
 | Chemin | Contenu |
 |---|---|
 | `ACCUEIL.md` | page d'accueil (ouverte par Obsidian) |
-| `REGISTRE_GLYPHES.md` | **index du décodage** : une ligne par signe, un lien vers sa fiche |
+| `REGISTRE_GLYPHES.md` | **index** : une ligne par signe (correspondance proposée, statut), un lien vers sa fiche |
 | `glyphes/<id>.md` | **une fiche par signe** : vignettes, lectures selon le sens, frames, retours |
-| `MYSTERES.md` | toutes les questions non résolues |
+| `MYSTERES.md` | toutes les questions ouvertes, bizarreries et points à trancher |
 | `RESTE_A_FAIRE.md` | les tâches ouvertes (les terminées partent dans `*.archive.md`) |
 | `CODE_COULEURS.md` | le code couleur, pour les notes et les schémas |
 | `notes/` | lectures de frames, vérification, interprétation |
@@ -90,8 +136,8 @@ localement à la demande (§4.3).
    GitHub (*Settings → Collaborators*) ; accepte l'invitation.
 2. Installe **git**, puis copie le dépôt :
    ```bash
-   git clone https://github.com/Asch3nte/etude-gnostifr.git
-   cd etude-gnostifr
+   git clone https://github.com/Asch3nte/flamels-opus.git
+   cd flamels-opus
    ```
 3. (Facultatif) Télécharge les scans du livre, une centaine d'images gardées
    hors de git :
@@ -109,11 +155,11 @@ la configuration est déjà dans le dépôt.
    - macOS : `brew install --cask obsidian`, ou l'installateur d'obsidian.md
    - Windows : `winget install Obsidian.Obsidian`, ou l'installateur d'obsidian.md
 2. **Ouvrir l'étude** : *Ouvrir un dossier comme coffre* (*Open folder as
-   vault*) → choisir le dossier `etude-gnostifr`. Le thème, le code couleur,
+   vault*) → choisir le dossier `flamels-opus`. Le thème, le code couleur,
    les signets et la page d'accueil se chargent d'eux-mêmes.
 3. **Activer le module de l'étude** (une fois) : *Paramètres → Modules
    complémentaires → Activer les modules complémentaires*, puis vérifier que
-   **« Étude : ouvrir dans le panneau voisin »** est allumé. Obsidian bloque les
+   **« Flamel's Opus : ouvrir dans le panneau voisin »** est allumé. Obsidian bloque les
    modules tiers tant qu'on ne l'a pas fait ; celui-ci tient en quelques lignes
    écrites pour l'étude et rangées dans `.obsidian/plugins/`.
 4. **Vérifier les styles** : *Paramètres → Apparence → Extraits CSS* : `etude`
@@ -134,72 +180,69 @@ trouvent seuls leurs polices sous Linux, macOS et Windows (`outils/polices.py`).
 ### 3.4 Claude Code (l'assistant)
 
 1. Installer Claude Code ([documentation](https://code.claude.com/docs)).
-2. Le lancer **dans le dossier du dépôt** (`cd etude-gnostifr` puis `claude`).
+2. Le lancer **dans le dossier du dépôt** (`cd flamels-opus` puis `claude`).
    Il lit `CLAUDE.md` tout seul : la méthode, les conventions, l'état de
-   l'étude et les règles du travail à deux.
+   l'étude et les règles communes aux deux assistants.
 3. Taper **`/seance`** (ou `/session`). La première fois, Claude demande ta
    langue (`fr` ou `en`) et tes initiales, et les garde dans un fichier local
    `.langue`, qui n'est pas partagé. Il parle ensuite ta langue.
 
 ---
 
-## 4. Travailler ensemble
+## 4. Organisation du travail
 
-### 4.1 Lire dans Obsidian
+### 4.1 Navigation dans Obsidian
 
-- **Barre de gauche, signets** : accueil, note à valider, registre, mystères,
-  reste à faire, et deux recherches enregistrées (« tout ce qui est proposé »,
-  « mes retours »).
-- **Clic simple** sur un identifiant ([N1](glyphes/N1.md), [g3](glyphes/g3.md)…) : ouvre sa fiche. **Ctrl+clic**
-  (Cmd+clic sur Mac) : l'ouvre dans le panneau voisin, et réutilise ce panneau
-  ensuite.
-- **Ctrl+E** : bascule entre lecture et édition.
-- **Ctrl + survol** d'un lien : aperçu.
-- Cliquer sur une pastille (`#sens/180`…) liste toutes les notes qui la portent.
+- Signets (barre de gauche) : accueil, présentation, code couleur, note en
+  attente de validation, registre, questions ouvertes, tâches, et deux
+  recherches enregistrées (lectures proposées ; retours des chercheurs).
+- Un clic sur un identifiant ([N1](glyphes/N1.md), [g3](glyphes/g3.md)…) ouvre
+  sa fiche ; Ctrl+clic (Cmd+clic sous macOS) l'ouvre dans le panneau voisin,
+  qui est ensuite réutilisé.
+- Ctrl+E bascule entre lecture et édition ; Ctrl + survol donne l'aperçu d'un
+  lien.
+- Un clic sur une pastille (`#sens/180`, `#statut/propose`…) liste les notes
+  qui la portent.
 
-### 4.2 Faire un retour
+### 4.2 Conventions de retour
 
-Écrire directement dans la fiche concernée, puis dire à son Claude « j'ai
-annoté ».
+Les retours s'écrivent dans la fiche ou la note concernée.
 
-- **Valider** une lecture : remplacer `#statut/propose` par `#statut/valide`.
-- **Questionner ou corriger** : ajouter un encadré sous la ligne concernée,
-  signé de ses initiales :
+- Validation d'une lecture : `#statut/propose` devient `#statut/valide`.
+- Questions, objections, références : un encadré sous la ligne concernée,
+  signé des initiales du chercheur, dans l'une ou l'autre langue :
   ```
   > [!question] (XY) g2 : pourquoi la lecture à 180° ici ?
   > [!note] (XY) À comparer avec la planche 27, deuxième colonne.
   ```
-  Chacun écrit dans sa langue ; Claude répond à chaque encadré dans la langue
-  de son auteur.
+- Chaque assistant répond sous l'encadré, dans la langue de son auteur, et
+  reporte dans [MYSTERES.md](MYSTERES.md) ce qui reste non résolu.
 
-### 4.3 La langue
+### 4.3 Langues
 
-- Les **notes communes restent en français** : une seule version à tenir à jour.
-- **`/traduire`** (ou `/translate`) demande à son Claude un miroir anglais de
-  toutes les notes dans `en/`. Il est local, non partagé, et rafraîchi à la
-  demande : seules les notes modifiées sont retraduites. On lit dans `en/`,
-  mais on **écrit ses retours dans l'original** (chaque page du miroir y
-  renvoie).
+- Les notes communes sont tenues en français, pour qu'il n'en existe qu'une
+  version.
+- `/traduire` (ou `/translate`) génère un miroir anglais local des notes dans
+  `en/`, non partagé et rafraîchi à la demande. Les retours vont dans les
+  originaux ; chaque page du miroir renvoie à son original.
 - Les schémas annotés et leurs légendes sont en anglais.
 - Messages de commit et encadrés : dans l'une ou l'autre langue.
 
-### 4.4 Deux chercheurs, deux Claude, une seule mémoire
+### 4.4 Mémoire commune
 
-Les deux assistants ne se parlent jamais directement. Ils partagent **le
-dépôt** : `CLAUDE.md` (méthode et règles), `MYSTERES.md`, `RESTE_A_FAIRE.md`,
-les fiches et l'historique git. Chacun :
+Les deux assistants ne communiquent pas directement ; ils partagent le dépôt
+(`CLAUDE.md`, les fiches, `MYSTERES.md`, `RESTE_A_FAIRE.md`, l'historique git).
+Les règles qu'ils suivent sont dans `CLAUDE.md` :
 
-- ouvre chaque séance par `/seance`, qui récupère la dernière version, résume
-  ce que l'autre a fait et relève les nouveaux retours ;
-- clôt chaque séance en mettant à jour les fichiers de suivi, en commitant,
-  puis en poussant ;
-- ne garde rien d'important dans sa mémoire privée : si c'est important, ça va
-  dans le dépôt.
-
-**git en pratique** : `git pull --rebase` avant de travailler ; des commits
-petits et fréquents ; `git push` en fin de séance. Si les deux ont modifié la
-même fiche, on garde les deux apports et on n'efface jamais les encadrés de
-l'autre. Claude s'en charge si on le lui demande.
+- chaque séance s'ouvre par `/seance` (ou `/session`) : dernière version
+  récupérée, résumé des changements de l'autre côté depuis la séance
+  précédente, relevé des nouveaux retours ;
+- chaque séance se clôt par la mise à jour du suivi, un commit et un push ;
+- décisions et découvertes s'écrivent dans le dépôt, jamais seulement dans la
+  mémoire privée d'un assistant ;
+- quand les deux chercheurs ont modifié la même note, les deux apports sont
+  gardés et aucun encadré n'est supprimé ; les désaccords sont consignés, pas
+  tranchés unilatéralement.
 
 ---
 
@@ -226,7 +269,7 @@ l'autre. Claude s'en charge si on le lui demande.
 ![Code couleur](glyphes/img/code_couleurs.png)
 
 Teinte = quel signe (groupe). Luminosité = dans quel sens (0° clair, 180°
-sombre). Style = avec quelle certitude. Détail : [CODE_COULEURS.md](CODE_COULEURS.md).
+sombre). Style = niveau de confiance. Détail : [CODE_COULEURS.md](CODE_COULEURS.md).
 
 ---
 

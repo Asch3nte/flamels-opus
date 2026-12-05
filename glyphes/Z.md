@@ -12,7 +12,7 @@
 - **Groupe** : Centre
 - **Mouvement** : Fixe
 
-## Lectures selon le sens
+## Correspondances selon le sens
 
 | Sens | Unicode | Livre (Lüdy-Tenger) |
 |---|---|---|
@@ -23,7 +23,7 @@
 
 - **Position** : 512,505 px, centre
 - **Rotation à l'écran** : 0° → #sens/0
-- **Lecture dans cette configuration** : Borax (fondant).
+- **Lecture proposée dans cette configuration** : Borax (fondant).
 
 ## Second chercheur
 

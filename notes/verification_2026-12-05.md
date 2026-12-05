@@ -15,7 +15,10 @@ Source complémentaire : la table de Johannes Worlidge reproduite dans le
 p. 28 : https://sourcelibrary.org/q/u14FT9Pwk6bQjnz4mu3ppd7qDE. La proposition
 Unicode d'origine la cite comme l'une de ses sources.
 
-## Confirmé (forme exacte dans au moins une source)
+## Correspondances de forme trouvées (identiques à l'œil dans au moins une source)
+
+Une correspondance de forme ne dit pas ce que l'auteur du GIF a voulu ; elle
+dit seulement à quel signe connu le glyphe ressemble.
 
 | Id        | Unicode (Symbola)         | Livre                                                 |
 | --------- | ------------------------- | ----------------------------------------------------- |
@@ -40,12 +43,12 @@ Unicode d'origine la cite comme l'une de ses sources.
 
 - **[N2](../glyphes/N2.md)** : « Stratum super stratum » (1F75C) devient **Gomme / gomme arabique
   (1F749)**. Stratum super stratum s'écrit SSS, avec trois S.
-- **[N1](../glyphes/N1.md) à 180°** : c'est 1F720 Copper ore **en miroir**, pas la forme exacte.
+- **[N1](../glyphes/N1.md) à 180°** : a la forme de 1F720 Copper ore **en miroir**, pas la même forme.
 
 ## Honnêtement non résolu
 
-- **[C1](../glyphes/C1.md)** : le signe existe bien. C'est **1F752 STARRED TRIDENT**, dont la forme
-  est exacte. Mais **Unicode n'en donne aucun sens** : la proposition L2/09-037R2
+- **[C1](../glyphes/C1.md)** : le signe existe bien : sa forme est identique, à l'œil, à
+  **1F752 STARRED TRIDENT**. Mais **Unicode n'en donne aucun sens** : la proposition L2/09-037R2
   (Newman et al., 2009) le liste sans annotation. Le livre ne l'a pas en un seul
   signe. Ses deux parties, elles, sont documentées : Є traversé d'un trait =
   Crocus martis (Pl. 32 ; Worlidge 1671) et ✳ = Sal ammoniacum (Pl. 48/49 ;
