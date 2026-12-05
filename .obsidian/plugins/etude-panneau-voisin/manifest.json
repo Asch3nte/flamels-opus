@@ -1,9 +1,9 @@
 {
   "id": "etude-panneau-voisin",
-  "name": "Flamel's Opus : ouvrir dans le panneau voisin",
-  "version": "1.1.0",
+  "name": "Flamel's Opus : panneau voisin et langue",
+  "version": "1.2.0",
   "minAppVersion": "1.0.0",
-  "description": "Ctrl+clic sur un lien : l'ouvre dans le panneau d'à côté, en remplaçant son contenu (le crée au premier usage).",
+  "description": "Ctrl+clic sur un lien : l'ouvre dans le panneau d'à côté. En anglais : ouvre directement la traduction de chaque note (miroir en/).",
   "author": "Flamel's Opus",
   "isDesktopOnly": false
 }

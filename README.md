@@ -7,7 +7,7 @@ inscriptions, and whether they encode anything, such as alchemical
 
 *Version française : [LISEZMOI.md](LISEZMOI.md).*
 
-![The circle, frame 00](images/frames/frame_00.png)
+<p align="center"><img src="images/icone/flamels-opus_512.png" width="360" alt="The circle, frame 00"></p>
 
 ---
 
@@ -117,9 +117,10 @@ The open questions are listed in [MYSTERES.md](MYSTERES.md). Among them:
 | `.claude/commands/` | the shared Claude commands (`/seance`, `/traduire`…) |
 | `.obsidian/` | the shared Obsidian setup (theme, colours, bookmarks, plugin) |
 
-The notes are written in **French**, the reference language of the study.
-Annotated diagrams are in **English**. An English mirror of every note can be
-generated locally on demand (§4.3).
+The shared notes are written in **French**, the reference language of the
+study. An English-speaking reader never needs to open them: Claude keeps a
+local English translation of every note, and Obsidian opens it instead
+(§4.3). Annotated diagrams are in **English**.
 
 ---
 
@@ -152,14 +153,15 @@ configuration is already in the repository.
    folder. The theme, the colour code, the bookmarks and the home page load by
    themselves.
 3. **Turn on the study plugin** (once): *Settings → Community plugins → Turn on
-   community plugins*, then check that **"Flamel's Opus : ouvrir dans le
-   panneau voisin"** is enabled. Obsidian blocks third-party plugins until you do this;
+   community plugins*, then check that **"Flamel's Opus : panneau voisin et
+   langue"** is enabled. Obsidian blocks third-party plugins until you do this;
    this one is a few lines of code written for the study and stored in
    `.obsidian/plugins/`.
 4. **Check the styles**: *Settings → Appearance → CSS snippets*: `etude` and
    `couleurs` must be on.
-5. **Language**: *Settings → General → Language*. The colour-code pills follow
-   it: English labels if Obsidian is in English, French if it is in French.
+5. **Language**: nothing to do. If Obsidian is in English, the colour-code
+   labels are in English, and every note opens in its English version once
+   Claude has created it (§3.4).
 6. **Font**: install **Symbola**, which has every alchemical sign. Linux:
    `sudo apt install fonts-symbola` or `sudo dnf install gdouros-symbola-fonts`.
    macOS / Windows: install `Symbola.ttf`. Without it, some signs show as empty
@@ -167,8 +169,10 @@ configuration is already in the repository.
 
 ### 3.3 Python tools (optional)
 
-Python 3 with `numpy` and `pillow` (`pip install numpy pillow`). The tools find
-their fonts on Linux, macOS and Windows by themselves (`outils/polices.py`).
+Python 3 is needed for the English translation (standard library only). The
+image tools also need `numpy` and `pillow` (`pip install numpy pillow`); they
+find their fonts on Linux, macOS and Windows by themselves
+(`outils/polices.py`).
 
 ### 3.4 Claude Code (your assistant)
 
@@ -176,9 +180,15 @@ their fonts on Linux, macOS and Windows by themselves (`outils/polices.py`).
 2. Start it **in the repository folder** (`cd flamels-opus` then `claude`).
    It reads `CLAUDE.md` automatically: the method, the conventions, the state
    of the study, and the rules shared by both assistants.
-3. Type **`/session`** (or `/seance`). The first time, Claude asks for your
-   language (`en` or `fr`) and your initials, and stores them in a local file
-   `.langue`, which is not shared. It then speaks your language.
+3. Type **`/session`** (or `/seance`). The first time, Claude sets your
+   language from your system (English unless it is French) and your initials
+   from your git name, stores them in a local file `.langue` (not shared), and
+   tells you how to change them. It then translates every note into English
+   (a few minutes, once; afterwards only what changed).
+4. (Re)start Obsidian: the notes now open in English.
+
+**In short, for an English-speaking reader**: clone, install Obsidian and
+Claude Code, run `/session` once, open Obsidian. Everything is in English.
 
 ---
 
@@ -213,9 +223,14 @@ Feedback is written in the card or note concerned.
 ### 4.3 Languages
 
 - The shared notes are kept in French, so that a single version exists.
-- `/translate` (or `/traduire`) generates a local English mirror of the notes
-  in `en/`, not shared and refreshed on demand. Feedback goes into the
-  originals; each mirror page links to its original.
+- For an English-speaking researcher, Claude keeps a translation of every
+  note in a local folder `en/` (not shared), updated at each `/session`
+  (or on demand with `/translate`). Obsidian opens the English version of
+  any note automatically; the link at the top of each page, or the command
+  *Original / English mirror* (Ctrl+P), shows the French original.
+- Questions, notes and validations can be written directly in the English
+  pages: at the next `/session`, Claude carries them into the French
+  originals (callouts as written, in English) and shares them.
 - Annotated diagrams and their legends are in English.
 - Commit messages and callouts may be in either language.
 
@@ -250,6 +265,8 @@ The rules they follow are in `CLAUDE.md`:
 | `outils/cellule_unicode.py` | cuts a cell out of the Unicode chart |
 | `outils/images_fiches.py` | makes the card thumbnails |
 | `outils/telecharger_scans.py` | downloads the book scans |
+| `outils/miroir.py` | bookkeeping of the English mirror (what to translate, what the reader wrote) |
+| `outils/icone.py` | the project icon: frame 00, completed and centred (method in the file) |
 | `.obsidian/plugins/etude-panneau-voisin` | Ctrl+click opens a link in the neighbouring pane |
 
 ---

@@ -7,7 +7,7 @@ exemple des « formules » liées à la tradition attribuée à Nicolas Flamel.*
 
 *English version: [README.md](README.md).*
 
-![Le cercle, frame 00](images/frames/frame_00.png)
+<p align="center"><img src="images/icone/flamels-opus_512.png" width="360" alt="Le cercle, frame 00"></p>
 
 ---
 
@@ -122,9 +122,10 @@ Les questions ouvertes sont dans [MYSTERES.md](MYSTERES.md). Entre autres :
 | `.claude/commands/` | les commandes Claude communes (`/seance`, `/traduire`…) |
 | `.obsidian/` | la configuration Obsidian commune (thème, couleurs, signets, module) |
 
-Les notes sont en **français**, langue de référence de l'étude. Les schémas
-annotés sont en **anglais**. Un miroir anglais de chaque note peut être généré
-localement à la demande (§4.3).
+Les notes communes sont en **français**, langue de référence de l'étude. Un
+lecteur anglophone n'a jamais à les ouvrir : Claude tient à jour une traduction
+anglaise locale de chaque note, qu'Obsidian ouvre à la place (§4.3). Les
+schémas annotés sont en **anglais**.
 
 ---
 
@@ -159,14 +160,14 @@ la configuration est déjà dans le dépôt.
    les signets et la page d'accueil se chargent d'eux-mêmes.
 3. **Activer le module de l'étude** (une fois) : *Paramètres → Modules
    complémentaires → Activer les modules complémentaires*, puis vérifier que
-   **« Flamel's Opus : ouvrir dans le panneau voisin »** est allumé. Obsidian bloque les
+   **« Flamel's Opus : panneau voisin et langue »** est allumé. Obsidian bloque les
    modules tiers tant qu'on ne l'a pas fait ; celui-ci tient en quelques lignes
    écrites pour l'étude et rangées dans `.obsidian/plugins/`.
 4. **Vérifier les styles** : *Paramètres → Apparence → Extraits CSS* : `etude`
    et `couleurs` doivent être allumés.
-5. **Langue** : *Paramètres → Général → Langue*. Les pastilles du code couleur
-   suivent : libellés anglais si Obsidian est en anglais, français s'il est en
-   français.
+5. **Langue** : rien à faire. Si Obsidian est en anglais, les pastilles du
+   code couleur sont en anglais, et chaque note s'ouvre dans sa version
+   anglaise dès que Claude l'a créée (§3.4).
 6. **Police** : installer **Symbola**, qui contient tous les signes
    alchimiques. Linux : `sudo apt install fonts-symbola` ou
    `sudo dnf install gdouros-symbola-fonts`. macOS / Windows : installer
@@ -174,8 +175,10 @@ la configuration est déjà dans le dépôt.
 
 ### 3.3 Outils Python (facultatif)
 
-Python 3 avec `numpy` et `pillow` (`pip install numpy pillow`). Les outils
-trouvent seuls leurs polices sous Linux, macOS et Windows (`outils/polices.py`).
+Python 3 est nécessaire à la traduction anglaise (bibliothèque standard
+seulement). Les outils d'image demandent aussi `numpy` et `pillow`
+(`pip install numpy pillow`) ; ils trouvent seuls leurs polices sous Linux,
+macOS et Windows (`outils/polices.py`).
 
 ### 3.4 Claude Code (l'assistant)
 
@@ -183,9 +186,13 @@ trouvent seuls leurs polices sous Linux, macOS et Windows (`outils/polices.py`).
 2. Le lancer **dans le dossier du dépôt** (`cd flamels-opus` puis `claude`).
    Il lit `CLAUDE.md` tout seul : la méthode, les conventions, l'état de
    l'étude et les règles communes aux deux assistants.
-3. Taper **`/seance`** (ou `/session`). La première fois, Claude demande ta
-   langue (`fr` ou `en`) et tes initiales, et les garde dans un fichier local
-   `.langue`, qui n'est pas partagé. Il parle ensuite ta langue.
+3. Taper **`/seance`** (ou `/session`). La première fois, Claude déduit ta
+   langue du système (anglais sauf si le système est en français) et tes
+   initiales de ton nom git, les garde dans un fichier local `.langue` (non
+   partagé) et dit comment les changer. Pour un chercheur anglophone, il
+   traduit alors toutes les notes (quelques minutes, une seule fois ; ensuite,
+   seulement ce qui a changé).
+4. (Re)lancer Obsidian : les notes s'ouvrent dans la langue du chercheur.
 
 ---
 
@@ -222,9 +229,14 @@ Les retours s'écrivent dans la fiche ou la note concernée.
 
 - Les notes communes sont tenues en français, pour qu'il n'en existe qu'une
   version.
-- `/traduire` (ou `/translate`) génère un miroir anglais local des notes dans
-  `en/`, non partagé et rafraîchi à la demande. Les retours vont dans les
-  originaux ; chaque page du miroir renvoie à son original.
+- Pour un chercheur anglophone, Claude tient une traduction de chaque note
+  dans un dossier local `en/` (non partagé), mise à jour à chaque `/session`
+  (ou à la demande par `/translate`). Obsidian ouvre automatiquement la
+  version anglaise de toute note ; le lien en tête de page, ou la commande
+  *Original / English mirror* (Ctrl+P), montre l'original français.
+- Il peut écrire questions, notes et validations directement dans les pages
+  anglaises : à la `/session` suivante, son Claude les reporte dans les
+  originaux français (encadrés tels quels, en anglais) et les partage.
 - Les schémas annotés et leurs légendes sont en anglais.
 - Messages de commit et encadrés : dans l'une ou l'autre langue.
 
@@ -259,6 +271,8 @@ Les règles qu'ils suivent sont dans `CLAUDE.md` :
 | `outils/compare_symbola.py` | classe les signes Unicode par ressemblance avec un glyphe découpé dans une frame |
 | `outils/cellule_unicode.py` | découpe une case du tableau Unicode |
 | `outils/images_fiches.py` | fabrique les vignettes des fiches |
+| `outils/miroir.py` | suivi du miroir anglais (quoi traduire, ce que le lecteur a écrit) |
+| `outils/icone.py` | l'icône du projet : frame 00, complétée et centrée (méthode dans le fichier) |
 | `outils/telecharger_scans.py` | télécharge les scans du livre |
 | `.obsidian/plugins/etude-panneau-voisin` | Ctrl+clic ouvre un lien dans le panneau voisin |
 

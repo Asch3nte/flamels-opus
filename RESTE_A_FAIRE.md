@@ -36,8 +36,9 @@ Les questions sans réponse (identité, sens, interprétation) sont dans
       [h9](glyphes/h9.md), [h11](glyphes/h11.md), [N2](glyphes/N2.md),
       [N3](glyphes/N3.md)). Fixer une règle chiffrée (ex. ±15° = 0°/180°,
       ±60° = proche) et calculer les pastilles depuis l'angle.
-- [ ] **Renommer le dossier local** `~/projets/etude-gnostifr` →
-      `~/projets/flamels-opus` (Obsidian fermé), puis rouvrir le coffre.
+- [ ] **Langue automatique (v1.2 du module, `/seance`, `/traduire`,
+      `outils/miroir.py`)** : à tester chez le chercheur anglophone (première
+      `/session`, ouverture en anglais, écriture dans le miroir puis report).
 - [ ] **Module Ctrl+clic v1.1** : à tester (plus de reformatage des tableaux ;
       notes ouvertes en mode lecture par défaut).
 

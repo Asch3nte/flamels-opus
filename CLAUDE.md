@@ -130,9 +130,11 @@ ce dépôt** : il est leur mémoire commune. Règles, pour chacun d'eux :
 5. **Signature** : les encadrés des chercheurs portent leurs initiales,
    `> [!question] (XY) …`. Claude répond sous l'encadré, dans la langue de son
    auteur, en signant `(Claude, XY)` où XY = le chercheur avec qui il travaille.
-6. **Langue** : notes communes en français. Le chercheur anglophone lit le
-   miroir local `en/` (`/traduire`) mais écrit ses retours dans l'original ;
-   on ne commite jamais `en/`. Ne jamais traduire le latin des inscriptions,
+6. **Langue** : notes communes en français. Pour le chercheur anglophone,
+   `/seance` tient à jour le miroir local `en/` (`.claude/commands/traduire.md`,
+   `outils/miroir.py`) ; Obsidian l'ouvre à la place des originaux. Il peut
+   écrire dans le miroir : son Claude reporte ses écrits dans les originaux
+   **avant** toute retraduction. On ne commite jamais `en/`. Ne jamais traduire le latin des inscriptions,
    les identifiants, les codes et noms Unicode, les étiquettes.
 7. **Vie privée** : aucune donnée personnelle (nom, courriel…) dans le dépôt
    ni dans les commits ; on désigne les chercheurs par leurs initiales.
@@ -172,15 +174,15 @@ ce dépôt** : il est leur mémoire commune. Règles, pour chacun d'eux :
 ## État présent (mis à jour le 2026-12-05)
 
 - Double vérification des glyphes faite le 2026-12-05 (`notes/verification_2026-12-05.md`), en attente de validation.
-- Frame 00 annotée (v2, lecture 0°/180°, g et h) et lue dans sa configuration
-  exacte (`notes/frame00_lecture.md`) : **en attente de validation**.
+- Frame 00 annotée (v2, lecture 0°/180°, g et h) et lue (proposition) dans sa
+  configuration (`notes/frame00_lecture.md`) : **en attente de validation**.
 - Un second chercheur a fourni des notes (frame 1) : elles sont dans
   `sources/second-chercheur_*.md`, et chaque lecture leur est comparée.
 - Textes latins transcrits et traduits (A, B, C, [R1](glyphes/R1.md)–[R3](glyphes/R3.md), [T1](glyphes/T1.md)–[T2](glyphes/T2.md)) : en attente de validation.
 - Code couleur unique en place (notes + schéma de la frame 00) ; projet ouvert à un
   chercheur anglophone (README, `/seance`, `/traduire`).
 - Méthode par frame : identifier le glyphe sur toute l'animation, puis le lire
-  dans l'orientation exacte de la frame (=0°, =180°, ou intermédiaire avec les
+  dans l'orientation qu'il a à cette frame (=0°, =180°, ou intermédiaire avec les
   deux lectures).
 - Mouvement mesuré (`outils/rate.py`, `outils/derotation.py`) : deux couches contre-rotatives à 4,8°/frame (N + P
   antihoraire ; g + h + bande de texte intérieure horaire, 360°/boucle), médaillons fixes à l'écran,
